@@ -1,0 +1,375 @@
+{
+  "info": {
+    "_postman_id": "7c9e1f92-fd16-4132-baf8-1d9616f2401e",
+    "name": "CEUMA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "BuscarCursos",
+      "id": "5f77fff3-1c43-44dd-a65a-15d49ff52120",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduCursoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduCursoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CriarCursos",
+      "id": "10a1fac3-4281-45ee-b287-f0e347219d17",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CODCOLIGADA\": 1,\r\n  \"CODCURSO\": \"ZOM1\",\r\n  \"CODESCOLA\": null,\r\n  \"CODAREA\": null,\r\n  \"NOME\": \"Zootecnia de Monstros\",\r\n  \"COMPLEMENTO\": null,\r\n  \"CODCURINEP\": null,\r\n  \"DECRETO\": null,\r\n  \"REGCONTRATO\": null,\r\n  \"DESCRICAO\": null,\r\n  \"CODTIPOCURSO\": 1,\r\n  \"CFGMATRICULA\": null,\r\n  \"HABILITACAO\": null,\r\n  \"CAPES\": null,\r\n  \"CURPRESDIST\": null,\r\n  \"CODMODALIDADECURSO\": null,\r\n  \"MASCARATURMA\": null,\r\n  \"IDEIXOTECNOLOGICO\": null,\r\n  \"TIPOOFERTA\": null,\r\n  \"ENVIARCENSO\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduCursoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduCursoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BuscarHabilitacao",
+      "id": "94cf1d59-009c-41ed-b9be-6f0cde735d7d",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduHabilitacaoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduHabilitacaoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CriarHabilitacao",
+      "id": "43ea655f-1a8d-4605-9e8c-0bf7793e439f",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODCURSOHIST\": null,\r\n    \"CODSERIEHIST\": null,\r\n    \"NOME\": \"Bacharelado\",\r\n    \"CODCURSO\": \"1\",\r\n    \"COMPLEMENTO\": null,\r\n    \"DECRETO\": null,\r\n    \"DESCRICAO\": null,\r\n    \"INTEGRALIZACAO\": null,\r\n    \"CODHABINEP\": null,\r\n    \"DTPROVAO\": null,\r\n    \"COMPLEMENTO2\": null,\r\n    \"NOMECURSO\": \"Zootecnia de Monstros\",\r\n    \"TITULACAOMASCULINA\": null,\r\n    \"TITULACAOFEMININA\": null,\r\n    \"CURRICULODIGITAL\": \"S\",\r\n    \"TEXTOCONCLUSAO\": null,\r\n    \"JURAMENTO\": null,\r\n    \"CODTIPOHABILITACAO\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduHabilitacaoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduHabilitacaoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar Matriz",
+      "id": "2e160695-e87a-4ff7-8661-dfdb874483f6",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduGradeData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduGradeData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar Matriz",
+      "id": "ad7cbad6-c746-45cf-9798-0560c1b54984",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODGRADE\": \"1\",\r\n    \"DESCRICAO\": \"Matriz Curricular 2025 - Arquivologia\",\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"ARQ\",\r\n    \"CURSO\": \"Arquivologia\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"HABILITACAO\": \"Gestão de Acervos\",\r\n    \"DTINICIO\": \"2025-06-09T01:00:00-03:00\",\r\n    \"DTFIM\": \"2030-06-09T01:00:00-03:00\",\r\n    \"CARGAHORARIA\": 3000.0000,\r\n    \"CONTROLEVAGAS\": \"1\",\r\n    \"STATUS\": \"0\",\r\n    \"TIPOATIVIDADECURRICULAR\": \"H\",\r\n    \"TIPOELETIVA\": \"H\",\r\n    \"TIPOOPTATIVA\": \"H\",\r\n    \"REGIME\": \"S\",\r\n    \"MAXCREDPERIODO\": 28.0000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduGradeData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduGradeData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar Periodos",
+      "id": "8ae189e1-93e8-43ab-a5ee-9e7cf552bbe7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPeriodoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar Periodos",
+      "id": "8f09f44f-9156-4d36-ae3f-91ee25b75c09",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"1\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODGRADE\": \"1\",\r\n    \"CODPERIODO\": 1,\r\n    \"DESCRICAO\": \"1º Período\",\r\n    \"ANOREF\": null,\r\n    \"VALORELETIVA\": null,\r\n    \"VALOROPTATIVA\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPeriodoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar Disciplinas",
+      "id": "09a875da-f306-48f6-8c02-d38ca4f184a0",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPeriodoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar Disciplinas",
+      "id": "2a9fb795-d692-48e8-a9d6-30704e208c5b",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CODCOLIGADA\": 1,\r\n  \"CODDISC\": \"CC0012\",\r\n  \"NOME\": \"Algoritmos e Programação\",\r\n  \"NOMEREDUZIDO\": null,\r\n  \"CH\": 60000,\r\n  \"CODGRUPOCOMPLEMENTO\": null,\r\n  \"ESTAGIO\": \"N\",\r\n  \"CODTIPOCURSO\": 1,\r\n  \"ITINERARIOFORMATIVO\": \"N\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduDisciplinaData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduDisciplinaData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar Buscar Periodo Letivo",
+      "id": "d015fd36-e382-418f-9434-699a59b35fc0",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPLetivoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPLetivoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Criar Buscar Periodo Letivo",
+      "id": "70b4e4e0-bd65-43a6-9dfd-e15bbba67f0c",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDPERLET\": 1,\r\n    \"CODPERLET\": \"2025/2\",\r\n    \"DESCRICAO\": \"PERIODO LETIVO 2 SEMESTRE 2025\",\r\n    \"ENCERRADO\": \"N\",\r\n    \"DTINICIO\": \"2025-07-01T00:00:00-03:00\",\r\n    \"DTFIM\": \"2025-12-30T00:00:00-03:00\",\r\n    \"DTPREVISTA\": \"2025-12-30T00:00:00-03:00\",\r\n    \"DTVALIDADECARTEIRINHA\": null,\r\n    \"EXIBIRPORTAL\": \"S\",\r\n    \"EXIBIRPORTALALUNO\": \"S\",\r\n    \"NOMEFILIAL\": \"Pvt Software\",\r\n    \"NOMETIPOCURSO\": \"Graduação\",\r\n    \"CODFILIAL\": 1,\r\n    \"CODTIPOCURSO\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPLetivoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPLetivoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar Buscar Periodo Letivo",
+      "id": "1c326b68-310b-4b9d-943f-b140b69dccb2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPLetivoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPLetivoData"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "totvs",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "mestre",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "ba444384-d853-4ebe-a3b8-43d273b9469b",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "399a2611-b927-4184-a8de-a3909c929431",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "758c4dd5-96bc-456d-8281-d577f8c0cd5d",
+      "key": "URL",
+      "value": "192.168.1.11:8051",
+      "type": "string"
+    },
+    {
+      "id": "18eb8519-c4a7-47d2-887e-f21150e01b9f",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}

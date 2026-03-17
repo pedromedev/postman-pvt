@@ -1,0 +1,720 @@
+{
+  "info": {
+    "_postman_id": "3752f7a4-ea52-493a-8792-5956d41c0481",
+    "name": "CHECKLIST EDU",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1 - Validar Curso sem Habilitacao",
+      "id": "f1df298c-3fed-43a4-bbed-3aa1df9ad63d",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.001/1/G?parameters=CODTIPOCURSO=1;CODCOLIGADA=1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.001",
+            "1",
+            "G"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "CODTIPOCURSO=1;CODCOLIGADA=1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2 - Validação Habilitação sem Matriz",
+      "id": "ab9295fc-38ae-4092-bfe0-57767c53872d",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.002/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.002",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3 - Validação Matrizes e Períodos Cadastrados",
+      "id": "59d6bd85-2950-4987-bb64-279a9bbd144f",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.003/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.003",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4 - Validação Matrizes e Matriz Aplicada",
+      "id": "9ed8bdf7-d715-4deb-b6f8-e06d59d4ff9b",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.004/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.004",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "5 - Validação DocExigidoAluno, Fiador, Turmas, Matricula, Parametrização por Curso",
+      "id": "c1ec885b-825c-4e6c-ad85-a42abaabff27",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.005/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.005",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "6 - Validação Turmas sem Turma/Disciplina",
+      "id": "1de33c92-940f-4265-89d6-c933d9150ee0",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.006/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.006",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "7 - Validações Turmas Disciplinas/Professores/horarios/etapas/plano de aula",
+      "id": "939b5fb4-2579-49f2-90c4-b2c5b972e7d0",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.007/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.007",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "8 - Validações Matrizes sem Comissão Coordenadora",
+      "id": "1360383f-f463-423f-bbe6-d8869e7dbb64",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.008/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.008",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "9 - Validações Faturamento",
+      "id": "7f865012-b184-4c8e-8a09-b5bfe9f8d3aa",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.009/1/T?parameters=CODPERLET=2017/1;NUM_PARCELA=1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.009",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "CODPERLET=2017/1;NUM_PARCELA=1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "10 - Validações Estrutura Fìsica Cadastrada",
+      "id": "2e6a84fa-909b-4a2f-8b7b-39be4d9cadf2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.010/1/T",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.010",
+            "1",
+            "T"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "11 - Validações Conferência de Professores e Usuários",
+      "id": "baef2718-c261-4bc5-a72b-5f6800d7a914",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.011/1/T?parameters=PeriodoLetivo_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.011",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "PeriodoLetivo_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "12 - Validações Conferência de Alunos e Usuários",
+      "id": "68fa497c-b1c6-4d6b-abdf-6b6b3f4edea7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.012/1/T?parameters=PeriodoLetivo_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.012",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "PeriodoLetivo_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "13 - Validações Alunos inseridos em matrizes em que não há oferta de turma/ disciplina",
+      "id": "cfdd8824-ef75-4225-994d-bceb1931e412",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.013/1/T?parameters=PERIODOLETIVO_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.013",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "PERIODOLETIVO_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "14 - Validações Alunos sem Matrícula em Disciplina",
+      "id": "67230cbc-ba56-4edb-b313-560337c39d0c",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.014/1/T?parameters=CODPERLET=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.014",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "CODPERLET=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "15 - Validações Análise de Alunos e Ofertas",
+      "id": "f81dac34-ec53-4026-9878-16c0b7880fdd",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.015/1/T?parameters=PERIODOLETIVO_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.015",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "PERIODOLETIVO_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "16 - Validações Analise Choques de Horario por Aluno",
+      "id": "dadf760f-8b47-4852-a532-a88ffa2c75c4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.016/1/T?parameters=PeriodoLetivo_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.016",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "PeriodoLetivo_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "17 - Validações Analise Choques de Horario por Aluno (Somente Choques)",
+      "id": "ee8012af-9093-442e-9388-1838e855c02f",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.017/1/T?parameters=PeriodoLetivo_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.017",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "PeriodoLetivo_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "18 - Validações Alunos com status Matricula não confirmada com boleto 1 pago",
+      "id": "615a13f0-9ac1-4cfe-8ffe-8c6fac49db76",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.018/1/T?parameters=CODTIPOCURSO=4;PERIODOLETIVO_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.018",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "CODTIPOCURSO=4;PERIODOLETIVO_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "19 - Validações Alunos com status Matriculado sem disciplinas",
+      "id": "8b994230-bf04-4b1d-bae7-29cfee1dc7e0",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.019/1/T?parameters=CODCOLIGADA=1;CODTIPOCURSO=4;PERIODOLETIVO_S=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.019",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "CODCOLIGADA=1;CODTIPOCURSO=4;PERIODOLETIVO_S=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "20 - Validações Tabelas de Preços (Análise Geral)",
+      "id": "c04d6519-06a8-4dd1-80c5-be9dd224ddfd",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.020/1/T?parameters=CODCOLIGADA=1;PERIODOLETIVO_s=2017/1",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "CHECKLIST.IA.020",
+            "1",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "CODCOLIGADA=1;PERIODOLETIVO_s=2017/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "totvs",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "mestre",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "c5c0e284-dea6-4880-ae2f-42e29d3b6d1c",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "79f97713-63c6-4af3-83b7-fe8a25fa6397",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}

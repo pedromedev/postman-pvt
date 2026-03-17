@@ -1,0 +1,34 @@
+{
+  "info": {
+    "_postman_id": "d280a32b-3ee3-42b5-9c17-98b4c35cf915",
+    "name": "PROVIG",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Adiantamento",
+      "id": "db5ea03c-874c-4a63-8be1-9dd90510b1be",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://hml-integracoes.protege.com.br/csp/provig-rest/Adiantamento/",
+          "protocol": "https",
+          "host": [
+            "hml-integracoes",
+            "protege",
+            "com",
+            "br"
+          ],
+          "path": [
+            "csp",
+            "provig-rest",
+            "Adiantamento",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,3141 @@
+{
+  "info": {
+    "_postman_id": "8d7ec117-e1d5-488d-84de-d1487a1435e2",
+    "name": "PVT",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Educacional",
+      "item": [
+        {
+          "name": "Agente Notas",
+          "item": [
+            {
+              "name": "Listar Professores",
+              "id": "69b2b4d3-2b77-4da7-acc1-5cf4318ee5cc",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/n8n.01/0/T",
+                  "host": [
+                    "{{URL}}"
+                  ],
+                  "path": [
+                    "api",
+                    "framework",
+                    "v1",
+                    "consultaSQLServer",
+                    "RealizaConsulta",
+                    "n8n.01",
+                    "0",
+                    "T"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Buscar Professor",
+              "id": "503a5bbe-d2d2-40d2-934d-c35db8307199",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/n8n.02/0/T?parameters=CPF=01381027679",
+                  "host": [
+                    "{{URL}}"
+                  ],
+                  "path": [
+                    "api",
+                    "framework",
+                    "v1",
+                    "consultaSQLServer",
+                    "RealizaConsulta",
+                    "n8n.02",
+                    "0",
+                    "T"
+                  ],
+                  "query": [
+                    {
+                      "key": "parameters",
+                      "value": "CPF=01381027679"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Listar Turma Professor",
+              "id": "b65503c5-e724-4e67-8d70-82bb6d40cc58",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/n8n.03/0/T?parameters=CODPROF=2869",
+                  "host": [
+                    "{{URL}}"
+                  ],
+                  "path": [
+                    "api",
+                    "framework",
+                    "v1",
+                    "consultaSQLServer",
+                    "RealizaConsulta",
+                    "n8n.03",
+                    "0",
+                    "T"
+                  ],
+                  "query": [
+                    {
+                      "key": "parameters",
+                      "value": "CODPROF=2869"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Listar Alunos c/ Notas Pendentes",
+              "id": "60854e04-65ac-44d1-83df-53b59d0448f3",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/n8n.04/0/T?parameters=CODPROF=2869",
+                  "host": [
+                    "{{URL}}"
+                  ],
+                  "path": [
+                    "api",
+                    "framework",
+                    "v1",
+                    "consultaSQLServer",
+                    "RealizaConsulta",
+                    "n8n.04",
+                    "0",
+                    "T"
+                  ],
+                  "query": [
+                    {
+                      "key": "parameters",
+                      "value": "CODPROF=2869"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Criar Nota",
+              "id": "7be5ea48-63c0-4957-ae4a-60bc8b4d2624",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "CODCOLIGADA",
+                    "value": "1",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n \"CODCOLIGADA\": 1,\r\n \"IDTURMADISC\": 45581,\r\n \"CODPROVA\": 0, //PROVA DO ALUNO\r\n \"CODETAPA\": 2,\r\n \"TIPOETAPA\": \"N\",\r\n \"NOTA\": 10, // NOTA DO ALUNO \r\n \"COMENTARIO\": \"Nota lançada pelo n8n\",\r\n \"RA\": \"2015103105\" //RESGISTRO ACADEMICO DO ALUNO\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{URL}}/RMSRestDataServer/rest/EduNotasData",
+                  "host": [
+                    "{{URL}}"
+                  ],
+                  "path": [
+                    "RMSRestDataServer",
+                    "rest",
+                    "EduNotasData"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ],
+          "id": "b8b0e1e8-1726-455f-9d32-6adc47ce4ed0"
+        },
+        {
+          "name": "Matricula e Avaliação",
+          "item": [
+            {
+              "name": "New Request",
+              "id": "16cf18f4-c488-4740-bd97-fa1c64c97ac6",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{URL}}/RMSRestDataServer/rest/EduFrequencia",
+                  "host": [
+                    "{{URL}}"
+                  ],
+                  "path": [
+                    "RMSRestDataServer",
+                    "rest",
+                    "EduFrequencia"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ],
+          "id": "5cb05b1a-1f32-4d0f-9656-c0d3466d016b"
+        },
+        {
+          "name": "Curso",
+          "id": "35d91dd9-a1a5-4bca-8697-d1e06d2cfe2c",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduCursoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduCursoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Curso",
+          "id": "8121d293-165f-4aa7-ae2f-960deee32882",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"FSH01\",\r\n    \"NOME\": \"Fisica Hugo\",\r\n    \"CODTIPOCURSO\": 1,\r\n    \"ENVIARCENSO\": 0,\r\n    \"COMPLEMENTO\": null,\r\n    \"CODCURINEP\": null,\r\n    \"DECRETO\": null,\r\n    \"REGCONTRATO\": null,\r\n    \"DESCRICAO\": null,\r\n    \"CFGMATRICULA\": null,\r\n    \"HABILITACAO\": null,\r\n    \"CAPES\": null,\r\n    \"CURPRESDIST\": null,\r\n    \"CODMODALIDADECURSO\": null,\r\n    \"MASCARATURMA\": null,\r\n    \"IDEIXOTECNOLOGICO\": null,\r\n    \"TIPOOFERTA\": null,\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduCursoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduCursoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Habilitacao",
+          "id": "f5be2ed3-348d-459a-be3c-b008c9caa1c8",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduHabilitacaoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduHabilitacaoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Habilitacao",
+          "id": "34d2156e-af24-4378-a259-5bcb693eb9e2",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"NOME\": \"Bacharelado\",\r\n    \"CODCURSO\": \"CC\",\r\n    \"NOMECURSO\": \"Ciência da Computação\",\r\n    \"CURRICULODIGITAL\": \"S\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduHabilitacaoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduHabilitacaoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Disciplinas",
+          "id": "efd1af6f-9ae6-4c3b-8a4d-ebf806c130a2",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduDisciplinaData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduDisciplinaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Disciplinas",
+          "id": "52632263-7233-4b60-b862-27216c64a204",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"CODCOLIGADA\": 1,\r\n  \"CODDISC\": \"CC020\",\r\n  \"NOME\": \"Estrutura de Dados\",\r\n  \"NOMEREDUZIDO\": null,\r\n  \"CH\": 80,\r\n  \"CODGRUPOCOMPLEMENTO\": null,\r\n  \"ESTAGIO\": \"N\",\r\n  \"CODTIPOCURSO\": 1,\r\n  \"ITINERARIOFORMATIVO\": \"N\",\r\n  \"CODDISCCENSO\": null,\r\n  \"CHEXTENSAO\": null,\r\n  \"CODDISCHIST\": null,\r\n  \"COMPLEMENTO\": null,\r\n  \"NUMCREDITOS\": null,\r\n  \"OBJETIVO\": null,\r\n  \"DECIMAIS\": null,\r\n  \"CHESTAGIO\": null,\r\n  \"CURSOLIVRE\": null,\r\n  \"TIPOAULA\": null,\r\n  \"TIPODISCPROVAO\": null,\r\n  \"TIPONOTA\": null,\r\n  \"CHTEORICA\": null,\r\n  \"CHPRATICA\": null,\r\n  \"CHLABORATORIAL\": null,\r\n  \"CODEVENTO\": null,\r\n  \"RECCREATEDBY\": null,\r\n  \"RECCREATEDON\": null,\r\n  \"RECMODIFIEDBY\": null,\r\n  \"RECMODIFIEDON\": null,\r\n  \"IDGRUPOCOMPLEMENTO\": null,\r\n  \"CHTRABALHOCAMPO\": null,\r\n  \"CHSEMINARIO\": null,\r\n  \"CHORIENTACAOTUTORIAL\": null,\r\n  \"CHTEORICOPRATICA\": null\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduDisciplinaData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduDisciplinaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Matriz (grade)",
+          "id": "e3996f25-60d4-4f74-8653-72bde5b23db5",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduGradeData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduGradeData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Matriz",
+          "id": "4247aefb-8285-4df2-969c-196fdec9ea65",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODGRADE\": \"1\",\r\n    \"DESCRICAO\": \"CC2025\",\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"CC\",\r\n    \"CURSO\": \"Ciência da Computação\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"HABILITACAO\": \"Bacharelado\",\r\n    \"DTINICIO\": \"2025-06-01T00:00:00-03:00\",\r\n    \"DTFIM\": \"2030-06-01T00:00:00-03:00\",\r\n    \"CARGAHORARIA\": 3200.0000,\r\n    \"CONTROLEVAGAS\": \"1\",\r\n    \"STATUS\": \"0\",\r\n    \"TIPOATIVIDADECURRICULAR\": \"H\",\r\n    \"TIPOELETIVA\": \"H\",\r\n    \"TIPOOPTATIVA\": \"H\",\r\n    \"REGIME\": \"S\",\r\n    \"MAXCREDPERIODO\": 800.0000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduGradeData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduGradeData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Matriz curricular (grade disciplinas)",
+          "id": "45fb8427-f4a9-4caf-abe7-8d1091a3a614",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduDiscGradeData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduDiscGradeData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Matriz curricular",
+          "id": "715ff2dd-bdc6-4ad1-92e0-537f493fe290",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"CC\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODGRADE\": \"4\",\r\n    \"CODPERIODO\": 1,\r\n    \"CODDISC\": \"CC006\",\r\n    \"CH\": null,\r\n    \"DISCIPLINATCC\": \"N\",\r\n    \"TCCEMGRUPO\": \"N\",\r\n    \"NOMECURSO\": \"Ciência da Computação\",\r\n    \"NOMEHABILITACAO\": \"Bacharelado\",\r\n    \"NOMEDISCIPLINA\": \"Sistemas Operacionais\",\r\n    \"IDGRUPOCOMPLEMENTO\": null,\r\n    \"CODGRUPOCOMPLEMENTO\": null,\r\n    \"OBJETIVODISCIPLINA\": null,\r\n    \"CHDISCIPLINA\": 40.0000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduDiscGradeData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduDiscGradeData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Periodo",
+          "id": "acf3feef-8788-475e-a5f1-fddfdc592033",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduPeriodoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Periodo Copy",
+          "id": "5764232a-5019-4e29-8a7e-97adb47a4d04",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"CC\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODGRADE\": \"1\",\r\n    \"CODPERIODO\": 7,\r\n    \"DESCRICAO\": \"Setimo\",\r\n    \"ANOREF\": null,\r\n    \"VALORELETIVA\": null,\r\n    \"VALOROPTATIVA\": null\r\n} ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduPeriodoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EduNotaData",
+          "id": "fe321411-745c-42f5-96fe-3bd30c2cb9ed",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "PAGE",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduNotasData?limit=10&start=0",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduNotasData"
+              ],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "start",
+                  "value": "0"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EduNotaData",
+          "id": "ac752b58-1105-4220-935a-2290f332127e",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n \"CODCOLIGADA\": 1,\r\n \"IDTURMADISC\": 45581,\r\n \"CODPROVA\": 0, //PROVA DO ALUNO\r\n \"CODETAPA\": 2,\r\n \"TIPOETAPA\": \"N\",\r\n \"NOTA\": 10, // NOTA DO ALUNO \r\n \"COMENTARIO\": \"Nota Ajustada Via P21 NºCaso 10\",\r\n \"RA\": \"2015103105\" //RESGISTRO ACADEMICO DO ALUNO\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduNotasData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduNotasData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EduNotaEtapaData",
+          "id": "fe7a7660-965e-46f6-95ac-b495afd59de2",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduNotaEtapaData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduNotaEtapaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EduNotaEtapaData",
+          "id": "d48b6650-8594-442f-a316-560bf4cef1a5",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n \"CODCOLIGADA\": 1, // COLIGADA\r\n \"IDTURMADISC\": 81451,\r\n \"CODPROVA\": 44, //PROVA DO ALUNO\r\n \"CODETAPA\": 1,\r\n \"TIPOETAPA\": \"N\",\r\n \"NOTA\": 4.5, // NOTA DO ALUNO \r\n \"COMENTARIO\": \"Nota Ajustada Via P21 NºCaso 10\",\r\n \"RA\": \"0028238\" //RESGISTRO ACADEMICO DO ALUNO\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduNotaEtapaData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduNotaEtapaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Prova",
+          "id": "eb3314f4-f6eb-4deb-aa1a-db7521113a22",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "192.168.1.123:8051/RMSRestDataServer/rest/TstProvaData",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "123"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "TstProvaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar Nota",
+          "id": "45ef3535-0b89-4090-b6ee-ec8ed87e73dd",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/EduNotasData/1$_$1$_$5$_$N$_$19398$_$2015101386",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduNotasData",
+                "1$_$1$_$5$_$N$_$19398$_$2015101386"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Prova",
+          "id": "a8c36d1e-5e3c-459a-9bac-6e544a3a43d4",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"1$_$17\",\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODPROVA\": \"17\",\r\n    \"NOME\": \"TESTE 2\",\r\n    \"DESCRICAO\": \"teste\",\r\n    \"CONFIDENCIAL\": \"F\",\r\n    \"CODIDIOMA\": null,\r\n    \"NOMEIDIOMA\": null,\r\n    \"DISPEXECUCAO\": \"F\",\r\n    \"PROVADINAMICA\": \"F\",\r\n    \"ATIVA\": \"T\",\r\n    \"TEMPO\": null,\r\n    \"CORFUNDO\": null,\r\n    \"NUMQUESTOES\": null,\r\n    \"DEFNUMQUESTOES\": null,\r\n    \"AVISO\": null,\r\n    \"REPETICAOAVISO\": null,\r\n    \"NOTAMINIMA\": 5,\r\n    \"TIPOPROVA\": \"A\",\r\n    \"EXIBIRRESULTADO\": null,\r\n    \"GRUPOPROVA\": null,\r\n    \"PERMITEMUDARTELA\": null,\r\n    \"CODPROVAAUTO\": null,\r\n    \"PERMITEREABRIR\": null,\r\n    \"PERMITEIMPRIMIR\": null,\r\n    \"IDCLASSIFICACAO\": null,\r\n    \"NOMEACTION\": null,\r\n    \"PARAMACTION\": null,\r\n    \"EXIBIRTESTIS\": null,\r\n    \"QUESTOESOBRIGATORIAS\": null,\r\n    \"DESABILITACALC\": null,\r\n    \"CLASSIFICACAO\": null,\r\n    \"DESABILITACOMENTARIO\": null,\r\n    \"ATUALIZARIDIOMA\": null,\r\n    \"INSTRUCOES\": null,\r\n    \"IMPEDEREABRIR\": null\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8051/RMSRestDataServer/rest/TstProvaData",
+              "host": [
+                "localhost"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "TstProvaData"
+              ],
+              "query": [
+                {
+                  "key": "CODCOLIGADA",
+                  "value": "1",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Frequencia",
+          "id": "f4c7a59d-5277-488f-8649-a3a2a7170681",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true,
+            "disabledSystemHeaders": {}
+          },
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "Pvt@2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "bruno.amorim",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "IDTURMADISC",
+                "value": "16767",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "CODETAPA",
+                "value": "1",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "DATA",
+                "value": "2016-03-21 00:00:00.000",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "DATAFINAL",
+                "value": "2016-03-21 00:00:00.000",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduFrequenciaDiariaData/1$_$16767$_$1$_$2016-03-21 00:00:00.000$_$2016-03-21 00:00:00.000",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduFrequenciaDiariaData",
+                "1$_$16767$_$1$_$2016-03-21 00:00:00.000$_$2016-03-21 00:00:00.000"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Frequencia MD",
+          "id": "70b37b05-70b5-43e2-8127-976ce44cd550",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"ZMDLOGINTEGRAFREQUENCIA\": [\r\n        {\r\n            \"RA\": \"2016000566\",\r\n            \"IDTURMADISC\": 16767,\r\n            \"DATA_FREQ\": \"2016-03-28 00:00:00.000\",\r\n            \"CODCOLIGADA\": 1,\r\n            \"IDHORARIOTURMA\": 478\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/RMSPRJ4227840Server",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "RMSPRJ4227840Server"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Frequencia MD Copy",
+          "id": "ab24c919-bb0b-459d-801a-a1918769a5cc",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"ZMDLOGINTEGRAFREQUENCIA\": [\r\n        {\r\n            \"RA\": \"2016000566\",\r\n            \"IDTURMADISC\": 16767,\r\n            \"DATA_FREQ\": \"2016-03-28 00:00:00.000\",\r\n            \"CODCOLIGADA\": 1,\r\n            \"IDHORARIOTURMA\": 478\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/RMSPRJ4227840Server",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "RMSPRJ4227840Server"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Frequencia MD",
+          "id": "107f067d-fd8c-4e60-b016-f8b22b41ce34",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "Pvt@2025!",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "bruno.amorim",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "IDTURMADISC",
+                "value": "16767",
+                "type": "text"
+              },
+              {
+                "key": "CODETAPA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "DATA",
+                "value": "2016-03-21 00:00:00.000",
+                "type": "text"
+              },
+              {
+                "key": "DATAFINAL",
+                "value": "2016-03-21 00:00:00.000",
+                "type": "text"
+              },
+              {
+                "key": "CODTIPOCURSO",
+                "value": "8",
+                "type": "text"
+              },
+              {
+                "key": "CODFILIAL",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "AULASDADAS",
+                "value": "24",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"RA\": \"2016000566\",\r\n    \"IDTURMADISC\": 16767,\r\n    \"DATA\": \"2016-03-21 00:00:00.000\",\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDHORARIOTURMA\": 480,\r\n    \"PRESENCA\": \"A\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/RMSPRJ4227840Server",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "RMSPRJ4227840Server"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Frequencia SOAP",
+          "id": "90b75b15-505b-43a8-b0a1-f93f454cf4c9",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/xml"
+              },
+              {
+                "key": "SOAPAction",
+                "value": "http://www.totvs.com/IwsDataServer/SaveRecord"
+              },
+              {
+                "key": "Authorization",
+                "value": "Basic bWVzdHJlOnRvdHZz"
+              },
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "CODTIPOCURSO",
+                "value": "8",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "CODUSUARIO",
+                "value": "bruno.amorim",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:tot=\"http://www.totvs.com/\">\n   <soapenv:Header/>\n   <soapenv:Body>\n      <tot:SaveRecord>\n         <!--Optional:-->\n         <tot:DataServerName>EduFrequenciaDiariaWSData</tot:DataServerName>\n         <!--Optional:-->\n         <tot:XML>\n         <![CDATA[\n <EduFrequenciaDiaria xmlns=\"http://tempuri.org/EduFrequenciaDiaria.xsd\">\n <SFREQUENCIA>\n <CODCOLIGADA>1</CODCOLIGADA>\n <IDTURMADISC>16767</IDTURMADISC>\n <IDHORARIOTURMA>478</IDHORARIOTURMA>\n <RA>2016000566</RA>\n <PRESENCA>A</PRESENCA>\n <DATA>2016-03-30T00:00:00</DATA>\n </SFREQUENCIA>\n <SFREQUENCIA>\n <CODCOLIGADA>1</CODCOLIGADA>\n <IDTURMADISC>16767</IDTURMADISC>\n <IDHORARIOTURMA>478</IDHORARIOTURMA>\n <RA>2016000566</RA>\n <PRESENCA>A</PRESENCA>\n <DATA>2016-03-30T00:00:00</DATA>\n </SFREQUENCIA>\n <AlunosFreq>\n <CODCOLIGADA>1</CODCOLIGADA>\n <RA>2016000566</RA>\n <IDTURMADISC>16767</IDTURMADISC>\n <IDTURMADISCORIGEM></IDTURMADISCORIGEM>\n </AlunosFreq>\n <PARAMS>\n <CODCOLIGADA>1</CODCOLIGADA>\n <IDTURMADISC>16767</IDTURMADISC>\n <CODETAPA>1</CODETAPA>\n <AULASDADAS>24</AULASDADAS>\n <CODSUBTURMA></CODSUBTURMA>\n </PARAMS>\n </EduFrequenciaDiaria>]]>\n         </tot:XML>\n         <!--Optional:-->\n         <tot:Contexto>CODCOLIGADA=1;CODFILIAL=1;CODTIPOCURSO=8;CODSISTEMA=S</tot:Contexto>\n      </tot:SaveRecord>\n   </soapenv:Body>\n</soapenv:Envelope>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/wsDataServer/IwsDataServer",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "wsDataServer",
+                "IwsDataServer"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Frequencia SOAP",
+          "id": "64152e4a-11fc-43d6-8311-7f4d05e3f1db",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "Pvt@2025!",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "bruno.amorim",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/xml"
+              },
+              {
+                "key": "SOAPAction",
+                "value": "http://www.totvs.com/IwsDataServer/SaveRecord"
+              },
+              {
+                "key": "Authorization",
+                "value": "Basic bWVzdHJlOnRvdHZz"
+              },
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "CODTIPOCURSO",
+                "value": "8",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "CODUSUARIO",
+                "value": "bruno.amorim",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "http://192.168.1.11:8051/wsDataServer/IwsDataServer/1$_$478$_$16767$_$2016000566$_$30/03/2016 00:00:00",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "wsDataServer",
+                "IwsDataServer",
+                "1$_$478$_$16767$_$2016000566$_$30",
+                "03",
+                "2016 00:00:00"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reconhecimento de Demanda",
+          "id": "9a3d22a6-e6f7-4fcc-8290-90179be1e5c6",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.11:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/CHECKLIST.IA.001/1/G?parameters=CODTIPOCURSO=1;CODCOLIGADA=1",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "api",
+                "framework",
+                "v1",
+                "consultaSQLServer",
+                "RealizaConsulta",
+                "CHECKLIST.IA.001",
+                "1",
+                "G"
+              ],
+              "query": [
+                {
+                  "key": "parameters",
+                  "value": "CODTIPOCURSO=1;CODCOLIGADA=1"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "12bbf498-acb3-4d1c-8837-f6ca69acd28e"
+    },
+    {
+      "name": "Educacional 2",
+      "item": [
+        {
+          "name": "PeriodoLetivo",
+          "id": "2391deed-2622-4409-b683-e1a057c2592e",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduPLetivoData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduPLetivoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PeriodoLetivo",
+          "id": "8d6ceb41-89fe-42a1-8ae0-7100b19d8a85",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n            \"CODCOLIGADA\": 1,\r\n            \"IDPERLET\": 2,\r\n            \"CODPERLET\": \"2026/1\",\r\n            \"DESCRICAO\": \"PERIODO LETIVO 1 SEMESTRE 2026\",\r\n            \"ENCERRADO\": \"N\",\r\n            \"DTINICIO\": \"2026-01-01T00:00:00-03:00\",\r\n            \"DTFIM\": \"2026-06-01T00:00:00-03:00\",\r\n            \"DTPREVISTA\": \"2026-06-01T00:00:00-03:00\",\r\n            \"DTVALIDADECARTEIRINHA\": null,\r\n            \"EXIBIRPORTAL\": \"S\",\r\n            \"EXIBIRPORTALALUNO\": \"S\",\r\n            \"NOMEFILIAL\": \"Pvt Software\",\r\n            \"NOMETIPOCURSO\": \"Graduação\",\r\n            \"CODFILIAL\": 1,\r\n            \"CODTIPOCURSO\": 1\r\n        }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduPLetivoData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduPLetivoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Turma",
+          "id": "6710d246-c60d-4c43-815f-41f31d35c93f",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduTurmaData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduTurmaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Turma",
+          "id": "71507384-0ddb-491e-a602-9ce4e7567eca",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODPERLET\": \"2026/2\",\r\n    \"DTINICIOPLETIVO\": \"2025-07-01T00:00:00-03:00\",\r\n    \"CODTURMA\": \"CCM03A\",\r\n    \"CODCURSO\": \"CC\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODGRADE\": \"1\",\r\n    \"DESCGRADE\": \"CC2025\",\r\n    \"TURNO\": \"Matutino\",\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODFILIAL\": 1,\r\n    \"IDPERLET\": 1,\r\n    \"IDHABILITACAOFILIAL\": 1,\r\n    \"MAXALUNOS\": 50,\r\n    \"DTINICIAL\": \"2026-06-09T00:00:00-03:00\",\r\n    \"DTFINAL\": \"2026-12-30T00:00:00-03:00\",\r\n    \"CODTIPOCURSO\": 1,\r\n    \"CONTROLEVAGAS\": \"1\",\r\n    \"TIPOMEDIACAO\": 1,\r\n    \"BALANCEAMENTOMATHABILITA\": \"N\",\r\n    \"BALANCEAMENTOMATORDEM\": 0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduTurmaData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduTurmaData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TurmaDisciplina",
+          "id": "4558afc1-50d3-47af-9974-81bd4ac69420",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduTurmaDiscData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduTurmaDiscData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TurmaDisciplina",
+          "id": "9611846d-f22f-48dc-bd99-008abeb883f1",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODFILIAL\": 1,\r\n    \"IDTURMADISC\": 2,\r\n    \"IDPERLET\": 1,\r\n    \"CODPERLET\": \"2026/2\",\r\n    \"DTINICIOPLETIVO\": \"2025-07-01T00:00:00-03:00\",\r\n    \"CODTURMA\": \"CCM02A\",\r\n    \"CODDISC\": \"CC002\",\r\n    \"NOMEDISC\": \"Algebra Linear\",\r\n    \"CODCURSO\": \"CC\",\r\n    \"NOMECURSO\": \"Ciência da Computação\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"NOMEHABILITACAO\": \"Bacharelado\",\r\n    \"CODGRADE\": \"1\",\r\n    \"DESCGRADE\": \"CC2025\",\r\n    \"NOMETURNO\": \"Matutino\",\r\n    \"IDHABILITACAOFILIAL\": 1,\r\n    \"TURNODISCIPLINA\": \"Matutino\",\r\n    \"ADICIONALNOTURNO\": \"N\",\r\n    \"ADICIONALEXTRA\": \"N\",\r\n    \"DISPONIVELMATRICULA\": \"S\",\r\n    \"CODTURNO\": 1,\r\n    \"GERENCIAL\": \"N\",\r\n    \"ATIVA\": \"S\",\r\n    \"CODTIPOCURSO\": 1,\r\n    \"MAXALUNOS\": 50,\r\n    \"CODPERIODO\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduTurmaDiscData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduTurmaDiscData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Parametrização por Curso",
+          "id": "79668e18-9e46-4dd3-8846-e08d1c240d69",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduHabilitacaoFilialPLData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduHabilitacaoFilialPLData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Parametrização por Curso",
+          "id": "76b7a917-594c-47bd-a6c5-cd3e4f191028",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODFILIAL",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDPERLET\": 1,\r\n    \"IDHABILITACAOFILIAL\": 1,\r\n    \"CODPERLET\": \"01/2026\",\r\n    \"CODCURSO\": \"CC\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODGRADE\": \"1\",\r\n    \"CODTURNO\": 1,\r\n    \"TURNO\": \"Matutino\",\r\n    \"DTINICIOALTERACAOPROGRAMA\": \"2025-06-09T00:00:00-03:00\",\r\n    \"HRINICIOALTERACAOPROGRAMA\": \"00:00\",\r\n    \"DTINIMATRICCENTRALCANDIDATO\": \"2025-06-09T00:00:00-03:00\",\r\n    \"HRINIMATRICCENTRALCANDIDATO\": \"00:00\",\r\n    \"DTINICIOMATRICULA\": \"2025-06-09T00:00:00-03:00\",\r\n    \"HRINICIOMATRICULA\": \"00:00\",\r\n    \"PERMITEMATFILIALDIF\": \"S\",\r\n    \"USASUGESTAODISCIPLINACURSO\": \"N\",\r\n    \"SUGESTTURMADIF\": \"N\",\r\n    \"SUGESTTURNODIF\": \"N\",\r\n    \"SUGESTGRADEDIF\": \"N\",\r\n    \"SUGESTHABILITACAODIF\": \"N\",\r\n    \"SUGESTCURSODIF\": \"N\",\r\n    \"SELECTURMASLIVRES\": \"N\",\r\n    \"MOSTRARDISCOPTELESDD\": \"N\",\r\n    \"DESCONSIDERARREQDISC\": \"N\",\r\n    \"FILIALDIFPRESENCIAL\": \"N\",\r\n    \"FILIALDIFPORTAL\": \"N\",\r\n    \"EXIBIRTURDISCEMCURSO\": \"N\",\r\n    \"EXIBIREQUIVALENTE\": \"N\",\r\n    \"EQUIVTURNOS\": \"N\",\r\n    \"EQUIVMATRIZES\": \"N\",\r\n    \"EQUIVCURSOS\": \"N\",\r\n    \"EQUIVHABILITACOES\": \"N\",\r\n    \"EQUIVNIVELENSINO\": \"N\",\r\n    \"CODFILIAL\": 1,\r\n    \"EXIBIRITINERARIONAMATRICULA\": \"N\",\r\n    \"UTILIZARAGRUPAMENTOITINERARIO\": \"N\",\r\n    \"OCULTARQUADROHORARIOMATRICWEB\": \"N\",\r\n    \"UTZESCOLHATURMADISCIPLINAITPRT\": \"N\",\r\n    \"PERMITEMATNIVELENSINODIF\": \"N\",\r\n    \"SUGESTCOLIGADADIF\": \"N\",\r\n    \"EXIGEFIADOR\": \"N\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduHabilitacaoFilialPLData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduHabilitacaoFilialPLData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ReponderProva",
+          "id": "70a3ff61-abb2-41d9-8297-b4d49d9feaf9",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "192.168.1.123:8051/RMSRestDataServer/rest/TstProvasAnexoCandidatosData",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "123"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "TstProvasAnexoCandidatosData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PerguntaProva",
+          "id": "4bb8792f-f171-4770-ad76-0ffbd4b55991",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "Jean@2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "jean.pissineli",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8051/RMSRestDataServer/rest/tstquestoesanexodata",
+              "host": [
+                "localhost"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "tstquestoesanexodata"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PerguntaProva",
+          "id": "9f37f022-517b-438a-8915-74d14cb2d29f",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "jean.pissineli",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "Jean@2025",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODQUESTAO\": \"1668\",\r\n    \"CODAREA\": \"1\",\r\n    \"CODMATERIA\": \"1\",\r\n    \"GRAUDIFICULDADE\": null,\r\n    \"TEXTO\": \"Totvs Gestao Financeira -> Parametrização: Cadastro de Tipo de Documento, Conta Caixa, Valores de Integracao, Natureza Orcamentaria Financeira, Centro de Custo, Meios de Pagamento e Tabelas Opcionais\",\r\n    \"IDIMAGEM\": null,\r\n    \"TIPOQUESTAO\": \"A\",\r\n    \"TIPOPROVA\": \"B\",\r\n    \"ATIVA\": \"T\",\r\n    \"PESO\": 1.0000,\r\n    \"IDMEMOABERTACORRETA\": null,\r\n    \"ESTILOMULTIPLA\": null,\r\n    \"NOMEACTION\": null,\r\n    \"PARAMACTION\": null,\r\n    \"EXIBIRTESTIS\": null,\r\n    \"USARDROPDOWNQUESTAO\": null,\r\n    \"ULTALTDATA\": \"2021-04-13T16:05:00.01-03:00\",\r\n    \"ULTALTUSUARIO\": \"mestre\",\r\n    \"NOMEAREA\": \"Mapa de Conhecimento\",\r\n    \"NOMEMATERIA\": \"Totvs Gestao Financeira\",\r\n    \"ACERTOS\": 0,\r\n    \"ERROS\": 25,\r\n    \"TOTAL\": null,\r\n    \"TOTALPROVAS\": null,\r\n    \"PRIMAPLIC\": \"2021-04-27T17:29:25.737-03:00\",\r\n    \"ULTAPLIC\": \"2021-08-09T12:56:23.523-03:00\",\r\n    \"IMAGEM\": null,\r\n    \"VALMEMO\": null,\r\n    \"NUMEROLINHAS\": null,\r\n    \"CONTROLE\": \"0\",\r\n    \"NOMENIVELDIF\": null,\r\n    \"CLASSIFICACAO\": null,\r\n    \"NOMEIDIOMA\": null,\r\n    \"CODIDIOMA\": null,\r\n    \"ATUALIZARIDIOMA\": null,\r\n    \"BQuestaoClassif\": [],\r\n    \"BOPCAO\": [\r\n        {\r\n            \"id\": \"1$_$A$_$1$_$1$_$17\",\r\n            \"parent_id\": \"1$_$1$_$1$_$17\",\r\n            \"CODCOLIGADA\": 1,\r\n            \"CODOPCAO\": \"A\",\r\n            \"CODQUESTAO\": \"1668\",\r\n            \"CODAREA\": \"1\",\r\n            \"CODMATERIA\": \"1\",\r\n            \"INDCORRETA\": \"F\",\r\n            \"SEQORDEM\": 1,\r\n            \"PERCPESO\": 0.0000,\r\n            \"TEXTO\": \"Nao Conhece\",\r\n            \"CODIDIOMA\": null,\r\n            \"NOMEIDIOMA\": null\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8051/RMSRestDataServer/rest/tstquestoesanexodata",
+              "host": [
+                "localhost"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "tstquestoesanexodata"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PerguntaProva com opções",
+          "id": "6cb9781b-73c4-494a-bf2c-1c4b61c8cdd9",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "jean.pissineli",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "Jean@2025",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8051/RMSRestDataServer/rest/tstquestoesanexodata/1$_$1$_$1$_$1",
+              "host": [
+                "localhost"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "tstquestoesanexodata",
+                "1$_$1$_$1$_$1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opções Pergunta Copy",
+          "id": "48e193fe-c026-4021-9844-43450bef41f1",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "Pedro@2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.11:8051/RMSRestDataServer/rest/EduValorRespostaGabaritoData",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "EduValorRespostaGabaritoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getSchema",
+          "id": "c597c3fa-c252-43e5-9dbd-f6be15d9f367",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "\r\n    {\r\n            \"id\": -1,\r\n            \"CODCOLIGADA\": 1,\r\n            \"CLIENTEVIP\": \"F\",\r\n            \"CODPACIENTE\": 1,\r\n            \"NOMEPACIENTE\": \"Pedro Medici Macedo Valldares\",\r\n            \"SEXO\": \"M\",\r\n            \"DATANASC\": \"1999-01-02T00:00:00-03:00\",\r\n            \"NOMEMAE\": \"Maria Goretti Medici Macedo\",\r\n            \"UFNATURALIDADE\": \"ES\",\r\n            \"CELULAR\": \"27997531702\",\r\n            \"EMAIL\": \"pedromedicimv@gmail.com\",\r\n            \"CODRELIGIOES\": 1,\r\n            \"CODGRAUINSTRUCAO\": 6,\r\n            \"CODRACACOR\": 2,\r\n            \"TPCERTIDAO\": 1,\r\n            \"CPF\": \"19165637089\",\r\n            \"RECCREATEDBY\": \"mestre\",\r\n            \"RECCREATEDON\": \"2025-07-01T14:50:17-03:00\",\r\n            \"RECMODIFIEDBY\": \"mestre\",\r\n            \"RECMODIFIEDON\": \"2025-07-01T14:50:17-03:00\",\r\n        }"
+            },
+            "url": {
+              "raw": "{{URL}}/service/SauAgendaAtendimentosData/schema",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "service",
+                "SauAgendaAtendimentosData",
+                "schema"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "c5eb6f64-aa0c-4f10-89e8-0433748a35a5"
+    },
+    {
+      "name": "RH",
+      "item": [
+        {
+          "name": "Evento",
+          "id": "58bb8f12-d90b-4fa9-9fb9-ceb4c77c8697",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/rmsrestdataserver/rest/FopEventoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "rmsrestdataserver",
+                "rest",
+                "FopEventoData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Evento",
+          "id": "adc14291-e0f5-4f51-8029-c742bb9c235f",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODIGO\": \"9911\",\r\n    \"DESCRICAO\": \"HORAS NORMAIS TESTE\", // nome do evento\r\n    \"CODIGOCALCULO\": 1, // enum dinamico\r\n    \"PROVDESCBASE\": \"P\", // P D B\r\n    \"VALHORDIAREF\": \"H\", // V H D R\r\n    \"PRIORIDADE\": 0,\r\n    \"CHAVE\": \"0\",\r\n    \"PORCINCID\": 1.0000 // porcentagem de incidencia\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/rmsrestdataserver/rest/FopEventoData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "rmsrestdataserver",
+                "rest",
+                "FopEventoData"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "77dfe59b-c7cc-4e6d-84a4-bf480b959a07"
+    },
+    {
+      "name": "Obras e Projetos",
+      "item": [
+        {
+          "name": "Projeto",
+          "id": "91554020-f8ec-452f-9faa-a7829d1fe133",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjPrjData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjPrjData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Projeto",
+          "id": "3e35ae40-1cde-40ae-ae2d-5f06251493a8",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n            \"CODFILIAL\": null,\r\n            \"CODPRJ\": \"002\",\r\n            \"DESCRICAO\": \"meu primeiro projeto 2\",\r\n            \"RESPONSAVEL\": null,\r\n            \"CODCOLIGADA\": 1,\r\n            \"IDPRJ\": -1,\r\n            \"CAMPOLIVRE1\": null,\r\n            \"CAMPOLIVRE2\": null,\r\n            \"CAMPOLIVRE3\": null,\r\n            \"CAMPOLIVRE4\": null,\r\n            \"CAMPOLIVREVALOR1\": null,\r\n            \"CAMPOLIVREVALOR2\": null,\r\n            \"IDCNTOF\": null,\r\n            \"CHAPARESP\": null,\r\n            \"ALIQISS\": null,\r\n            \"CODMUNICIPIO\": null,\r\n            \"TIPOPRJ\": 0,\r\n            \"IDPAI\": 1,\r\n            \"POSEQUALIZA\": null,\r\n            \"VALORPROJETO\": null,\r\n            \"EQUALIZADO\": null,\r\n            \"CODCOLCFO\": null,\r\n            \"CODCLIENTE\": null,\r\n            \"NOMECLIENTE\": null,\r\n            \"ULTIMOCALCULO\": null,\r\n            \"VALORPROJETOSEMBDI\": null,\r\n            \"TOTALINDIRETO\": null,\r\n            \"VALORBDI\": null,\r\n            \"ULTIMOCALCULOCRONOG\": null,\r\n            \"REVISAO\": 0,\r\n            \"RUA\": null,\r\n            \"NUMERO\": null,\r\n            \"COMPLEMENTO\": null,\r\n            \"BAIRRO\": null,\r\n            \"CIDADE\": null,\r\n            \"ESTADO\": null,\r\n            \"PAIS\": null,\r\n            \"CEP\": null,\r\n            \"CGC\": null,\r\n            \"INSCRESTADUAL\": null,\r\n            \"TELEFONE\": null,\r\n            \"FAX\": null,\r\n            \"TELEX\": null,\r\n            \"COMENTARIO\": null,\r\n            \"PLANILHABLOQUEADA\": null,\r\n            \"POSICAO\": 4,\r\n            \"POSICAODESC\": \"A Executar\",\r\n            \"CLASSIFICACAO\": null,\r\n            \"CODDEPARTAMENTO\": null,\r\n            \"CODCCUSTO\": null,\r\n            \"ART\": null,\r\n            \"MODELO\": 0,\r\n            \"PERMISSAO\": 1,\r\n            \"CODUSUARIO\": \"mestre\",\r\n            \"PROJETOGLOBAL\": 1,\r\n            \"DESCRICAOREVISAO\": null,\r\n            \"TIPOREVISAO\": null,\r\n            \"TIPOFASE\": 0,\r\n            \"CODPRJAUX\": null,\r\n            \"IDPAIAUX\": null,\r\n            \"PERMITIRALTESPREVMULT\": 0,\r\n            \"CNOPRJ\": null,\r\n            \"INDPRESTSRV\": 0,\r\n            \"TPPRJ\": null,\r\n            \"VERSAOBKPPRJ\": null,\r\n            \"IDPAIS\": null,\r\n            \"ULTIMAIMPORTAPROP\": null,\r\n            \"TEMFILHOREVMULTIPLA\": 0,\r\n            \"FASEPROJETO\": null,\r\n            \"DESCRICAOTIPOPROJETO\": \"Projeto Principal\",\r\n            \"CODCOLTBORCAMENTO\": null,\r\n            \"CODTBORCAMENTO\": null\r\n        }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjPrjData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjPrjData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GrupoCusto",
+          "id": "ae5a5662-ef6b-4e12-809a-4ec4298758d9",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjGisData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjGisData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GrupoCusto",
+          "id": "d00f56b0-9d14-4cc9-a71f-73061c029cde",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDPRJ\": 4,\r\n    \"IDGIS\": -1,\r\n    \"CODGIS\": \"002\",\r\n    \"DESCGIS\": \"meu segundo grupo de custo\",\r\n    \"GRUPODNER\": \"C\",\r\n    \"BDI\": 1.00000000,\r\n    \"LEISOCIAL\": 0,\r\n    \"EQUALIZAVEL\": 0,\r\n    \"PERCSOBREGRPDNER\": null,\r\n    \"CODISMINI\": null,\r\n    \"CODISMFIM\": null,\r\n    \"CODUNDDEFAULT\": null,\r\n    \"CODCPG\": null,\r\n    \"JORNADA\": null,\r\n    \"PRAZORESSUP\": null,\r\n    \"CODCOLTBORCAMENTO\": null,\r\n    \"CODTBORCAMENTO\": null,\r\n    \"CODTBGRUPOORC\": null\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjGisData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjGisData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Insumo",
+          "id": "5b0e384b-b8b1-451c-a0ee-640656778fff",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "companyId",
+                "value": "001",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjIsmData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjIsmData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Insumo",
+          "id": "5fd78943-f200-48a5-8309-f53fb8daa00e",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODISM",
+                "value": "001",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"CODCOLIGADA\": 1,\r\n  \"IDPRJ\": 1,\r\n  \"IDISM\": -1,\r\n  \"IDISMPINI\": null,\r\n  \"CODISM\": \"004\",\r\n  \"DESCISM\": \"terceito insumo\",\r\n  \"CODUND\": \"CM\",\r\n  \"GRUPODNER\": \"C\",\r\n  \"IDGIS\": 3,\r\n  \"VALOR\": null,\r\n  \"VALORSEMLEIS\": null,\r\n  \"VALORIMPRODUTIVO\": null,\r\n  \"FLAGFRACIONARIO\": 0,\r\n  \"FATORK\": null,\r\n  \"JORNADA\": null,\r\n  \"IDPLAN\": null,\r\n  \"CUSTOHORVALORPROD\": null,\r\n  \"CUSTOHORVALORIMPROD\": null,\r\n  \"CODEMOP\": null,\r\n  \"CODFGV\": null,\r\n  \"CODCPG\": null,\r\n  \"CODPINI\": null,\r\n  \"CODISMPINI\": null,\r\n  \"PRAZORESSUP\": 0,\r\n  \"IDISMPRC\": null,\r\n  \"CODAPLIC\": \"M\",\r\n  \"CLIVRE1\": null,\r\n  \"CLIVRE2\": null,\r\n  \"CLIVRE3\": null,\r\n  \"CLIVRE4\": null,\r\n  \"CLIVRE5\": null,\r\n  \"CLIVREVALOR1\": null,\r\n  \"CLIVREVALOR2\": null,\r\n  \"CLIVREVALOR3\": null,\r\n  \"CLIVREVALOR4\": null,\r\n  \"CLIVREVALOR5\": null,\r\n  \"CLIVREVALOR6\": null,\r\n  \"CLIVREVALOR7\": null,\r\n  \"CLIVREVALOR8\": null,\r\n  \"CLIVREVALOR9\": null,\r\n  \"CLIVREVALOR10\": null,\r\n  \"CLIVREVALOR11\": null,\r\n  \"CLIVREVALOR12\": null,\r\n  \"CLIVREVALOR13\": null,\r\n  \"CLIVREVALOR14\": null,\r\n  \"CLIVREVALOR15\": null,\r\n  \"CLIVREVALOR16\": null,\r\n  \"CLIVREVALOR17\": null,\r\n  \"CLIVREVALOR18\": null,\r\n  \"CLIVREVALOR19\": null,\r\n  \"CLIVREVALOR20\": null,\r\n  \"CLIVREVALOR21\": null,\r\n  \"CLIVREVALOR22\": null,\r\n  \"CLIVREVALOR23\": null,\r\n  \"CLIVREVALOR24\": null,\r\n  \"CLIVREVALOR25\": null,\r\n  \"GRUPODNERGIS\": \"C\",\r\n  \"MINIMOHORAEXTRA\": null,\r\n  \"MAXIMOHORAEXTRA\": null,\r\n  \"CUSTOUNITHORAEXTRA\": null,\r\n  \"PRIORIDADECALC\": 10,\r\n  \"TIPO\": 0,\r\n  \"TIPOISMDERIVADO\": 0,\r\n  \"APLICFORMULA\": \"M\",\r\n  \"FORMULAQTDE\": null,\r\n  \"FORMULAVALOR\": null,\r\n  \"FORMULAQTDECRONOG\": null,\r\n  \"CODCOLTBORCAMENTO\": null,\r\n  \"CODTBORCAMENTO\": null,\r\n  \"JORNADAPERIODO\": 0,\r\n  \"IMPRODUTIVIDADE\": null,\r\n  \"ISMDETALHADO\": 0,\r\n  \"ARREDONDAQTDE\": 0,\r\n  \"FATOREFICIENCIA\": 0,\r\n  \"APOSENTADORIAESPECIAL\": 0,\r\n  \"CODTBGRUPOORC\": null,\r\n  \"SEMPRODASSOCIADO\": \"\",\r\n  \"UTILIZADETISMCNT\": 0,\r\n  \"FRACIONADO_AUX\": null,\r\n  \"ISESPECIALIZADO\": null,\r\n  \"DESCRICAOPRECO\": null,\r\n  \"PRECOUNITARIO\": null,\r\n  \"PRECOUNITARIOIMPRODUTIVO\": null,\r\n  \"DATAATUALIZACAO\": null,\r\n  \"MOEDA\": null,\r\n  \"UNIDADE\": null,\r\n  \"MOEDAINDEXADORA\": null,\r\n  \"DESCRICAOCOMPLETA\": null,\r\n  \"ICONEISM\": null,\r\n  \"Icone\": \"7\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjIsmData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjIsmData"
+              ],
+              "query": [
+                {
+                  "key": "companyId",
+                  "value": "001",
+                  "disabled": true
+                },
+                {
+                  "key": "projectId",
+                  "value": "001",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Composição",
+          "id": "5a0187bf-b2aa-42a1-a481-e2239b306ca7",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "companyId",
+                "value": "001",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjCmpData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjCmpData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Composição",
+          "id": "e80bab63-1824-4e14-a14e-0eaa0a175c9c",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "companyId",
+                "value": "001",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"IDPARENT\": 1,\r\n    \"NIVEL\": 0,\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDPRJ\": 1,\r\n    \"IDCMP\": -1,\r\n    \"CODCMP\": \"002\",\r\n    \"DESCCMP\": \"minha segunda composicao\",\r\n    \"CODUND\": \"%\",\r\n    \"PRODUCAOPORHORA\": null,\r\n    \"EXCLUSIVA\": null,\r\n    \"QTDEQUIPE\": null,\r\n    \"CHEFEDEEQUIPE\": null,\r\n    \"CAMPOLIVRE1\": null,\r\n    \"CAMPOLIVRE2\": null,\r\n    \"CAMPOLIVRE3\": null,\r\n    \"CAMPOLIVRE4\": null,\r\n    \"CAMPOLIVRE5\": null,\r\n    \"CAMPOLIVREVALOR1\": null,\r\n    \"CAMPOLIVREVALOR2\": null,\r\n    \"CAMPOLIVREVALOR3\": null,\r\n    \"CAMPOLIVREVALOR4\": null,\r\n    \"CAMPOLIVREVALOR5\": null,\r\n    \"IDPRD\": null,\r\n    \"VALORSEMLEI\": null,\r\n    \"VALORLEISOCIAL\": null,\r\n    \"VALORCOMLEI\": null,\r\n    \"VALORBDI\": 0.0,\r\n    \"VALORTOTAL\": 0.0,\r\n    \"CODEMOP\": null,\r\n    \"CODFGV\": null,\r\n    \"FATORKCMP\": 1.0000,\r\n    \"EQUIPAMENTO\": null,\r\n    \"MAOOBRA\": null,\r\n    \"PARCELAD\": null,\r\n    \"MATERIAL\": null,\r\n    \"TRANSPORTE\": null,\r\n    \"ATIVIDADESAUX\": null,\r\n    \"TEMPOFIXO\": null,\r\n    \"ULTIMOCALCULO\": null,\r\n    \"VALORLEISSOCIAISCMPAUX\": null,\r\n    \"IDCURVADISTRIBUICAO\": null,\r\n    \"CODIGOCURVA\": null,\r\n    \"TIPOCOMPOSICAO\": 0,\r\n    \"STANDARD\": null,\r\n    \"FLAGTIPOCMP\": null,\r\n    \"JORNADA\": null,\r\n    \"RENDMO\": null,\r\n    \"RENDEQ\": null,\r\n    \"FIC\": null,\r\n    \"FIT\": null,\r\n    \"NUMVERSAO\": 0,\r\n    \"PERMITEEDICAO\": 0,\r\n    \"EXTCMPAUX\": 0,\r\n    \"TREECMP\": null,\r\n    \"EXPANDED\": false,\r\n    \"EXCLUSIVA_AUX\": false,\r\n    \"CMP_PRODUCAO\": false,\r\n    \"EQUIPAMENTOMAOOBRA\": null,\r\n    \"PORPRODUCAO\": 0,\r\n    \"ICONECMP\": 10,\r\n    \"DESCRICAOCOMPLETA\": null,\r\n    \"CUSTOPRODUTIVO\": null,\r\n    \"CUSTOIMPRODUTIVO\": null,\r\n    \"COMPOSICAOSISTEMA\": null,\r\n    \"IDCMPPINI\": null,\r\n    \"IDCMPORIGEM\": null\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjCmpData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjCmpData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Tarefas",
+          "id": "d6c00e0d-5dff-4b6f-8de2-4a4ab087d873",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "companyId",
+                "value": "001",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjPlanilhaAtividadesData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjPlanilhaAtividadesData"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Tarefas",
+          "id": "3d0a13a9-f21b-47c3-b747-d369d161a88e",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "companyId",
+                "value": "001",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"IDPARENT\": 1,\r\n    \"NIVEL\": 0,\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDPRJ\": 1,\r\n    \"IDCMP\": -1,\r\n    \"CODCMP\": \"002\",\r\n    \"DESCCMP\": \"minha segunda composicao\",\r\n    \"CODUND\": \"%\",\r\n    \"PRODUCAOPORHORA\": null,\r\n    \"EXCLUSIVA\": null,\r\n    \"QTDEQUIPE\": null,\r\n    \"CHEFEDEEQUIPE\": null,\r\n    \"CAMPOLIVRE1\": null,\r\n    \"CAMPOLIVRE2\": null,\r\n    \"CAMPOLIVRE3\": null,\r\n    \"CAMPOLIVRE4\": null,\r\n    \"CAMPOLIVRE5\": null,\r\n    \"CAMPOLIVREVALOR1\": null,\r\n    \"CAMPOLIVREVALOR2\": null,\r\n    \"CAMPOLIVREVALOR3\": null,\r\n    \"CAMPOLIVREVALOR4\": null,\r\n    \"CAMPOLIVREVALOR5\": null,\r\n    \"IDPRD\": null,\r\n    \"VALORSEMLEI\": null,\r\n    \"VALORLEISOCIAL\": null,\r\n    \"VALORCOMLEI\": null,\r\n    \"VALORBDI\": 0.0,\r\n    \"VALORTOTAL\": 0.0,\r\n    \"CODEMOP\": null,\r\n    \"CODFGV\": null,\r\n    \"FATORKCMP\": 1.0000,\r\n    \"EQUIPAMENTO\": null,\r\n    \"MAOOBRA\": null,\r\n    \"PARCELAD\": null,\r\n    \"MATERIAL\": null,\r\n    \"TRANSPORTE\": null,\r\n    \"ATIVIDADESAUX\": null,\r\n    \"TEMPOFIXO\": null,\r\n    \"ULTIMOCALCULO\": null,\r\n    \"VALORLEISSOCIAISCMPAUX\": null,\r\n    \"IDCURVADISTRIBUICAO\": null,\r\n    \"CODIGOCURVA\": null,\r\n    \"TIPOCOMPOSICAO\": 0,\r\n    \"STANDARD\": null,\r\n    \"FLAGTIPOCMP\": null,\r\n    \"JORNADA\": null,\r\n    \"RENDMO\": null,\r\n    \"RENDEQ\": null,\r\n    \"FIC\": null,\r\n    \"FIT\": null,\r\n    \"NUMVERSAO\": 0,\r\n    \"PERMITEEDICAO\": 0,\r\n    \"EXTCMPAUX\": 0,\r\n    \"TREECMP\": null,\r\n    \"EXPANDED\": false,\r\n    \"EXCLUSIVA_AUX\": false,\r\n    \"CMP_PRODUCAO\": false,\r\n    \"EQUIPAMENTOMAOOBRA\": null,\r\n    \"PORPRODUCAO\": 0,\r\n    \"ICONECMP\": 10,\r\n    \"DESCRICAOCOMPLETA\": null,\r\n    \"CUSTOPRODUTIVO\": null,\r\n    \"CUSTOIMPRODUTIVO\": null,\r\n    \"COMPOSICAOSISTEMA\": null,\r\n    \"IDCMPPINI\": null,\r\n    \"IDCMPORIGEM\": null\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/PrjPlanilhaAtividadesData",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "PrjPlanilhaAtividadesData"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "cc782600-72ec-4f54-8998-f82f75871f2d"
+    },
+    {
+      "name": "Saude",
+      "item": [
+        {
+          "name": "Paciente",
+          "id": "17063399-c338-42b8-8e26-d76ebf9a4713",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/api/hcg/v2/patients",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "hcg",
+                "v2",
+                "patients"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Paciente",
+          "id": "547fcb75-4826-4f07-8ff3-a1589798e576",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"companyId\": 1,\r\n    \"cellPhone\": \"27997531702\",\r\n    \"vipClient\": \"F\",\r\n    \"cpf\": \"80494879033\",\r\n    \"patientName\": \"Pedro Medici Macedo Valldares\",\r\n    \"motherName\": \"Maria Goretti Medici Macedo\",\r\n    \"birthDate\": \"1999-01-02T00:00:00-03:00\",\r\n    \"birthDateRdConversas\": \"02\",\r\n    \"email\": \"pedromedicimv@gmail.com\",\r\n    \"genre\": \"M\",\r\n    \"breedColorCode\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/api/hcg/v2/patients",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "hcg",
+                "v2",
+                "patients"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Paciente Copy",
+          "id": "023e5394-6fff-49fe-81cf-98ad36bfc1e8",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"companyId\": 1,\r\n    \"cellPhone\": \"27997531702\",\r\n    \"vipClient\": \"F\",\r\n    \"cpf\": \"04604800065\",\r\n    \"patientName\": \"Pedro Medici Macedo Valldares\",\r\n    \"motherName\": \"Maria Goretti Medici Macedo\",\r\n    \"birthDate\": \"1999-01-02T00:00:00-03:00\",\r\n    \"birthDateRdConversas\": \"02\",\r\n    \"email\": \"pedromedicimv@gmail.com\",\r\n    \"genre\": \"M\",\r\n    \"breedColorCode\": 2\r\n    \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/api/hcg/v2/patients",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "hcg",
+                "v2",
+                "patients"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "AgendaAtendimentos",
+          "id": "16f26127-189c-42ba-ab15-f96d80560884",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "totvs",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "mestre",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/service/saude",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "service",
+                "saude"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "AgendaAtendimentos",
+          "id": "e83e761d-ea95-4313-bcec-81529f351fda",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/api/hcg/v2/appointments",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "hcg",
+                "v2",
+                "appointments"
+              ],
+              "query": [
+                {
+                  "key": "start",
+                  "value": "0",
+                  "disabled": true
+                },
+                {
+                  "key": "limit",
+                  "value": "10",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "AgendaAtendimentos",
+          "id": "4781f845-3cd1-48d2-8e0a-f70387af4ac3",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"companyId\": 1,\r\n    \"scheduleId\": 1,\r\n    \"PatientName\": \"Pedro Valladares\",\r\n    \"scheduleName\": \"Drauzio Varella\",\r\n    \"scheduleDate\": \"2025-09-22T00:00:00.000-00:00\",\r\n    \"startTime\": \"17:30\",\r\n    \"endTime\": \"18:00\",\r\n    \"insuranceCompanyId\": \"3\",\r\n    \"InsurancePlanId\": \"3\",\r\n    \"activityId\": \"1\",\r\n    \"specialtyId\": \"1\",\r\n    \"isGroup\": \"F\",\r\n    \"patientId\": 13,\r\n    \"appointmentType\": \"F\",\r\n    \"practitionerId\": 1,\r\n    \"subsidiaryId\": 1,\r\n    \"unitId\": 2,\r\n    \"status\": 0,\r\n    \"BirthDate\": \"1999-01-02T00:00:00.000-00:00\", \r\n    \"appointmentCreateDate\": \"2025-09-22T00:00:00.000-00:00\",\r\n    \"schedulingDateEd\": \"2025-09-22T00:00:00.000-00:00\",\r\n    \"typeItemSchedule\": \"M\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/api/hcg/v2/appointments",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "hcg",
+                "v2",
+                "appointments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar Agendas Livres",
+          "id": "348aa85d-6e94-4f0e-9303-af57b83e7370",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/api/hcg/v2/appointmentAvailables",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "hcg",
+                "v2",
+                "appointmentAvailables"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "a09911d6-9e30-4be4-a141-ddc840938a9e"
+    },
+    {
+      "name": "Global",
+      "item": [
+        {
+          "name": "Usuario",
+          "id": "a52a8cac-9ffe-4759-9321-3eb84c91144d",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/GlbUsuarioData/pedro.valladares",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "GlbUsuarioData",
+                "pedro.valladares"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Usuario",
+          "id": "87ddf3c7-5cdd-48c0-897f-acf426a102eb",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"pedro.valladares2\",\r\n    \"userName\": \"pedro.valladares2\",\r\n    \"name\": {\r\n        \"formatted\": \"Pedro Valladares\",\r\n        \"givenName\": \"Pedro\",\r\n        \"familyName\": \"Valladares\"\r\n    },\r\n    \"password\": \"Pvt@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/framework/v1/users",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "framework",
+                "v1",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Usuario",
+          "id": "0253b860-f96d-4c55-97d1-a0d7c3dd9753",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"SENHA\": \"Pvt@2025\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URL}}/RMSRestDataServer/rest/GlbUsuarioData/ana.castro",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "RMSRestDataServer",
+                "rest",
+                "GlbUsuarioData",
+                "ana.castro"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CurrentUserInfo",
+          "id": "7ff349c6-02fa-4380-8fac-a6ac51e9664d",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "Rodrigo@2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "rodrigo.vieira",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API025/0/T/?parameters=DTINICIAL=2025-06-17;DTFINAL=2025-07-17;IDPRJ=0;CODCFO=0;STATUS=0;CLIENTE=0",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "123"
+              ],
+              "port": "8051",
+              "path": [
+                "api",
+                "framework",
+                "v1",
+                "consultaSQLServer",
+                "RealizaConsulta",
+                "API025",
+                "0",
+                "T",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "parameters",
+                  "value": "DTINICIAL=2025-06-17;DTFINAL=2025-07-17;IDPRJ=0;CODCFO=0;STATUS=0;CLIENTE=0"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "b13c9109-d840-40a9-a522-1fbd0f9cafbf"
+    },
+    {
+      "name": "SOAP",
+      "item": [
+        {
+          "name": "Maias e Incas",
+          "id": "9182f410-25f7-4b97-aeaf-32c4e5a56652",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/xml",
+                "type": "text"
+              },
+              {
+                "key": "SOAPAction",
+                "value": "http://www.totvs.com/IwsProcess/ExecuteWithXmlParams",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:tot=\"http://www.totvs.com/\">\r\n   <soapenv:Header/>\r\n   <soapenv:Body>\r\n      <tot:ExecuteWithXmlParams>\r\n         <!--Optional:-->\r\n         <tot:ProcessServerName>GlbWorkflowExecProc</tot:ProcessServerName>\r\n         <!--Optional:-->\r\n         <tot:strXmlParams><![CDATA[<?xml version=\"1.0\" encoding=\"utf-16\"?>\r\n<GlbWorkflowExecParamsProc z:Id=\"i1\" xmlns=\"http://www.totvs.com.br/RM/\" xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:z=\"http://schemas.microsoft.com/2003/10/Serialization/\">\r\n  <ActionModule xmlns=\"http://www.totvs.com/\">G</ActionModule>\r\n  <ActionName xmlns=\"http://www.totvs.com/\">GlbWorkflowExecAction</ActionName>\r\n  <CanParallelize xmlns=\"http://www.totvs.com/\">true</CanParallelize>\r\n  <CanSendMail xmlns=\"http://www.totvs.com/\">false</CanSendMail>\r\n  <CanWaitSchedule xmlns=\"http://www.totvs.com/\">false</CanWaitSchedule>\r\n  <CodUsuario xmlns=\"http://www.totvs.com/\">mestre</CodUsuario>\r\n  <ConnectionId i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <ConnectionString i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <Context z:Id=\"i2\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://www.totvs.com.br/RM/\">\r\n    <a:_params xmlns:b=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\">\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$EXERCICIOFISCAL</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODLOCPRT</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODTIPOCURSO</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$EDUTIPOUSR</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUNIDADEBIB</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODCOLIGADA</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$RHTIPOUSR</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODIGOEXTERNO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODSISTEMA</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">S</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUSUARIOSERVICO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\" />\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUSUARIO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">mestre</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$IDPRJ</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CHAPAFUNCIONARIO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODFILIAL</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n    </a:_params>\r\n    <a:Environment>DotNet</a:Environment>\r\n  </Context>\r\n  <CustomData i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <DisableIsolateProcess xmlns=\"http://www.totvs.com/\">false</DisableIsolateProcess>\r\n  <DriverType i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <ExecutionId xmlns=\"http://www.totvs.com/\">1e16bf6c-8bd6-4c5b-946f-b163d201360f</ExecutionId>\r\n  <FailureMessage xmlns=\"http://www.totvs.com/\">Falha na execução do processo</FailureMessage>\r\n  <FriendlyLogs i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <HideProgressDialog xmlns=\"http://www.totvs.com/\">false</HideProgressDialog>\r\n  <HostName xmlns=\"http://www.totvs.com/\">PVT01TS01</HostName>\r\n  <Initialized xmlns=\"http://www.totvs.com/\">true</Initialized>\r\n  <Ip xmlns=\"http://www.totvs.com/\">192.168.1.11</Ip>\r\n  <IsolateProcess xmlns=\"http://www.totvs.com/\">false</IsolateProcess>\r\n  <JobID xmlns=\"http://www.totvs.com/\">\r\n    <Children />\r\n    <ExecID>1</ExecID>\r\n    <ID>1930254</ID>\r\n    <IsPriorityJob>false</IsPriorityJob>\r\n  </JobID>\r\n  <JobServerHostName xmlns=\"http://www.totvs.com/\">PVT01TS01</JobServerHostName>\r\n  <MasterActionName i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <MaximumQuantityOfPrimaryKeysPerProcess xmlns=\"http://www.totvs.com/\">1000</MaximumQuantityOfPrimaryKeysPerProcess>\r\n  <MinimumQuantityOfPrimaryKeysPerProcess xmlns=\"http://www.totvs.com/\">1</MinimumQuantityOfPrimaryKeysPerProcess>\r\n  <NetworkUser xmlns=\"http://www.totvs.com/\">administrator</NetworkUser>\r\n  <NotifyEmail xmlns=\"http://www.totvs.com/\">false</NotifyEmail>\r\n  <NotifyEmailList i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n  <NotifyFluig xmlns=\"http://www.totvs.com/\">false</NotifyFluig>\r\n  <OnlineMode xmlns=\"http://www.totvs.com/\">false</OnlineMode>\r\n  <PrimaryKeyList xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n  <PrimaryKeyNames i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n  <PrimaryKeyTableName i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <ProcessName xmlns=\"http://www.totvs.com/\">Executar Fórmula Visual</ProcessName>\r\n  <QuantityOfSplits xmlns=\"http://www.totvs.com/\">0</QuantityOfSplits>\r\n  <SaveLogInDatabase xmlns=\"http://www.totvs.com/\">true</SaveLogInDatabase>\r\n  <SaveParamsExecution xmlns=\"http://www.totvs.com/\">false</SaveParamsExecution>\r\n  <ScheduleDateTime xmlns=\"http://www.totvs.com/\">2025-09-05T17:20:58.2375045-03:00</ScheduleDateTime>\r\n  <Scheduler xmlns=\"http://www.totvs.com/\">JobMonitor</Scheduler>\r\n  <SendMail xmlns=\"http://www.totvs.com/\">false</SendMail>\r\n  <ServerName xmlns=\"http://www.totvs.com/\">GlbWorkflowExecProc</ServerName>\r\n  <ServiceInterface i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.datacontract.org/2004/07/System\" />\r\n  <ShouldParallelize xmlns=\"http://www.totvs.com/\">false</ShouldParallelize>\r\n  <ShowReExecuteButton xmlns=\"http://www.totvs.com/\">true</ShowReExecuteButton>\r\n  <StatusMessage i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <SuccessMessage xmlns=\"http://www.totvs.com/\">Processo executado com sucesso</SuccessMessage>\r\n  <SyncExecution xmlns=\"http://www.totvs.com/\">false</SyncExecution>\r\n  <UseJobMonitor xmlns=\"http://www.totvs.com/\">true</UseJobMonitor>\r\n  <UserName xmlns=\"http://www.totvs.com/\">mestre</UserName>\r\n  <WaitSchedule xmlns=\"http://www.totvs.com/\">false</WaitSchedule>\r\n  <CodColigada>0</CodColigada>\r\n  <DataSet i:nil=\"true\" />\r\n  <IdWorkflow>55</IdWorkflow>\r\n  <OwnerData i:nil=\"true\" />\r\n  <Parameters>\r\n    <xs:schema id=\"Parameters\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns=\"\" xmlns:msdata=\"urn:schemas-microsoft-com:xml-msdata\" xmlns:msprop=\"urn:schemas-microsoft-com:xml-msprop\">\r\n      <xs:element name=\"Parameters\" msdata:IsDataSet=\"true\" msdata:Locale=\"pt-BR\" msdata:EnforceConstraints=\"False\">\r\n        <xs:complexType>\r\n          <xs:choice minOccurs=\"0\" maxOccurs=\"unbounded\">\r\n            <xs:element name=\"PARAMETRO\" msprop:_x0024_Modified=\"False\" msprop:_x0024_Caption=\"PARAMETRO\" msprop:_x0024_Required=\"True\" msprop:_x0024_AllowMultipleRecords=\"False\">\r\n              <xs:complexType>\r\n                <xs:sequence>\r\n                  <xs:element name=\"PARAMETROAPI\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                </xs:sequence>\r\n              </xs:complexType>\r\n            </xs:element>\r\n          </xs:choice>\r\n        </xs:complexType>\r\n      </xs:element>\r\n    </xs:schema>\r\n    <diffgr:diffgram xmlns:diffgr=\"urn:schemas-microsoft-com:xml-diffgram-v1\" xmlns:msdata=\"urn:schemas-microsoft-com:xml-msdata\">\r\n      <Parameters xmlns=\"\">\r\n        <PARAMETRO diffgr:id=\"PARAMETRO1\" msdata:rowOrder=\"0\" diffgr:hasChanges=\"inserted\">\r\n          <PARAMETROAPI>pedro chamando pelo REST FODARASTICO</PARAMETROAPI>\r\n        </PARAMETRO>\r\n      </Parameters>\r\n    </diffgr:diffgram>\r\n  </Parameters>\r\n</GlbWorkflowExecParamsProc>]]></tot:strXmlParams>\r\n      </tot:ExecuteWithXmlParams>\r\n   </soapenv:Body>\r\n</soapenv:Envelope>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/wsProcess/IwsProcess",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "wsProcess",
+                "IwsProcess"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Notas XML",
+          "id": "b277998d-c0dc-4042-894b-f5dfc509a205",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/xml",
+                "type": "text"
+              },
+              {
+                "key": "SOAPAction",
+                "value": "http://www.totvs.com/IwsProcess/ExecuteWithXmlParams",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:tot=\"http://www.totvs.com/\">\r\n   <soapenv:Header/>\r\n   <soapenv:Body>\r\n      <tot:ExecuteWithXmlParams>\r\n         <!--Optional:-->\r\n         <tot:ProcessServerName>GlbWorkflowExecProc</tot:ProcessServerName>\r\n         <!--Optional:-->\r\n         <tot:strXmlParams><![CDATA[<?xml version=\"1.0\" encoding=\"utf-16\"?>\r\n<GlbWorkflowExecParamsProc z:Id=\"i1\" xmlns=\"http://www.totvs.com.br/RM/\" xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:z=\"http://schemas.microsoft.com/2003/10/Serialization/\">\r\n  <ActionModule xmlns=\"http://www.totvs.com/\">G</ActionModule>\r\n  <ActionName xmlns=\"http://www.totvs.com/\">GlbWorkflowExecAction</ActionName>\r\n  <CanParallelize xmlns=\"http://www.totvs.com/\">true</CanParallelize>\r\n  <CanSendMail xmlns=\"http://www.totvs.com/\">false</CanSendMail>\r\n  <CanWaitSchedule xmlns=\"http://www.totvs.com/\">false</CanWaitSchedule>\r\n  <CodUsuario xmlns=\"http://www.totvs.com/\">mestre</CodUsuario>\r\n  <ConnectionId i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <ConnectionString i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <Context z:Id=\"i2\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://www.totvs.com.br/RM/\">\r\n    <a:_params xmlns:b=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\">\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$EXERCICIOFISCAL</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODLOCPRT</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODTIPOCURSO</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$EDUTIPOUSR</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUNIDADEBIB</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODCOLIGADA</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$RHTIPOUSR</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODIGOEXTERNO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODSISTEMA</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">S</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUSUARIOSERVICO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\" />\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUSUARIO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">mestre</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$IDPRJ</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CHAPAFUNCIONARIO</b:Key>\r\n        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n      <b:KeyValueOfanyTypeanyType>\r\n        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODFILIAL</b:Key>\r\n        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n      </b:KeyValueOfanyTypeanyType>\r\n    </a:_params>\r\n    <a:Environment>DotNet</a:Environment>\r\n  </Context>\r\n  <CustomData i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <DisableIsolateProcess xmlns=\"http://www.totvs.com/\">false</DisableIsolateProcess>\r\n  <DriverType i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <ExecutionId xmlns=\"http://www.totvs.com/\">2e9de289-f8ca-4e9f-8f73-2a047b97120c</ExecutionId>\r\n  <FailureMessage xmlns=\"http://www.totvs.com/\">Falha na execução do processo</FailureMessage>\r\n  <FriendlyLogs i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <HideProgressDialog xmlns=\"http://www.totvs.com/\">false</HideProgressDialog>\r\n  <HostName xmlns=\"http://www.totvs.com/\">PVT01TS01</HostName>\r\n  <Initialized xmlns=\"http://www.totvs.com/\">true</Initialized>\r\n  <Ip xmlns=\"http://www.totvs.com/\">192.168.1.11</Ip>\r\n  <IsolateProcess xmlns=\"http://www.totvs.com/\">false</IsolateProcess>\r\n  <JobID xmlns=\"http://www.totvs.com/\">\r\n    <Children />\r\n    <ExecID>1</ExecID>\r\n    <ID>1930264</ID>\r\n    <IsPriorityJob>false</IsPriorityJob>\r\n  </JobID>\r\n  <JobServerHostName xmlns=\"http://www.totvs.com/\">PVT01TS01</JobServerHostName>\r\n  <MasterActionName i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <MaximumQuantityOfPrimaryKeysPerProcess xmlns=\"http://www.totvs.com/\">1000</MaximumQuantityOfPrimaryKeysPerProcess>\r\n  <MinimumQuantityOfPrimaryKeysPerProcess xmlns=\"http://www.totvs.com/\">1</MinimumQuantityOfPrimaryKeysPerProcess>\r\n  <NetworkUser xmlns=\"http://www.totvs.com/\">administrator</NetworkUser>\r\n  <NotifyEmail xmlns=\"http://www.totvs.com/\">false</NotifyEmail>\r\n  <NotifyEmailList i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n  <NotifyFluig xmlns=\"http://www.totvs.com/\">false</NotifyFluig>\r\n  <OnlineMode xmlns=\"http://www.totvs.com/\">false</OnlineMode>\r\n  <PrimaryKeyList xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n  <PrimaryKeyNames i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n  <PrimaryKeyTableName i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <ProcessName xmlns=\"http://www.totvs.com/\">Executar Fórmula Visual</ProcessName>\r\n  <QuantityOfSplits xmlns=\"http://www.totvs.com/\">0</QuantityOfSplits>\r\n  <SaveLogInDatabase xmlns=\"http://www.totvs.com/\">true</SaveLogInDatabase>\r\n  <SaveParamsExecution xmlns=\"http://www.totvs.com/\">false</SaveParamsExecution>\r\n  <ScheduleDateTime xmlns=\"http://www.totvs.com/\">2025-09-05T17:43:08.5936033-03:00</ScheduleDateTime>\r\n  <Scheduler xmlns=\"http://www.totvs.com/\">JobMonitor</Scheduler>\r\n  <SendMail xmlns=\"http://www.totvs.com/\">false</SendMail>\r\n  <ServerName xmlns=\"http://www.totvs.com/\">GlbWorkflowExecProc</ServerName>\r\n  <ServiceInterface i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.datacontract.org/2004/07/System\" />\r\n  <ShouldParallelize xmlns=\"http://www.totvs.com/\">false</ShouldParallelize>\r\n  <ShowReExecuteButton xmlns=\"http://www.totvs.com/\">true</ShowReExecuteButton>\r\n  <StatusMessage i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n  <SuccessMessage xmlns=\"http://www.totvs.com/\">Processo executado com sucesso</SuccessMessage>\r\n  <SyncExecution xmlns=\"http://www.totvs.com/\">false</SyncExecution>\r\n  <UseJobMonitor xmlns=\"http://www.totvs.com/\">true</UseJobMonitor>\r\n  <UserName xmlns=\"http://www.totvs.com/\">mestre</UserName>\r\n  <WaitSchedule xmlns=\"http://www.totvs.com/\">false</WaitSchedule>\r\n  <CodColigada>0</CodColigada>\r\n  <DataSet i:nil=\"true\" />\r\n  <IdWorkflow>56</IdWorkflow>\r\n  <OwnerData i:nil=\"true\" />\r\n  <Parameters>\r\n    <xs:schema id=\"Parameters\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns=\"\" xmlns:msdata=\"urn:schemas-microsoft-com:xml-msdata\" xmlns:msprop=\"urn:schemas-microsoft-com:xml-msprop\">\r\n      <xs:element name=\"Parameters\" msdata:IsDataSet=\"true\" msdata:Locale=\"pt-BR\" msdata:EnforceConstraints=\"False\">\r\n        <xs:complexType>\r\n          <xs:choice minOccurs=\"0\" maxOccurs=\"unbounded\">\r\n            <xs:element name=\"Parametros\" msprop:_x0024_Modified=\"False\" msprop:_x0024_Caption=\"Parametros\" msprop:_x0024_Required=\"True\" msprop:_x0024_AllowMultipleRecords=\"False\">\r\n              <xs:complexType>\r\n                <xs:sequence>\r\n                  <xs:element name=\"CODPROVA\" msdata:Caption=\"CÓDIGO DA PROVA\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:short\" />\r\n                  <xs:element name=\"CODETAPA\" msdata:Caption=\"CÓDIGO DA ETAPA\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:short\" />\r\n                  <xs:element name=\"IDTURMADISC\" msdata:Caption=\"ID. DA TURMA DISCIPLINA\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:unsignedInt\" />\r\n                  <xs:element name=\"RA\" msdata:Caption=\"REGISTRO DO ALUNO\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" />\r\n                  <xs:element name=\"NOTA\" msdata:Caption=\"NOTA DA AVALIAÇÃO\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:decimal\" />\r\n                </xs:sequence>\r\n              </xs:complexType>\r\n            </xs:element>\r\n          </xs:choice>\r\n        </xs:complexType>\r\n      </xs:element>\r\n    </xs:schema>\r\n    <diffgr:diffgram xmlns:diffgr=\"urn:schemas-microsoft-com:xml-diffgram-v1\" xmlns:msdata=\"urn:schemas-microsoft-com:xml-msdata\">\r\n      <Parameters xmlns=\"\">\r\n        <Parametros diffgr:id=\"Parametros1\" msdata:rowOrder=\"0\" diffgr:hasChanges=\"inserted\">\r\n          <CODPROVA>0</CODPROVA>\r\n          <CODETAPA>2</CODETAPA>\r\n          <IDTURMADISC>45581</IDTURMADISC>\r\n          <RA>2015103105</RA>\r\n          <NOTA>9</NOTA>\r\n        </Parametros>\r\n      </Parameters>\r\n    </diffgr:diffgram>\r\n  </Parameters>\r\n</GlbWorkflowExecParamsProc>]]></tot:strXmlParams>\r\n      </tot:ExecuteWithXmlParams>\r\n   </soapenv:Body>\r\n</soapenv:Envelope>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.11:8051/wsProcess/IwsProcess",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "11"
+              ],
+              "port": "8051",
+              "path": [
+                "wsProcess",
+                "IwsProcess"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Notas XMLFiscais",
+          "id": "f705f0ba-6649-4b27-9685-751f97d473a4",
+          "protocolProfileBehavior": {
+            "disabledSystemHeaders": {
+              "content-type": true
+            }
+          },
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Jean2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "jean.pissineli",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/xml",
+                "type": "text"
+              },
+              {
+                "key": "SOAPAction",
+                "value": "http://www.totvs.com/IwsProcess/ExecuteWithXmlParams",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:tot=\"http://www.totvs.com/\">\r\n   <soapenv:Header/>\r\n   <soapenv:Body>\r\n      <tot:ExecuteWithXmlParams>\r\n         <!--Optional:-->\r\n         <tot:ProcessServerName>GlbWorkflowExecProc</tot:ProcessServerName>\r\n         <!--Optional:-->\r\n         <tot:strXmlParams><![CDATA[\r\n                <GlbWorkflowExecParamsProc z:Id=\"i1\" xmlns=\"http://www.totvs.com.br/RM/\" xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:z=\"http://schemas.microsoft.com/2003/10/Serialization/\">\r\n                <ActionModule xmlns=\"http://www.totvs.com/\">G</ActionModule>\r\n                <ActionName xmlns=\"http://www.totvs.com/\">GlbWorkflowExecAction</ActionName>\r\n                <CanParallelize xmlns=\"http://www.totvs.com/\">true</CanParallelize>\r\n                <CanSendMail xmlns=\"http://www.totvs.com/\">false</CanSendMail>\r\n                <CanWaitSchedule xmlns=\"http://www.totvs.com/\">false</CanWaitSchedule>\r\n                <CodUsuario xmlns=\"http://www.totvs.com/\">jean.pissineli</CodUsuario>\r\n                <ConnectionId i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <ConnectionString i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <Context z:Id=\"i2\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://www.totvs.com.br/RM/\">\r\n                    <a:_params xmlns:b=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\">\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$EXERCICIOFISCAL</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODLOCPRT</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODTIPOCURSO</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$EDUTIPOUSR</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\" />\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUNIDADEBIB</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODCOLIGADA</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$RHTIPOUSR</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODIGOEXTERNO</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODSISTEMA</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">G</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUSUARIOSERVICO</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\" />\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODUSUARIO</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">jean.pissineli</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$IDPRJ</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CHAPAFUNCIONARIO</b:Key>\r\n                        <b:Value i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">-1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    <b:KeyValueOfanyTypeanyType>\r\n                        <b:Key i:type=\"c:string\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">$CODFILIAL</b:Key>\r\n                        <b:Value i:type=\"c:int\" xmlns:c=\"http://www.w3.org/2001/XMLSchema\">1</b:Value>\r\n                    </b:KeyValueOfanyTypeanyType>\r\n                    </a:_params>\r\n                    <a:Environment>DotNet</a:Environment>\r\n                </Context>\r\n                <CustomData i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <DisableIsolateProcess xmlns=\"http://www.totvs.com/\">false</DisableIsolateProcess>\r\n                <DriverType i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <ExecutionId xmlns=\"http://www.totvs.com/\">eeeee8c3-aaaa-4458-8f8f-82f84b223a3e</ExecutionId>\r\n                <FailureMessage xmlns=\"http://www.totvs.com/\">Falha na execução do processo</FailureMessage>\r\n                <FriendlyLogs i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <HideProgressDialog xmlns=\"http://www.totvs.com/\">false</HideProgressDialog>\r\n                <HostName xmlns=\"http://www.totvs.com/\">PVT-ADM04</HostName>\r\n                <Initialized xmlns=\"http://www.totvs.com/\">true</Initialized>\r\n                <Ip xmlns=\"http://www.totvs.com/\">192.168.1.27</Ip>\r\n                <IsolateProcess xmlns=\"http://www.totvs.com/\">false</IsolateProcess>\r\n                <JobID xmlns=\"http://www.totvs.com/\">\r\n                    <Children />\r\n                    <ExecID>1</ExecID>\r\n                    <ID>159701</ID>\r\n                    <IsPriorityJob>false</IsPriorityJob>\r\n                </JobID>\r\n                <JobServerHostName xmlns=\"http://www.totvs.com/\">PVT-ADM04</JobServerHostName>\r\n                <MasterActionName i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <MaximumQuantityOfPrimaryKeysPerProcess xmlns=\"http://www.totvs.com/\">1000</MaximumQuantityOfPrimaryKeysPerProcess>\r\n                <MinimumQuantityOfPrimaryKeysPerProcess xmlns=\"http://www.totvs.com/\">1</MinimumQuantityOfPrimaryKeysPerProcess>\r\n                <NetworkUser xmlns=\"http://www.totvs.com/\">jean.pissineli</NetworkUser>\r\n                <NotifyEmail xmlns=\"http://www.totvs.com/\">false</NotifyEmail>\r\n                <NotifyEmailList i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n                <NotifyFluig xmlns=\"http://www.totvs.com/\">false</NotifyFluig>\r\n                <OnlineMode xmlns=\"http://www.totvs.com/\">false</OnlineMode>\r\n                <PrimaryKeyList xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n                <PrimaryKeyNames i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.microsoft.com/2003/10/Serialization/Arrays\" />\r\n                <PrimaryKeyTableName i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <ProcessName xmlns=\"http://www.totvs.com/\">Executar Fórmula Visual</ProcessName>\r\n                <QuantityOfSplits xmlns=\"http://www.totvs.com/\">0</QuantityOfSplits>\r\n                <SaveLogInDatabase xmlns=\"http://www.totvs.com/\">true</SaveLogInDatabase>\r\n                <SaveParamsExecution xmlns=\"http://www.totvs.com/\">false</SaveParamsExecution>\r\n                <ScheduleDateTime xmlns=\"http://www.totvs.com/\">2025-12-02T10:26:24-03:00</ScheduleDateTime>\r\n                <Scheduler xmlns=\"http://www.totvs.com/\">JobMonitor</Scheduler>\r\n                <SendMail xmlns=\"http://www.totvs.com/\">false</SendMail>\r\n                <ServerName xmlns=\"http://www.totvs.com/\">GlbWorkflowExecProc</ServerName>\r\n                <ServiceInterface i:nil=\"true\" xmlns=\"http://www.totvs.com/\" xmlns:a=\"http://schemas.datacontract.org/2004/07/System\" />\r\n                <ShouldParallelize xmlns=\"http://www.totvs.com/\">false</ShouldParallelize>\r\n                <ShowReExecuteButton xmlns=\"http://www.totvs.com/\">true</ShowReExecuteButton>\r\n                <StatusMessage i:nil=\"true\" xmlns=\"http://www.totvs.com/\" />\r\n                <SuccessMessage xmlns=\"http://www.totvs.com/\">Processo executado com sucesso</SuccessMessage>\r\n                <SyncExecution xmlns=\"http://www.totvs.com/\">false</SyncExecution>\r\n                <UseJobMonitor xmlns=\"http://www.totvs.com/\">true</UseJobMonitor>\r\n                <UserName xmlns=\"http://www.totvs.com/\">jean.pissineli</UserName>\r\n                <WaitSchedule xmlns=\"http://www.totvs.com/\">false</WaitSchedule>\r\n                <CodColigada>1</CodColigada>\r\n                <DataSet i:nil=\"true\" />\r\n                <IdWorkflow>63</IdWorkflow>\r\n                <OwnerData i:nil=\"true\" />\r\n                <Parameters>\r\n                    <xs:schema id=\"Parameters\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns=\"\" xmlns:msdata=\"urn:schemas-microsoft-com:xml-msdata\" xmlns:msprop=\"urn:schemas-microsoft-com:xml-msprop\">\r\n                    <xs:element name=\"Parameters\" msdata:IsDataSet=\"true\" msdata:Locale=\"pt-BR\" msdata:EnforceConstraints=\"False\">\r\n                        <xs:complexType>\r\n                        <xs:choice minOccurs=\"0\" maxOccurs=\"unbounded\">\r\n                            <xs:element name=\"DADOSNOTA\" msprop:_x0024_Modified=\"False\" msprop:_x0024_Caption=\"DADOSNOTA\" msprop:_x0024_Required=\"True\" msprop:_x0024_AllowMultipleRecords=\"False\">\r\n                            <xs:complexType>\r\n                                <xs:sequence>\r\n                                <xs:element name=\"NUMERONOTA\" msdata:Caption=\"Numero da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:long\" />\r\n                                <xs:element name=\"DATAVENCIMENTO\" msdata:Caption=\"Data de vencimento\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:dateTime\" minOccurs=\"0\" />\r\n                                <xs:element name=\"VALORNOTA\" msdata:Caption=\"Valor liq da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:decimal\" minOccurs=\"0\" />\r\n                                <xs:element name=\"CNPJFORNECEDOR\" msdata:Caption=\"CNPJ do Prestador de Serviço\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"IDMOV\" msdata:Caption=\"ID da Ordem de Compra\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:int\" />\r\n                                <xs:element name=\"CODIGOSERVICO\" msdata:Caption=\"Codigo do Servico da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"NOMEFORNECEDOR\" msdata:Caption=\"Nome do fornecedor da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"EMAILFORNECEDOR\" msdata:Caption=\"Email do fornecedor da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"NOMETOMADOR\" msdata:Caption=\"Nome do tomador da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"CNPJTOMADOR\" msdata:Caption=\"CNPJ do tomador da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"DESCRICAOSERVICOS\" msdata:Caption=\"Descrição do serviços\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"DTEMISSAO\" msdata:Caption=\"Data da emissao da nota\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"LOCALPRESTACAO\" msdata:Caption=\"Estado e cidade de prestação\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                <xs:element name=\"XML\" msprop:_x0024_Visible=\"True\" msprop:_x0024_ControlType=\"Default\" msprop:_x0024_ControlVisible=\"True\" type=\"xs:string\" minOccurs=\"0\" />\r\n                                </xs:sequence>\r\n                            </xs:complexType>\r\n                            </xs:element>\r\n                        </xs:choice>\r\n                        </xs:complexType>\r\n                    </xs:element>\r\n                    </xs:schema>\r\n                    <diffgr:diffgram xmlns:diffgr=\"urn:schemas-microsoft-com:xml-diffgram-v1\" xmlns:msdata=\"urn:schemas-microsoft-com:xml-msdata\">\r\n                    <Parameters xmlns=\"\">\r\n                        <DADOSNOTA diffgr:id=\"DADOSNOTA1\" msdata:rowOrder=\"0\" diffgr:hasChanges=\"inserted\">\r\n                        <NUMERONOTA>313000</NUMERONOTA>\r\n                        <DATAVENCIMENTO>2025-12-02T00:00:00-03:00</DATAVENCIMENTO>\r\n                        <VALORNOTA>2000.0000</VALORNOTA>\r\n                        <CNPJFORNECEDOR>35.133.316/0001-36</CNPJFORNECEDOR>\r\n                        <IDMOV>31300</IDMOV>\r\n                        <CODIGOSERVICO>CODIGO</CODIGOSERVICO>\r\n                        <NOMEFORNECEDOR>NOME</NOMEFORNECEDOR>\r\n                        <EMAILFORNECEDOR>EMAIL</EMAILFORNECEDOR>\r\n                        <NOMETOMADOR>NOME</NOMETOMADOR>\r\n                        <CNPJTOMADOR>22.666.888/1111-99</CNPJTOMADOR>\r\n                        <DESCRICAOSERVICOS>DESCRICAO</DESCRICAOSERVICOS>\r\n                        <DTEMISSAO>02/12/2025</DTEMISSAO>\r\n                        <LOCALPRESTACAO>Vila Velha - ES</LOCALPRESTACAO>\r\n                        <XML>TO TESTANDO ESSA BAGAÇA NEGAO</XML>\r\n                        </DADOSNOTA>\r\n                    </Parameters>\r\n                    </diffgr:diffgram>\r\n                </Parameters>\r\n                </GlbWorkflowExecParamsProc>\r\n         \r\n         ]]></tot:strXmlParams>\r\n      </tot:ExecuteWithXmlParams>\r\n   </soapenv:Body>\r\n</soapenv:Envelope>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.25:8051/wsProcess/IwsProcess",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "25"
+              ],
+              "port": "8051",
+              "path": [
+                "wsProcess",
+                "IwsProcess"
+              ]
+            }
+          },
+          "response": []
+        },
+      ],
+      "id": "87e87ef5-3619-4ea1-8c4c-963b91c1cb62"
+    },
+    {
+      "name": "UsersGet",
+      "id": "ea7c84ac-b350-4efc-bf6a-17c015ee5d65",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "totvs",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "mestre",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"GUSUARIO\": {\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODUSUARIO\": \"pedro.valladares.pvt\",\r\n    \"NOME\": \"Pedro Valladares\",\r\n    \"ATIVO\": 1,\r\n    \"INICIOVALIDADE\": \"2025-03-06\",\r\n    \"SENHA\": \"@Pedro2021\",\r\n    \"CRCUSUARIO\": 0,\r\n    \"CODCOLIGADAACESSO\": 1,\r\n    \"CODACESSO\": \"Default\",\r\n    \"ALTERARSENHAPROXLOGIN\": \"F\",\r\n    \"EMAIL\": \"pedromedev@gmail.com\",\r\n    \"ULTTENTATIVAACESSO\": \"2025-06-27\",\r\n    \"INTEGRADO\": \"F\",\r\n    \"IGNORARINTEGRACAOLDAP\": \"F\",\r\n    \"USERID\": \"\",\r\n    \"ULTIMOACESSOVALIDO\": \"2025-06-27\"\r\n  }\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/users?page=2&pageSize=1",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "users"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "2"
+            },
+            {
+              "key": "pageSize",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CadastroFornecedor",
+      "id": "d10d1fc0-6ecb-44fd-9ba6-75ea936ba458",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "length",
+            "value": "50",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/FinCFODataBR",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "FinCFODataBR"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CurrentUserInfo",
+      "id": "cf7e0519-a5f7-4e9c-abf4-b3fae7cac362",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/security/v1/current-user-info",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "security",
+            "v1",
+            "current-user-info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getToken",
+      "id": "a56e503b-18e0-49ec-a093-9de61152da01",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\": \"jean.pissineli\",\r\n    \"password\": \"@Jean2025\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/connect/token",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "connect",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Relatorio",
+      "id": "d1cb37e4-dfbd-4ea7-bb08-7f19606b74d1",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "\"http://www.totvs.com/IwsReport/GenerateReport\"",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "`\r\n<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\"\\n  xmlns:tot=\"http://www.totvs.com/\">\\n  \r\n    <soapenv:Header />\\n\r\n    <soapenv:Body>\\n    \r\n        <tot:GenerateReport>     \\n      \r\n            <tot:codColigada>1</tot:codColigada> \\n\r\n            <tot:id>65</tot:id>  \\n\r\n            <tot:filters> \\n      \r\n                <![CDATA[<ArrayOfRptFilterReportPar xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://www.totvs.com.br/RM/\">\\n        <RptFilterReportPar>\\n            <BandName>RptReport</BandName>\\n<FiltersByTable />\\n            <MainFilter>true</MainFilter>\\n<Value>((ZMDPMS.ID = '1899'))</Value>\\n</RptFilterReportPar></ArrayOfRptFilterReportPar>]]> \\n      \r\n        </tot:filters> \\n\r\n        <tot:fileName>relatorio.pdf</tot:fileName>\\n\r\n    </tot:GenerateReport>\\n\r\n</soapenv:Body>\\n\r\n</soapenv:Envelope>`",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://192.168.1.123:8051/wsReport/IwsReport",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "wsReport",
+            "IwsReport"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getInstance",
+      "id": "d35ba31c-2b3a-446c-95ac-33a2043c1d88",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "globalApikey (Get information from the ENV file)"
+          }
+        ],
+        "url": {
+          "raw": "{{url}}/instance/connect/instance (Instance name)",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "instance",
+            "connect",
+            "instance (Instance name)"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "totvs",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "mestre",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "5a4886ad-9d74-4c73-98d1-196bd0735c54",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "d2c978c7-d347-49d4-a889-8e0c5135f6b8",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "e5826ebd-abda-47fb-9896-c5b8583c29b3",
+      "key": "URL",
+      "value": "http://192.168.1.11:8051"
+    },
+    {
+      "id": "2f4a20fc-6467-4b15-b8b6-fbc79e35ce3b",
+      "value": ""
+    }
+  ]
+}

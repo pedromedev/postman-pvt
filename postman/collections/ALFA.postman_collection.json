@@ -1,0 +1,350 @@
+{
+  "info": {
+    "_postman_id": "412f8e55-16ea-4dee-83b7-2819d4b048e3",
+    "name": "ALFA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Abrir Atendimento",
+      "id": "2b420b45-3128-42fa-9393-2927e50a8857",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "AbrirAtendimento",
+      "id": "bfcaed9d-f2fd-4e43-879d-53c69e9be20e",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bjhudXNyOkFsZmFjZW1AMjAyNQ==",
+            "type": "text"
+          },
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODFILIAL",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODTIPOCURSO",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"CODCOLIGADA\": 1,\r\n  \"CODCOLIGPRD\": 1,\r\n  \"CODATENDENTERESP\": 18,\r\n  \"CODPRODUTO\": null,\r\n  \"CODITEMPRD\": null,\r\n  \"CODLOCAL\": 2,\r\n  \"ABERTURA\": \"2025-11-13T14:09:02.582-03:00\",\r\n  \"FECHAMENTO\": null,\r\n  \"PRAZOLIMITE\": null,\r\n  \"CODRPR\": null,\r\n  \"CODATENDENTE\": 18,\r\n  \"CODATENDIMENTO\": -1,\r\n  \"CODCLASSIFICACAO\": null,\r\n  \"DIASSITUACAOCLIENTE\": null,\r\n  \"TIPOCONTATO\": null,\r\n  \"ORIGEMCONTATO\": null,\r\n  \"CAIXAPOSTAL\": 0,\r\n  \"CODATENDIMENTOANT\": null,\r\n  \"SOLICITANTE\": 0,\r\n  \"CODCOLIGADARPR\": null,\r\n  \"ALERTADISPARADO\": null,\r\n  \"TERMINOCONVERSACAO\": null,\r\n  \"AVALIACAO\": null,\r\n  \"CODSTATUS\": \"A\",\r\n  \"AGENDADOPARA\": null,\r\n  \"PRIORIDADE\": 100,\r\n  \"CODCOLIGADAALARME\": null,\r\n  \"CODATENDALARME\": null,\r\n  \"DATAALARME\": null,\r\n  \"DATAULTIMOREPASSE\": null,\r\n  \"CODFAQ\": null,\r\n  \"CLIENTESATISFEITO\": null,\r\n  \"CODMOTIVOINSATISFACAO\": null,\r\n  \"CODSECAO\": null,\r\n  \"NUMAGENDAMENTOS\": 0,\r\n  \"TOTALCAIXAPOSTAL\": 0,\r\n  \"ASSUNTOOC\": \"AGENTES N8N - Abertura de Atendimento\",\r\n  \"RESTDS_TEMP_ID\": 0,\r\n  \"CODCOLIGADARESP\": 1,\r\n  \"PCTPRONTO\": 0,\r\n  \"NIVELACESSO\": 0,\r\n  \"CODTIPOATENDIMENTO\": 10,\r\n  \"CODGRUPOATENDIMENTO\": 3,\r\n  \"CODCOLIGADAATENDENTE\": 1,\r\n  \"NUMEROSERIE\": null,\r\n  \"TEXTOSOLICITACAO\": \"Em 13/11/25 02:09 Teste troca de turno turma n8n\",\r\n  \"CODCOLIGADACLI\": -1,\r\n  \"CODCFO\": \"0100066\",\r\n  \"TIPOCLIENTE\": \"Pessoa\",\r\n  \"TEMPLATE\": false,\r\n  \"DESCSITUACAOATENDIMENTO\": \"Em andamento\",\r\n  \"PUBLICARDISCUSSAO\": 0,\r\n  \"PUBLICARDISCUSSAOFORUM\": 0,\r\n  \"GUIASINVISIVEIS\": \"2;3;\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://portal-alfacem.rm.cloudtotvs.com.br:8051/RMSRestDataServer/rest/CRMAtendimentoExtData",
+          "protocol": "https",
+          "host": [
+            "portal-alfacem",
+            "rm",
+            "cloudtotvs",
+            "com",
+            "br"
+          ],
+          "port": "8051",
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "CRMAtendimentoExtData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Movimento",
+      "id": "06005a6a-ed96-4489-a86a-a8d3fbd78b4b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"companyId\": 0,\n  \"movId\": 0,\n  \"branchCode\": 0,\n  \"stockLocationCode\": \"string\",\n  \"CODLOCENTREGA\": \"string\",\n  \"CODLOCDESTINO\": \"string\",\n  \"customerSupplierCode\": \"string\",\n  \"CODCFONATUREZA\": \"string\",\n  \"movNumber\": \"string\",\n  \"series\": \"string\",\n  \"movTypeCode\": \"string\",\n  \"type\": \"string\",\n  \"statusCode\": \"string\",\n  \"MOVIMPRESSO\": 0,\n  \"DOCIMPRESSO\": 0,\n  \"FATIMPRESSA\": 0,\n  \"CODRPR\": \"string\",\n  \"COMISSAOREPRES\": 0,\n  \"NORDEM\": \"string\",\n  \"CODCPG\": \"string\",\n  \"NUMEROTRIBUTOS\": 0,\n  \"grossValue\": 0,\n  \"netValue\": 0,\n  \"VALORLIQUIDOINFORMADO\": 0,\n  \"VALOROUTROS\": 0,\n  \"OBSERVACAO\": \"string\",\n  \"PERCENTUALFRETE\": 0,\n  \"VALORFRETE\": 0,\n  \"PERCENTUALSEGURO\": 0,\n  \"VALORSEGURO\": 0,\n  \"PERCENTUALDESC\": 0,\n  \"VALORDESC\": 0,\n  \"PERCENTUALDESP\": 0,\n  \"VALORDESP\": 0,\n  \"PERCENTUALEXTRA1\": 0,\n  \"VALOREXTRA1\": 0,\n  \"PERCENTUALEXTRA2\": 0,\n  \"VALOREXTRA2\": 0,\n  \"PERCCOMISSAO\": 0,\n  \"CODMEN\": \"string\",\n  \"CODMEN2\": \"string\",\n  \"VIADETRANSPORTE\": \"string\",\n  \"PLACA\": \"string\",\n  \"CODETDPLACA\": \"string\",\n  \"PESOLIQUIDO\": 0,\n  \"PESOBRUTO\": 0,\n  \"MARCA\": \"string\",\n  \"NUMERO\": \"string\",\n  \"QUANTIDADE\": 0,\n  \"ESPECIE\": \"string\",\n  \"CODTB1FAT\": \"string\",\n  \"CODTB2FAT\": \"string\",\n  \"CODTB3FAT\": \"string\",\n  \"CODTB4FAT\": \"string\",\n  \"CODTB5FAT\": \"string\",\n  \"CODTB1FLX\": \"string\",\n  \"CODTB2FLX\": \"string\",\n  \"CODTB3FLX\": \"string\",\n  \"CODTB4FLX\": \"string\",\n  \"CODTB5FLX\": \"string\",\n  \"IDMOVRELAC\": 0,\n  \"IDMOVLCTFLUXUS\": 0,\n  \"IDMOVPEDDESDOBRADO\": 0,\n  \"currencyCode\": \"string\",\n  \"NUMEROLCTGERADO\": 0,\n  \"GEROUFATURA\": 0,\n  \"NUMEROLCTABERTO\": 0,\n  \"FLAGEXPORTACAO\": 0,\n  \"EMITEBOLETA\": \"string\",\n  \"CODMENDESCONTO\": \"string\",\n  \"CODMENDESPESA\": \"string\",\n  \"CODMENFRETE\": \"string\",\n  \"FRETECIFOUFOB\": 0,\n  \"USADESPFINANC\": 0,\n  \"FLAGEXPORFISC\": 0,\n  \"FLAGEXPORFAZENDA\": 0,\n  \"VALORADIANTAMENTO\": 0,\n  \"CODTRA\": \"string\",\n  \"CODTRA2\": \"string\",\n  \"STATUSLIBERACAO\": 0,\n  \"CODCFOAUX\": \"string\",\n  \"IDLOT\": 0,\n  \"ITENSAGRUPADOS\": 0,\n  \"FLAGIMPRESSAOFAT\": \"string\",\n  \"VALORRECEBIDO\": 0,\n  \"SEGUNDONUMERO\": \"string\",\n  \"CODCCUSTO\": \"string\",\n  \"CODCXA\": \"string\",\n  \"CODVEN1\": \"string\",\n  \"CODVEN2\": \"string\",\n  \"CODVEN3\": \"string\",\n  \"CODVEN4\": \"string\",\n  \"PERCCOMISSAOVEN2\": 0,\n  \"CODCOLCFO\": 0,\n  \"CODCOLCFONATUREZA\": 0,\n  \"CODUSUARIO\": \"string\",\n  \"CODFILIALENTREGA\": 0,\n  \"CODFILIALDESTINO\": 0,\n  \"FLAGAGRUPADOFLUXUS\": 0,\n  \"CODCOLCXA\": 0,\n  \"GERADOPORLOTE\": 0,\n  \"CODDEPARTAMENTO\": \"string\",\n  \"CODCCUSTODESTINO\": \"string\",\n  \"CODEVENTO\": 0,\n  \"STATUSEXPORTCONT\": 0,\n  \"CODLOTE\": 0,\n  \"STATUSCHEQUE\": 0,\n  \"IDNAT\": 0,\n  \"IDNAT2\": 0,\n  \"CAMPOLIVRE1\": \"string\",\n  \"CAMPOLIVRE2\": \"string\",\n  \"CAMPOLIVRE3\": \"string\",\n  \"GEROUCONTATRABALHO\": 0,\n  \"GERADOPORCONTATRABALHO\": 0,\n  \"CODLAF\": \"string\",\n  \"NSEQDATAFECHAMENTO\": 0,\n  \"NUMERORECIBO\": \"string\",\n  \"IDLOTEPROCESSO\": 0,\n  \"IDOBJOF\": \"string\",\n  \"CODAGENDAMENTO\": 0,\n  \"CHAPARESP\": \"string\",\n  \"IDLOTEPROCESSOREFAT\": 0,\n  \"INDUSOOBJ\": 0,\n  \"SUBSERIE\": \"string\",\n  \"STSCOMPRAS\": \"string\",\n  \"CODLOCEXP\": \"string\",\n  \"IDCLASSMOV\": 0,\n  \"CODENTREGA\": \"string\",\n  \"CODFAIXAENTREGA\": \"string\",\n  \"CONTABILIZADOPORTOTAL\": 0,\n  \"CODLAFE\": \"string\",\n  \"IDPRJ\": 0,\n  \"NUMEROCUPOM\": 0,\n  \"NUMEROCAIXA\": 0,\n  \"FLAGEFEITOSALDO\": 0,\n  \"INTEGRADOBONUM\": 0,\n  \"CODMOELANCAMENTO\": \"string\",\n  \"NAONUMERADO\": \"string\",\n  \"FLAGPROCESSADO\": 0,\n  \"ABATIMENTOICMS\": 0,\n  \"TIPOCONSUMO\": 0,\n  \"USUARIOCRIACAO\": \"string\",\n  \"IDCONTATOENTREGA\": 0,\n  \"IDCONTATOCOBRANCA\": 0,\n  \"STATUSSEPARACAO\": \"string\",\n  \"STSEMAIL\": 0,\n  \"VALORFRETECTRC\": 0,\n  \"PONTOVENDA\": \"string\",\n  \"PRAZOENTREGA\": 0,\n  \"VALORBRUTOINTERNO\": 0,\n  \"IDAIDF\": 0,\n  \"IDSALDOESTOQUE\": 0,\n  \"VINCULADOESTOQUEFL\": 0,\n  \"IDREDUCAOZ\": 0,\n  \"CODMUNSERVICO\": \"string\",\n  \"CODETDMUNSERV\": \"string\",\n  \"APROPRIADO\": 0,\n  \"CODIGOSERVICO\": \"string\",\n  \"CODDIARIO\": \"string\",\n  \"SEQDIARIO\": \"string\",\n  \"SEQDIARIOESTORNO\": \"string\",\n  \"VRBASEINSSOUTRAEMPRESA\": 0,\n  \"IDMOVCTRC\": 0,\n  \"CODTDO\": \"string\",\n  \"VALORDESCCONDICIONAL\": 0,\n  \"VALORDESPCONDICIONAL\": 0,\n  \"CODIGOIRRF\": \"string\",\n  \"DEDUCAOIRRF\": 0,\n  \"PERCENTBASEINSS\": 0,\n  \"PERCBASEINSSEMPREGADO\": 0,\n  \"CONTORCAMENTOANTIGO\": 0,\n  \"CODDEPTODESTINO\": \"string\",\n  \"CODVIATRANSPORTE\": \"string\",\n  \"VALORSERVICO\": 0,\n  \"SEQUENCIALESTOQUE\": 0,\n  \"DISTANCIA\": 0,\n  \"UNCALCULO\": \"string\",\n  \"FORMACALCULO\": \"string\",\n  \"INTEGRADOAUTOMACAO\": 0,\n  \"INTEGRAAPLICACAO\": \"string\",\n  \"CLASSECONSUMO\": \"string\",\n  \"TIPOASSINANTE\": \"string\",\n  \"FASE\": \"string\",\n  \"TIPOUTILIZACAO\": \"string\",\n  \"GRUPOTENSAO\": \"string\",\n  \"EXTENPORANEO\": 0,\n  \"RECIBONFESTATUS\": \"string\",\n  \"RECIBONFETIPO\": 0,\n  \"RECIBONFENUMERO\": \"string\",\n  \"RECIBONFESITUACAO\": 0,\n  \"IDMOVCFO\": 0,\n  \"OCAUTONOMO\": 0,\n  \"VALORMERCADORIAS\": 0,\n  \"NATUREZAVOLUMES\": \"string\",\n  \"VOLUMES\": \"string\",\n  \"CRO\": 0,\n  \"USARATEIOVALORFIN\": 0,\n  \"RECIBONFESERIE\": \"string\",\n  \"CODCOLCFOORIGEM\": 0,\n  \"CODCFOORIGEM\": \"string\",\n  \"VALORCTRCARATEAR\": 0,\n  \"CODCOLCFOAUX\": 0,\n  \"CODUSUARIOAPROVADESC\": \"string\",\n  \"IDCEICFO\": 0,\n  \"CODCOLCFOTRANSFAT\": 0,\n  \"CODCFOTRANSFAT\": \"string\",\n  \"AVISOPERMISSAO\": \"string\",\n  \"VALORRATEIOLAN\": 0,\n  \"CHAVEACESSONFE\": \"string\",\n  \"VLRSECCAT\": 0,\n  \"VLRDESPACHO\": 0,\n  \"VLRPEDAGIO\": 0,\n  \"VLRFRETEOUTROS\": 0,\n  \"HISTORICOCURTO\": \"string\",\n  \"HISTORICOLONGO\": \"string\",\n  \"RATEIOCCUSTODEPTO\": 0,\n  \"STATUSANTERIOR\": \"string\",\n  \"VALORBRUTOORIG\": 0,\n  \"VALORLIQUIDOORIG\": 0,\n  \"VALOROUTROSORIG\": 0,\n  \"VALORRATEIOLANORIG\": 0,\n  \"IDINTEGRACAO\": \"string\",\n  \"IDNATFRETE\": 0,\n  \"IDXMLTOTVSCOLAB\": 0,\n  \"VALORRECEBIDOFATPARC\": 0,\n  \"VALORCONCLUIDO\": 0,\n  \"ALERTAPERMISSAO\": \"string\",\n  \"DATAPROCESSAMENTO\": \"string\",\n  \"FLAGCONCLUSAO\": 0,\n  \"PRODPREDOMINANTE\": \"string\",\n  \"STATUSPARADIGMA\": \"string\",\n  \"CNPJCPFADQUIRENTE\": \"string\",\n  \"NOMEADQUIRENTE\": \"string\",\n  \"DOCESTRANGEIROADQUIRENTE\": \"string\",\n  \"STATUSINTEGRACAO\": \"string\",\n  \"STSCONTRATO\": \"string\",\n  \"INTEGRADOAUTOMATICOPARADIGMA\": true,\n  \"movTypeName\": \"string\",\n  \"customerSupplierTradingName\": \"string\",\n  \"customerSupplierName\": \"string\",\n  \"STSCONCLUIDO\": \"string\",\n  \"CODOSINTEGRACAO\": \"string\",\n  \"OSINTERNALIDINTEGRACAO\": \"string\",\n  \"IDMOVOSMNT\": \"string\",\n  \"CODCOLINTERMEDIADOR\": 0,\n  \"IDINTERMEDIADOR\": 0,\n  \"DESCONSIDERARSNMOV\": 0,\n  \"PROTOCOLOAUTNFE\": \"string\",\n  \"PERCCOMISSAOVEN3\": 0,\n  \"PERCCOMISSAOVEN4\": 0,\n  \"IDNATRENDIMENTO\": 0,\n  \"MOTIVOSUBSTITUICAO\": \"string\",\n  \"JUSTIFICATIVASUBSTITUICAO\": \"string\",\n  \"CODNAT\": \"string\",\n  \"CODMODDOC\": \"string\",\n  \"CODMUNOPER\": \"string\",\n  \"CODUFOPER\": \"string\",\n  \"_expandables\": [\n    {}\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8051/api/mov/v1/Movements/1|2475",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "mov",
+            "v1",
+            "Movements",
+            "1|2475"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Movimento Copy",
+      "id": "8f8595c4-a0c6-4583-9396-0b026c46ccf0",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "jean.pissineli",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "@Jean2025",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"internalId\": \"1|26342\",\n    \"companyId\": 1,\n    \"movementId\": 26342,\n    \"branchId\": 1,\n    \"customerVendorCode\": \"1210\",\n    \"number\": \"007608\",\n    \"series\": \"PED\",\n    \"movementTypeCode\": \"2.1.04\",\n    \"type\": \"S\",\n    \"status\": \"A\",\n    \"printed\": false,\n    \"documentPrinted\": false,\n    \"billPrinted\": false,\n    \"registerDate\": \"2025-05-12T00:00:00-03:00\",\n    \"extraDate1\": \"2027-06-26T00:00:00-03:00\",\n    \"commercialRepresentativeCharge\": 0.0000,\n    \"paymentTermCode\": \"01\",\n    \"grossValue\": 3572.2800,\n    \"netValue\": 3572.2800,\n    \"informedNetValue\": 0.0,\n    \"otherValues\": 3572.2800,\n    \"transportedProductNetWeight\": 0.0000,\n    \"transportedProductGrossWeight\": 0.0000,\n    \"financialEntryMovementId\": 26342,\n    \"netValueCurrencyCode\": \"R$\",\n    \"date\": \"2025-05-12T00:00:00-03:00\",\n    \"generatedEntryNumber\": 1,\n    \"hasGeneratedBill\": false,\n    \"openEntryNumber\": 1,\n    \"auxCustomerVendorCode\": \"CXXXXXXXXXX\",\n    \"auxCustomerVendorCompanyId\": 0,\n    \"costCenterCode\": \"1.02.00002.02039\",\n    \"cashAccountCode\": \"35249-2\",\n    \"chargePercentage\": 0.0000,\n    \"salesman2ChargePercentage\": 0.0000,\n    \"salesman3ChargePercentage\": 0.0,\n    \"salesman4ChargePercentage\": 0.0,\n    \"customerVendorCompanyId\": 1,\n    \"userCode\": \"bruna.elia\",\n    \"cashAccountCompanyId\": 1,\n    \"lotGenerated\": false,\n    \"accountingExportStatus\": 0,\n    \"freeField2\": \"WANDERLEI GUERRA DA SILVA JUNIOR\",\n    \"hasGeneratedWorkAccount\": false,\n    \"workAccountGenerated\": false,\n    \"lastEditTime\": \"2025-12-03T15:55:13-03:00\",\n    \"indicateObjectUse\": 0.00,\n    \"bonumIntegrated\": false,\n    \"processedFlag\": false,\n    \"icmsDeductionValue\": 0.0000,\n    \"creationUser\": \"veronica.furtado\",\n    \"creationDate\": \"2025-05-12T00:00:00-03:00\",\n    \"emailStatus\": false,\n    \"internalGrossValue\": 3572.2800,\n    \"storeFrontBound\": 0,\n    \"otherCompanyINSSBaseValue\": 0.0000,\n    \"conditionalDiscountValue\": 0.0000,\n    \"conditionalExpenseValue\": 0.0000,\n    \"commercialAutomationExported\": 0,\n    \"aplicationIntegration\": \"T\",\n    \"entryDate\": \"2025-05-12T00:00:00-03:00\",\n    \"nfeReceiptStatus\": \"0\",\n    \"customerVendorHistoryId\": 4462,\n    \"merchandiseValue\": 0.0000,\n    \"usesFinancialValueApportionment\": false,\n    \"conclusionFlag\": 0,\n    \"paradigmaStatus\": \"N\",\n    \"totvsColabGeneratedStatus\": 0,\n    \"paradigmaAutoIntegrated\": false,\n    \"originalGrossValue\": 0.0,\n    \"originalNetValue\": 0.0,\n    \"originalOtherValues\": 0.0,\n    \"operationId\": 0,\n    \"scpBranchId\": 0,\n    \"recCreatedBy\": \"veronica.furtado\",\n    \"recCreatedOn\": \"2025-05-12T15:19:20-03:00\",\n    \"recModifiedBy\": \"bruna.elia\",\n    \"recModifiedOn\": \"2025-12-03T15:55:14-03:00\",\n    \"complementaryFields\": {\n        \"projeto\": null,\n        \"idpa\": null,\n        \"pa\": null,\n        \"cfp\": null,\n        \"numproposta\": 0,\n        \"propostaorigem\": null\n    },\n    \"longHistory\": \"Parcela 06 de 06- MIT062 - CERTIFICADO DE CONCLUSAO DE \\r\\nSERVIÇOS \",\n    \"movementItems\": [\n        {\n            \"companyId\": 1,\n            \"movementId\": 26342,\n            \"sequentialId\": 1,\n            \"sequentialNumber\": 1,\n            \"productId\": 3,\n            \"quantity\": 1.0000,\n            \"unitPrice\": 3572.2800000000,\n            \"tablePrice\": 0.0000,\n            \"topRetentionPercentage\": 0.0000000000,\n            \"registerDate\": \"2025-05-12T00:00:00-03:00\",\n            \"measureUnitCode\": \"UN\",\n            \"receivableQuantity\": 1.0000,\n            \"partialBillingReceivedValue\": 0.0,\n            \"completedValue\": 0.0,\n            \"unitValue\": 0.0000,\n            \"financialValue\": 0.0000,\n            \"costCenterCode\": \"1.02.00002.02039\",\n            \"ordinationTaxAliquot\": 0.0000,\n            \"originalQuantity\": 1.0000,\n            \"flag\": 0,\n            \"measureUnitConversionRate\": 0.0000,\n            \"totalValue\": 0.0000000000,\n            \"branchId\": 1,\n            \"sortedQuantity\": 0.0000,\n            \"commercialRepresentativeChargePercentage\": 0.0000,\n            \"fiscalBookkeepingValue\": 0.0000,\n            \"orderFinancialValue\": 0.0000,\n            \"ctrcFreightValue\": 0.0,\n            \"optionalFormulaValue1\": 0.0000,\n            \"optionalFormulaValue2\": 0.0000,\n            \"editedPrice\": false,\n            \"unitaryOccupiedVolumeNumber\": 1,\n            \"conditionalDiscountValue\": 0.0000,\n            \"conditionalExpenseValue\": 0.0000,\n            \"bugdetNatureCompanyId\": 1,\n            \"bugdetNatureCode\": \"1.01.001\",\n            \"freightApportionment\": 0.0,\n            \"insuranceApportionment\": 0.0,\n            \"discountApportionment\": 0.0,\n            \"expenseApportionment\": 0.0,\n            \"extraValue1Apportionment\": 0.0,\n            \"extraValue2Apportionment\": 0.0,\n            \"ctrcFreightApportionment\": 0.0,\n            \"materialDeductionApportionment\": 0.0,\n            \"subcontractingDeductionApportionment\": 0.0,\n            \"otherDeductionApportionment\": 0.0,\n            \"budgetUnitPrice\": 0.0000,\n            \"nFeServiceValue\": 0.0000,\n            \"heritageValue\": 0.0000,\n            \"heritageBaseDepreciationValue\": 0.0000,\n            \"netValue\": 3572.2800,\n            \"grossValue\": 3572.2800000000,\n            \"originalGrossValue\": 3572.2800000000,\n            \"costCenterDepartmentApportionmentValue\": 3572.2800,\n            \"replenishmentCost\": 0.0,\n            \"bReplenishmentCost\": 0.0,\n            \"thirdPartyFinancialValue\": 0.0,\n            \"totalQuantity\": 1.0000,\n            \"isSubstituteProduct\": 0,\n            \"unitPriceSelectionType\": 0,\n            \"financialValueApportionment\": 0.0,\n            \"completedQuantity\": 0.0,\n            \"aplicationIntegration\": \"T\",\n            \"productFantasyName\": \"Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de d\",\n            \"productCode\": \"02.001\",\n            \"productReducedCode\": \"0004\",\n            \"manufacturerProductNumber\": \"02.001\",\n            \"complementaryFields\": {},\n            \"costCenterApportionments\": [\n                {\n                    \"companyId\": 1,\n                    \"apportionmentId\": 61876,\n                    \"movementId\": 26342,\n                    \"movementItemSequentialId\": 1,\n                    \"costCenterCode\": \"1.02.00002.02039\",\n                    \"value\": 3572.2800,\n                    \"history\": \"TOTVS S.A - RJ - UNIFLU - GESTAO EDUCACIONAL E FINANCEIRA\",\n                    \"costCenterName\": \"TOTVS S.A. FILIAL RJ TOTVS S.A - RJ - UNIFLU\"\n                }\n            ],\n            \"departmentApportionments\": [],\n            \"taxes\": [],\n            \"itemLots\": [],\n            \"itemGrids\": [],\n            \"itemSerialNumber\": [],\n            \"itemHeritage\": [],\n            \"siscoServFitting\": [],\n            \"fiscal\": [\n                {\n                    \"companyId\": 1,\n                    \"movementId\": 26342,\n                    \"movementItemSequentialId\": 1,\n                    \"contractedQuantity\": 0.0000,\n                    \"approximateTotalTaxValue\": 0.0000,\n                    \"paaAcquisition\": 0,\n                    \"poebTaxable\": false\n                }\n            ],\n            \"reserves\": [],\n            \"relatedItem\": [],\n            \"exportRelatedItem\": [],\n            \"linkedItem\": [],\n            \"exportMemo\": [],\n            \"judicialProcess\": []\n        }\n    ],\n    \"payments\": [],\n    \"costCenterApportionments\": [\n        {\n            \"companyId\": 1,\n            \"apportionmentId\": 89029,\n            \"movementId\": 26342,\n            \"costCenterCode\": \"1.02.00002.02039\",\n            \"value\": 3572.2800,\n            \"history\": \"TOTVS S.A - RJ - UNIFLU - GESTAO EDUCACIONAL E FINANCEIRA\",\n            \"costCenterName\": \"TOTVS S.A. FILIAL RJ TOTVS S.A - RJ - UNIFLU\"\n        }\n    ],\n    \"departmentApportionments\": [],\n    \"taxes\": [],\n    \"fiscal\": [\n        {\n            \"companyId\": 1,\n            \"movementId\": 26342,\n            \"accreditedTaxpayer\": 0,\n            \"finalConsumerOperation\": 0,\n            \"presentialOperation\": 0,\n            \"travelNumber\": 0,\n            \"portExpenseValue\": 0.0,\n            \"cargoExpenseValue\": 0.0,\n            \"navyFreightValue\": 0.0,\n            \"taxedWeight\": 0.0,\n            \"terrestrianRateValue\": 0.0,\n            \"adValoremRateValue\": 0.0\n        }\n    ],\n    \"fiscalService\": [],\n    \"norm\": [],\n    \"cargoComponent\": [],\n    \"thirdPartyNF\": [],\n    \"safetyDevice\": [],\n    \"nfe\": [\n        {\n            \"companyId\": 1,\n            \"movementId\": 26342,\n            \"serviceValue\": 0.0000,\n            \"serviceDeduction\": 0.0000,\n            \"issAliquot\": 0.0000,\n            \"retainedISS\": 0,\n            \"issValue\": 0.0000,\n            \"iptuCreditValue\": 0.0000,\n            \"calculationBasis\": 0.0000,\n            \"edited\": false\n        }\n    ],\n    \"inputCTRC\": [],\n    \"outputCTRC\": [],\n    \"ctrc\": [\n        {\n            \"companyId\": 1,\n            \"movementId\": 26342,\n            \"billValue\": 0.0000,\n            \"apportionedValue\": 0.0000,\n            \"billQuantity\": 0,\n            \"apportionedBillQuantity\": 0,\n            \"apportionCTRCValue\": 0.0\n        }\n    ],\n    \"transportData\": [\n        {\n            \"companyId\": 1,\n            \"movementId\": 26342,\n            \"withdrawMerchandise\": 0,\n            \"cTeType\": 0,\n            \"takerType\": 0,\n            \"takerICMSTaxpayer\": 0,\n            \"mdFeIssuerType\": 0,\n            \"bPeType\": 0,\n            \"capacity\": 1,\n            \"mdFeTransporterType\": 0\n        }\n    ],\n    \"documentAuthorization\": [],\n    \"judicialProcess\": [],\n    \"serviceOrder\": [],\n    \"relatedMovement\": [],\n    \"exportRelatedMovement\": [],\n    \"linkedMovement\": [],\n    \"cTe\": [],\n    \"eaiIntegration\": [],\n    \"electronicInvoiceFreeFields\": []\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/mov/v1/Movements//1|26342",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "mov",
+            "v1",
+            "Movements",
+            "",
+            "1|26342"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Movimentos (Moviments totvs)",
+      "id": "9d348ca5-2ab9-4cb9-9def-01a464d75d1d",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"companyId\": 1,\r\n    \"branchId\": 1,\r\n    \"warehouseCode\": \"01\",\r\n    \"deliveryWarehouseCode\": \"01\",\r\n    \"destinyWarehouseCode\": \"01\",\r\n    \"number\": \"000001\",\r\n    \"series\": \"SC\",\r\n    \"movementTypeCode\": \"1.1.01\",\r\n    \"type\": \"A\",\r\n    \"status\": \"F\",\r\n    \"registerDate\": \"2026-01-02T00:00:00-03:00\",\r\n    \"exitDate\": \"2026-01-02T00:00:00-03:00\",\r\n    \"date\": \"2026-01-02T00:00:00-03:00\",\r\n    \"deliveryDate\": \"2026-01-05T00:00:00-03:00\",\r\n    \"entryDate\": \"2026-01-02T00:00:00-03:00\",\r\n    \"baseDate\": \"2026-01-02T00:00:00-03:00\",\r\n    \"lastEditTime\": \"2026-01-02T11:00:00-03:00\",\r\n    \"salesman1Code\": \"00008\", \r\n    \"movementItems\": [\r\n        {\r\n            \"sequentialId\": 1,\r\n            \"productId\": 2,\r\n            \"quantity\": 10.0000,\r\n            \"unitPrice\": 6.3700,\r\n            \"registerDate\": \"2026-01-02T00:00:00-03:00\",\r\n            \"deliveryDate\": \"2026-01-05T00:00:00-03:00\"\r\n        },\r\n        {\r\n            \"sequentialId\": 2,\r\n            \"productId\": 5,\r\n            \"quantity\": 20.0000,\r\n            \"unitPrice\": 9.5500,\r\n            \"registerDate\": \"2026-01-02T00:00:00-03:00\",\r\n            \"deliveryDate\": \"2026-01-05T00:00:00-03:00\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://portal-alfacem.rm.cloudtotvs.com.br:8051/api/mov/v1/Movements",
+          "protocol": "https",
+          "host": [
+            "portal-alfacem",
+            "rm",
+            "cloudtotvs",
+            "com",
+            "br"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "mov",
+            "v1",
+            "Movements"
+          ],
+          "query": [
+            {
+              "key": "companyId",
+              "value": "1",
+              "disabled": true
+            },
+            {
+              "key": "branchCode",
+              "value": "1",
+              "disabled": true
+            },
+            {
+              "key": "movementTypeCode",
+              "value": "1.2.02",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post teste movimento",
+      "id": "098eb91e-96d1-4d3c-ae47-928ec2ff65e7",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Basic aGVyYmVydC5tb3JlaXJhLnJtOkhzbUAxMDEwOTI="
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"companyId\": 3,\n    \"branchId\": 1,\n    \"warehouseCode\": \"01.001\",\n    \"number\": \"-1\",\n    \"series\": \"IMPS\",\n    \"movementTypeCode\": \"4.1.00\",\n    \"type\": \"P\",\n    \"status\": \"N\",\n    \"registerDate\": \"2026-01-29T00:00:00-03:00\",\n    \"date\": \"2026-01-29T00:00:00-03:00\",\n    \"movementItems\": [\n        {\n            \"sequentialId\": 1,\n            \"productId\": 8892,\n            \"productCode\": \"PD.01.04.00003\",\n            \"quantity\": 1.0000,\n            \"unitPrice\": 4.4900,\n            \"measureUnitCode\": \"UN\",\n            \"bugdetNatureCode\": \"15.02.01\",\n            \"unitValue\": 4.4900,\n            \"financialValue\": 4.4900,\n            \"totalValue\": 4.4900,\n            \"grossValue\": 4.4900,\n            \"netValue\": 4.4900,\n            \"complementaryFields\": {},\n            \"costCenterApportionments\": [],\n            \"departmentApportionments\": [],\n            \"taxes\": [],\n            \"itemLots\": [],\n            \"itemGrids\": [],\n            \"itemSerialNumber\": [],\n            \"itemHeritage\": [],\n            \"siscoServFitting\": []\n        }\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://institutopentagono200000.rm.cloudtotvs.com.br:11457/api/mov/v1/Movements",
+          "protocol": "https",
+          "host": [
+            "institutopentagono200000",
+            "rm",
+            "cloudtotvs",
+            "com",
+            "br"
+          ],
+          "port": "11457",
+          "path": [
+            "api",
+            "mov",
+            "v1",
+            "Movements"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "87bc8f04-461c-4469-a4dc-c72759af7fa3",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Basic bjhuLmFwaTojREVWQDIwMjUj"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"companyId\": 5,\n    \"branchId\": 1,\n    \"customerVendorCode\": \"0008676\",\n    \"customerVendorCompanyId\": 0,\n    \"warehouseCode\": \"01.001\",\n    \"number\": \"099728648\",\n    \"series\": \"RD\",\n    \"movementTypeCode\": \"1.2.10\",\n    \"type\": \"A\",\n    \"status\": \"Q\",\n    \"registerDate\": \"2026-01-06T00:00:00-03:00\",\n    \"exitDate\": \"2026-01-06T00:00:00-03:00\",\n    \"date\": \"2026-01-06T00:00:00-03:00\",\n    \"paymentTermCode\": \"005\",\n    \"grossValue\": 1000.00,\n    \"netValue\": 1000.00,\n    \"costCenterCode\": \"2.001.005.012\",\n    \"cashAccountCode\": \"341.001\",\n    \"costCenterApportionments\": [\n        {\n            \"companyId\": 5,\n            \"apportionmentId\": 17,\n            \"movementId\": 12,\n            \"movementItemSequentialId\": 1,\n            \"costCenterCode\": \"2.001.001.012\",\n            \"percentage\": 50.0000,\n            \"costCenterName\": \"TI\"\n        },\n        {\n            \"companyId\": 5,\n            \"apportionmentId\": 17,\n            \"movementId\": 12,\n            \"movementItemSequentialId\": 1,\n            \"costCenterCode\": \"1.001.004.00\",\n            \"percentage\": 50.0000,\n            \"costCenterName\": \"Motorista\"\n        }\n    ],\n    \"movementItems\": [\n        {\n            \"sequentialId\": 1,\n            \"productId\": 2931,\n            \"quantity\": 1.0000,\n            \"unitPrice\": 1000.00,\n            \"netValue\": 1000.00,\n            \"warehouseCode\": \"01.001\",\n            \"costCenterCode\": \"2.001.001.012\",\n            \"costCenterApportionments\": [\n                {\n                    \"companyId\": 5,\n                    \"apportionmentId\": 17,\n                    \"movementId\": 12,\n                    \"movementItemSequentialId\": 1,\n                    \"costCenterCode\": \"2.001.001.012\",\n                    \"percentage\": 50.0000,\n                    \"costCenterName\": \"TI\"\n                },\n                {\n                    \"companyId\": 5,\n                    \"apportionmentId\": 17,\n                    \"movementId\": 12,\n                    \"movementItemSequentialId\": 1,\n                    \"costCenterCode\": \"1.001.004.00\",\n                    \"percentage\": 50.0000,\n                    \"costCenterName\": \"Motorista\"\n                }\n            ]\n        }\n    ],\n    \"payments\": [\n        {\n            \"value\": 1000.00,\n            \"paymentType\": \"1\",\n            \"dueDate\": \"2026-01-07T00:00:00-03:00\",\n            \"paymentFormId\": 16,\n            \"cashAccount\": \"341.001\",\n            \"debitCredit\": \"D\"\n        }\n    ]\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/mov/v1/Movements",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "mov",
+            "v1",
+            "Movements"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

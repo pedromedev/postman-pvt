@@ -1,0 +1,447 @@
+{
+  "info": {
+    "_postman_id": "ef9050e9-71af-4abe-8028-06d76629a5f3",
+    "name": "SOBERANA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "NEURODEV001",
+      "id": "562f8b3d-247d-4d79-99c4-45e66c78e234",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODAPLICA",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/NEURODEV001/0/S?parameters=IDTURMADISC=7825;COL=1",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "NEURODEV001",
+            "0",
+            "S"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "IDTURMADISC=7825;COL=1"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "08a4b435-4eb3-48cf-9ec7-b15762950d4b",
+          "name": "NEURODEV001",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "CODAPLICA",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/NEURODEV001/0/S?parameters=COLIGADA=1;IDTURMADISC=7825",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "framework",
+                "v1",
+                "consultaSQLServer",
+                "RealizaConsulta",
+                "NEURODEV001",
+                "0",
+                "S"
+              ],
+              "query": [
+                {
+                  "key": "parameters",
+                  "value": "COLIGADA=1;IDTURMADISC=7825"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Length",
+              "value": "2"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Server",
+              "value": "Microsoft-HTTPAPI/2.0"
+            },
+            {
+              "key": "Date",
+              "value": "Tue, 04 Nov 2025 19:30:01 GMT"
+            }
+          ],
+          "cookie": [],
+          "body": "[]"
+        }
+      ]
+    },
+    {
+      "name": "NEURODEV002",
+      "id": "b4b25d71-ff44-49e6-9e71-fea77f8c97b7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/NEURODEV002/0/S?parameters=IDTURMADISC=7825;COL=1",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "NEURODEV002",
+            "0",
+            "S"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "IDTURMADISC=7825;COL=1"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "19728053-057b-4e54-a709-03d6f8f3204f",
+          "name": "NEURODEV001",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "CODAPLICA",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/NEURODEV001/0/S?parameters=COLIGADA=1;IDTURMADISC=7825",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "framework",
+                "v1",
+                "consultaSQLServer",
+                "RealizaConsulta",
+                "NEURODEV001",
+                "0",
+                "S"
+              ],
+              "query": [
+                {
+                  "key": "parameters",
+                  "value": "COLIGADA=1;IDTURMADISC=7825"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Length",
+              "value": "2"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Server",
+              "value": "Microsoft-HTTPAPI/2.0"
+            },
+            {
+              "key": "Date",
+              "value": "Tue, 04 Nov 2025 19:30:01 GMT"
+            }
+          ],
+          "cookie": [],
+          "body": "[]"
+        }
+      ]
+    },
+    {
+      "name": "NEURODEV003",
+      "id": "4e627701-f577-46a0-9a38-91ec825e84fc",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODAPLICA",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/NEURODEV003/0/S?parameters=DATA_ALVO=30/10/2025",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "NEURODEV003",
+            "0",
+            "S"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "DATA_ALVO=30/10/2025"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "6927e1cd-6422-48af-97d4-c492dd51ec4b",
+          "name": "NEURODEV001",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "CODCOLIGADA",
+                "value": "1",
+                "type": "text"
+              },
+              {
+                "key": "CODAPLICA",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/NEURODEV001/0/S?parameters=COLIGADA=1;IDTURMADISC=7825",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "framework",
+                "v1",
+                "consultaSQLServer",
+                "RealizaConsulta",
+                "NEURODEV001",
+                "0",
+                "S"
+              ],
+              "query": [
+                {
+                  "key": "parameters",
+                  "value": "COLIGADA=1;IDTURMADISC=7825"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Length",
+              "value": "2"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Server",
+              "value": "Microsoft-HTTPAPI/2.0"
+            },
+            {
+              "key": "Date",
+              "value": "Tue, 04 Nov 2025 19:30:01 GMT"
+            }
+          ],
+          "cookie": [],
+          "body": "[]"
+        }
+      ]
+    },
+    {
+      "name": "Teste",
+      "id": "1cb5b399-ebd0-4ba3-81de-6621e0c67c39",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/consultaSQLServer/RealizaConsulta/Contrato/0/S",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "Contrato",
+            "0",
+            "S"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Frenquencia",
+      "id": "7e46753d-1eb7-4fb0-9377-91dc813f11f3",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://www.totvs.com/IwsDataServer/SaveRecord"
+          },
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          },
+          {
+            "key": "CODCOLIGADA",
+            "value": "1"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\"\nxmlns:tot=\"http://www.totvs.com/\">\n<soapenv:Header/>\n<soapenv:Body>\n<tot:SaveRecord>\n<!--Optional:-->\n<tot:DataServerName>EduFrequenciaDiariaWSData</tot:DataServerName>\n<!--Optional:-->\n<tot:XML>\n<![CDATA[\n<EduFrequenciaDiaria xmlns=\"http://tempuri.org/EduFrequenciaDiaria.xsd\">\n<SFREQUENCIA>\n<CODCOLIGADA>1</CODCOLIGADA>\n<IDTURMADISC>16767</IDTURMADISC>\n<IDHORARIOTURMA>478</IDHORARIOTURMA>\n<RA>2016000566</RA>\n<PRESENCA>A</PRESENCA>\n<DATA>2016-03-30T00:00:00</DATA>\n</SFREQUENCIA>\n<SFREQUENCIA>\n<CODCOLIGADA>1</CODCOLIGADA>\n<IDTURMADISC>16767</IDTURMADISC>\n<IDHORARIOTURMA>478</IDHORARIOTURMA>\n<RA>2016000566</RA>\n<PRESENCA>A</PRESENCA>\n<DATA>2016-03-30T00:00:00</DATA>\n</SFREQUENCIA>\n<AlunosFreq>\n<CODCOLIGADA>1</CODCOLIGADA>\n<RA>2016000566</RA>\n<IDTURMADISC>16767</IDTURMADISC>\n<IDTURMADISCORIGEM></IDTURMADISCORIGEM>\n</AlunosFreq>\n<PARAMS>\n<CODCOLIGADA>1</CODCOLIGADA>\n<IDTURMADISC>16767</IDTURMADISC>\n<CODETAPA>1</CODETAPA>\n<AULASDADAS>24</AULASDADAS>\n<CODSUBTURMA></CODSUBTURMA>\n</PARAMS>\n</EduFrequenciaDiaria>]]>\n</tot:XML>\n<!--Optional:-->\n<tot:Contexto>CODCOLIGADA=1;CODFILIAL=1;CODTIPOCURSO=8;CODSISTEMA=S</tot:Contexto>\n</tot:SaveRecord>\n</soapenv:Body>\n</soapenv:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://192.168.1.11:8051/wsDataServer/IwsDataServer",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "11"
+          ],
+          "port": "8051",
+          "path": [
+            "wsDataServer",
+            "IwsDataServer"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "Pvt@2025",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "pedro.valladares",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "ad2de7f7-f7b9-49aa-960d-8e07dfb6cc27",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "d0fed695-bd99-4194-8dca-20453faa4068",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "c750cffc-5b55-43ee-aea9-ebef9a38868b",
+      "key": "URL",
+      "value": ""
+    }
+  ]
+}

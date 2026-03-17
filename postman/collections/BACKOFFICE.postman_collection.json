@@ -1,0 +1,86 @@
+{
+  "info": {
+    "_postman_id": "0e7cb063-8722-43a0-bebd-b763f5faa350",
+    "name": "BACKOFFICE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "ClienteFonecedor",
+      "id": "1b6572d5-d637-4d93-8b9b-db058f5a4172",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "ClienteFonecedor",
+      "id": "307ec945-b1dc-4243-baf8-dd3bf0f47801",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/FinCFODataBR",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "FinCFODataBR"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "@Pedro2025",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "pedro.valladares",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "56e68310-2ab3-4c7f-b2bc-9099dfe56906",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "40d31f2f-dcf1-41f8-9c7b-28a3f03c3542",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "e28678b8-754c-4b2f-88d6-5f987a4f14b3",
+      "key": "URL",
+      "value": ""
+    }
+  ]
+}

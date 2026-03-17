@@ -1,0 +1,408 @@
+{
+  "info": {
+    "_postman_id": "4a41dad6-61db-46b4-bd3e-17ea3cc43d6c",
+    "name": "PONTO",
+    "description": "# 🚀 Get started here\n\nThis template guides you through CRUD operations (GET, POST, PUT, DELETE), variables, and tests.\n\n## 🔖 **How to use this template**\n\n#### **Step 1: Send requests**\n\nRESTful APIs allow you to perform CRUD operations using the POST, GET, PUT, and DELETE HTTP methods.\n\nThis collection contains each of these [request](https://learning.postman.com/docs/sending-requests/requests/) types. Open each request and click \"Send\" to see what happens.\n\n#### **Step 2: View responses**\n\nObserve the response tab for status code (200 OK), response time, and size.\n\n#### **Step 3: Send new Body data**\n\nUpdate or add new data in \"Body\" in the POST request. Typically, Body data is also used in PUT request.\n\n```\n{\n    \"name\": \"Add your name in the body\"\n}\n\n ```\n\n#### **Step 4: Update the variable**\n\nVariables enable you to store and reuse values in Postman. We have created a [variable](https://learning.postman.com/docs/sending-requests/variables/) called `base_url` with the sample request [https://postman-api-learner.glitch.me](https://postman-api-learner.glitch.me). Replace it with your API endpoint to customize this collection.\n\n#### **Step 5: Add tests in the \"Scripts\" tab**\n\nAdding tests to your requests can help you confirm that your API is working as expected. You can write test scripts in JavaScript and view the output in the \"Test Results\" tab.\n\n<img src=\"https://content.pstmn.io/fa30ea0a-373d-4545-a668-e7b283cca343/aW1hZ2UucG5n\" alt=\"\" height=\"1530\" width=\"2162\">\n\n## 💪 Pro tips\n\n- Use folders to group related requests and organize the collection.\n    \n- Add more [scripts](https://learning.postman.com/docs/writing-scripts/intro-to-scripts/) to verify if the API works as expected and execute workflows.\n    \n\n## 💡Related templates\n\n[API testing basics](https://go.postman.co/redirect/workspace?type=personal&collectionTemplateId=e9a37a28-055b-49cd-8c7e-97494a21eb54&sourceTemplateId=ddb19591-3097-41cf-82af-c84273e56719)  \n[API documentation](https://go.postman.co/redirect/workspace?type=personal&collectionTemplateId=e9c28f47-1253-44af-a2f3-20dce4da1f18&sourceTemplateId=ddb19591-3097-41cf-82af-c84273e56719)  \n[Authorization methods](https://go.postman.co/redirect/workspace?type=personal&collectionTemplateId=31a9a6ed-4cdf-4ced-984c-d12c9aec1c27&sourceTemplateId=ddb19591-3097-41cf-82af-c84273e56719)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GetAll Apontamentos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "0b6fcefb-1ac2-4162-8d31-fd2797e5f127",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {}
+          }
+        }
+      ],
+      "id": "5513589e-63b8-4634-b8f3-22a2931d2397",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoidXN1YXJpb0BnbWFpbC5jb20iLCJvcmdhbml6YXRpb25JZCI6MSwicm9sZSI6Ik1BTkFHRVIiLCJpYXQiOjE3NTgyOTI4MTIsImV4cCI6MTc1ODI5MzcxMn0.mR_OOhHRBQZmdLDE9gBHFdVcjm-DdraLvmwKxwsoo_Q"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3001/time-entry?organizationId=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "time-entry"
+          ],
+          "query": [
+            {
+              "key": "organizationId",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+      },
+      "response": []
+    },
+    {
+      "name": "Post data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "id": "70180b90-998c-457c-b19a-46ac148dcf13",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"name\": \"Add your name in the body\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/info",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "info"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "Update data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "96997ab8-fc55-44f9-a34d-bcb04e73be99",
+            "exec": [
+              "pm.test(\"Successful PUT request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "id": "7563a2fd-cb95-4b9f-a093-dce74db1a200",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"name\": \"Add your name in the body\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/info?id=1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "info"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "This is a PUT request and it is used to overwrite an existing piece of data. For instance, after you create an entity with a POST request, you may want to modify that later. You can do that using a PUT request. You typically identify the entity being updated by including an identifier in the URL (eg. `id=1`).\n\nA successful PUT request typically returns a `200 OK`, `201 Created`, or `204 No Content` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "Delete data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful DELETE request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 202, 204]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "id": "aa0ea99a-fa74-4707-a525-b3cc527334d5",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/info?id=1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "info"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "This is a DELETE request, and it is used to delete data that was previously created via a POST request. You typically identify the entity being updated by including an identifier in the URL (eg. `id=1`).\n\nA successful DELETE request typically returns a `200 OK`, `202 Accepted`, or `204 No Content` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "Relatório Mensal",
+      "id": "c919e985-4e81-4ee8-8922-cda267d51799",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjExLCJlbWFpbCI6ImplYW4ucGlzc2luZWxpQHB2dHNvZnR3YXJlLmNvbS5iciIsIm9yZ2FuaXphdGlvbklkIjoxLCJyb2xlIjoiTUVNQkVSIiwiaWF0IjoxNzYyNDQ3Njk1LCJleHAiOjE3NjI0NDg1OTV9.-MPmRRgoBLTRJ7QHWTF_LgcIqdaLCwM-0cXjYfVIk18",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/reports/organization/1/period?startDate=2025-08-01&endDate=2025-12-23",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "reports",
+            "organization",
+            "1",
+            "period"
+          ],
+          "query": [
+            {
+              "key": "startDate",
+              "value": "2025-08-01"
+            },
+            {
+              "key": "endDate",
+              "value": "2025-12-23"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "0be7a1aa-07c1-4d0c-a119-4d2a1fa9526f",
+          "name": "Relatório Mensal",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/reports/organization/1/monthly?year=2025&month=9",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "reports",
+                "organization",
+                "1",
+                "monthly"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "2025"
+                },
+                {
+                  "key": "month",
+                  "value": "9"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+            },
+            {
+              "key": "Content-Disposition",
+              "value": "attachment; filename=\"Relatorio_PVT_2025-09-2025-11-05.xlsx\""
+            },
+            {
+              "key": "Content-Length",
+              "value": "17715"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"4533-TynkXMR2MWQ4LfkM+uXYYt3MVTM\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 05 Nov 2025 11:57:01 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[l�J�m\u0001\u0000\u0000�\u0007\u0000\u0000\u0013\u0000\u0000\u0000[Content_Types].xml�U�n�0\u0010��+\"_Qb�-�*\u0002��\u001e[��\u000f0�X8��1��w\u0012(�*\u0016!��K�d��2�\u001f�K\u001d-���&e���\"0����R�5y��X�A\u0018)�5��\r \u001b\u000e����\u0003��l0eE\b�s�\n(\u0005&ց�Jn})\u0002��\u0019w\"��\u0019�n���5\u0001L�C��\u0006�\u0011�b�C����� \u001e4��e\u000b��R&��*\u0013��|i�\u001f�x�\u0010��`�\u001c�\b��A��r�`����x%!\u001a\u000b\u001f�EI(��|e�|j�\n<9-r ��s���٢$J�΃�X\u0000�R'���B��y�\u001a��>:7\u000e�׿0G�!9�\u001b��!9\u001e\u001b���O9\u0002�%�>��Uj�3�\u00186\u001a���\u0016=�\\\b\u000f�3x\u001a�7\u000f�[��h]^�J��\u0017+r9vQ���uH������\u0015\u0015;v$\u0004>�ӭ�;���m��W\u0012�\u0001o^/��7PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0006\u0000\u0000\u0000_rels/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[�I��\u0000\u0000\u0000K\u0002\u0000\u0000\u000b\u0000\u0000\u0000_rels/.rels���N�0\f@�|E���nH\b��� ��&4>�$n\u001b���ă�@\f�i\u0007�q��g���<��R�\u001c\f,�\u001a\u0014\u0005�·����iq\u000f*\u000b\u0006�#\u00072p�\f��f�L#J�ɽ�Y\u0015H�\u0006z���u�=M�+�\u0014�O�iB)���v������t�ɀ愩��@ں%��1�5ln[o��a� gZ��(dL\u001d��y�W�*P��]V׻�=��HС���h\u0011S�N��Z�u\u001c�]\t�όKB���\u001c���#wY\tc�2�'7�|\u0000PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0000xl/PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000xl/_rels/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[̵*�\n\u0001\u0000\u0000z\u0005\u0000\u0000\u001a\u0000\u0000\u0000xl/_rels/workbook.xml.rels���n�0\f\u0007���\"�}\u0004h˺���iR�\u001b{�\b\fA�\u0004%�\u0007o�l�V*U�\u000e�Sd��������\u001d{G�Z�\u0005$Q\f\fui�V7\u0002^���-0GRW�3\u001a\u0005��`��잱���8�\u000e��\u0010�\u0004(��sW*쥋̀����%��6|��Q6��8θ�f@~��\u000e�\u0000{�\u0012`�8��M]�%>��GMWFpGc�����A\u0012p�#�\u0003���t�����y�Oyj&!�j�\u0015(i�z!��t\u0013�v\b��\u0013�a��)D:C�Z�T\u00047�Y\u0018��0�U\bs�0f\u001d�l\u0017�lB���1�/�_<��\u0017PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e\u0000\u0000\u0000xl/worksheets/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[\u0000t8��\u0006\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet1.xml��]o�8\u0018���W��O!\u000e�*\u001dM\u001bۍ�+�vg��)�\u0012\r\u0010������5!�د��of\ny|��\u0000�ӄ��?w��[^�E�_\u0004��(\u0018��e�*�/������,\u0018�M�_e�r�/�_y\u001d|���~ԛ\n    <o\u0006*`_/�M�\u001cn��z��wY}S\u001e�ڲ.�]֨��˰>Ty�j\u0007��C6\u001aM����\u0007���\n�(��b�'��u��SH�o�F�~�)\u000e�9m�D�vY����eY�\u000e*��\u0016ͯ64\u0018얷�˾���:��8[���\u0007$~W,��.�͍��v�\u001e�|8\u001f����U�������׋�[x�F�`x�¢��?��*_g�����)/^6�:Gq0(_�m�����ڴ\bF�s��}����կ$����E\u0010��)��n�\u001d��YWG��l�/V�f\u0011Dj��n�ݿ�'�n�i\u0000�\u0006��\u0001!�\u001d\u0010u\u0003Ɵ\u0003��\u0001q7 Fg�t\u0003&�\u0003f�\u0003�݀\u0019�K�n������n{\u001a������}P��և��^\to�s3�a�za,��#�\u000eQ\u001bj�����n�vL�\u0007J�:�H\t�\u0013\t%\"���\u0018넠D�\u0013�\u0012\u0013�x��T'RJ�>��*��e��2kS�E��h�\u0012�q\"\u001e�H�F�\u001b\u0011nD���\u00121^\u0015O\u0017�ڎ|ڎh��|� f�n$q#܍\b7\"#w�\u0017��\u001e��=��ƻ����u��čp7\"܈\u001c��v����Vw�SwLc���\u0007\u000bb��F\u00127�݈p#2v��NI{\u0011��O�\u0013\u001ak��y� f�n$q#܍\b7\"'��)i/��=��{Jc�_�\u000f\u0016Ĭۍ$n��\u0011�F�\u00051\u0016\u001dO�Ԃ\\Y��|��XsebA̺�H�F�\u001b\u0011nDZ\u0010�nwJJ\u0011v��=��{Nc���\u0003EH�n$q#܍\b7\"��\u000f\u0013wJڋhu�#/�\u0019��ͥ��!�\u0003L\u00020\u001c`\u0004�Ȏ�\u001d�I�\u0019�x?�\fi�������L\u00020\u001c`\u0004�Ȏ�/ޝ��3z�^�\u0019R�b������\u0001�\u0004\u0018\u000e0\u0002`d\b\u0018'���3z�^�\u0019R�b�B����\u0001�\u0004\u0018\u000e0\u0002`d\b�'���3z�^�\u0019R�b�����\u0001\u0003\u0005\u0018\u000e0\u0002`��1W2@Njc�,\u001dC/\u0011\r�q��Y<��\u0000�\u0000\f\u0007\u0018\u00010�Ɛ�\u0001!��s�\u0015磻!u/63�\u0007�\u0014`\u0012��\u0000#\u0000F���\u00029i?�\u0017�%�!�0fꒅ��\u0003~\n0\u001c`\u0004�Ȏ�/\u001e��~F/�KSC�c\u0011�N\u0001�*�$\u0000�\u0001F\u0000����\u0001]�g�⽄5�f\u0016��jah�\u0002\f\u0007\u0018\u000102\u0004�\u0015�I�\u0019�����2jf�i�\u0016�^4\u0002�\u0015`8�\b��\f0W '�g��̕Q3�Ls�0�x�\\\u0001�\u0003�\u0000\u0018ic�U\r��ژk�H�̕Q3�Ls�0�x�\\\u0001�\u0003�\u0000\u0018icH�Z�k�I�e���Yd�����\u0003�\n0\u001c`\u0004�H\u0006�+���3z�^�ʨ�E��Z\u0018Z<`�\u0000�\u0001F\u0000�d��S '�g��̕Q3�Ls�0�x�\\\u0001�\u0003�\u0000\u0018ɀ+�@N����{�+�f\u0016��jah�\u0002\f\u0007\u0018\u00010�\u0001�\n���^���2jf\u0011�\u0005\t0W�I\u0000�\u0003�\u0000\u0018�\u0000s\u0005r�~F/��\\\u00195��i�\u0016�\u0016\u000f�+�p�\u0011\u0000#m\fY�\u0000�jc�-'�̕Q3\u001b��jah�\u0002\f\u0007\u0018\u00010�Ɛ�\u0001s�0ז����F�����;\u000bcH֣�1| �1�ҕ�\u0018c�%l�Q��0�x[���-��\\+��\\#jfc�3����+ޖC��0�x\u000bC���Oh\u0016\u000f��m.R<~�5�\\ǟ����`�n�o�\u0011v���y�籱+�]._�38��4�8\u0011ŧ7�&^3M.g2m\\�\u001a_�p�5��2Ҕ!}��ʄ3}º�������\u0003?�3\u0017�\u001d��07�ixq{�!{��Ȫ�b_\u000f����R\u001dPu��E�sS\u001eڟԼ�e�v��h�g��:>RK�uY6�\u0007�S��y�z\u0018�U�\u000e����\"8�USeE�\u0006���+Նmr(�\u000b����ɔ�U�[^5�Ҳ�VO���mԧպh��\u001f_=8=���H�U��o���\u000fPK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[s�~\u0003\b\u0007\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet2.xml��]o�F\u0018���+��7�1�#\nY-1\u0010�V�ڭz�\t�\u0002F�����w0��{��wn�\u0005�9��x'sv��ן�M�5ɋ4ۍ<��㵒�\"[������闁�*�x��7�.\u0019y����z���[��(�IR�l��\u0018y��߶��b�l��&�';��*˷qi_���b�'�\u001a�ݴM��ko�t�\u001d\u0013nsMF�Z��$�\u0016/�dW\u001eC�d\u0013���u�/�iۅ&n\u001b�?^�_\u0016�vo#��MZ��B��vq;�ey�������Ƌsv�\u0002��\"ϊlU�ظӉ�5\u000f�öM��[��\n\u000e�[y�\u001ay���y0���w\u0015<�N�ϼ�LV�˦�+{{L��uiF���^�M�K~O^���h�u��{�6�{ՙ�.EI���F^\u0018\u001e\u000e��6E���6=�����?�����r=�\u0002;v�R�����\u001b�i�q�9\r0�\u0003|���4��1 �t@x\u001a\u0010j��;\r�}\f\u0018|:�\u001a0О��4`�`�}�[�\u0018������쭕Wz�}|����\u000e�ϦscB{c,\u000e�\u0003\\\r�\u001f\u0014�����]���~\"�H���\u0003\u0012暈�\b��\t\u0012�kb�DxM̐�]\u0013�H���9\u0012�w�m\u0005�[6.�M�j.R��2\u0012]�� �QD\u0010!iB\u0010aiJ\u0010�i��/�G�2\u0010�IJ��\u000e\\l\u0007\u0018+n�1\"�� R7A�n�H�\u0004���\u0015I�$E�&)5��.��\u0018+\\�\u0011\u0001�\u0004��\t\"u\u0013D�&��M�H�&)R7I��\u001d��\u000e1V�\u001a#\u0002�\t\"u\u0013D�F�'~}L\u0011\t��\u0019�\"�����MRjt�\\t�0VX\u0018#\u0002�\t\"u\u0013D�&���\t\"�nrER7I��IJ��>ƊK\u001c\u0013D�t\u000f�HԌL��i32#��ݜ2'H��d�{��reB\u0010��\u0019���I32mFf\u0004���S战��{�{��b2\u001c#\u0002�\tA�d�HO\u001chBR�dBR�BjvD���8�G�\"NwN����;N�����R�0`�1R9c�\u0004�\u0018)�1r\n'\f��\u0001\u0013�V+}\u0014/\u0017��A�\u0001�\u0001�\u0001�\u0001�ȠxdP\n        <a��;5M\u001f;���C xE�d\f�W�MƀxE�$\f�'L�x���c�2r�H\u0018\u0014�蝌\u0001���\u0018\u0010�螄A�\u0013�T?}�YF.\u0019\t\u0003�\u0018\u0005\u0013)����*�\u0019c@|sΜ15KGߩ��ظL_������73���(����1\u0006�7�̙��E��TI}�^f �+J)c`�Q�R��T�(��A�jJ�کƩ����K�A�\u0001�\u0001�\u0001�\u0001��r@\n            <2��j��},�}\ndP\n                <a@\n                    <a@\n                        <a@\n                            <a@����\u001c\u0010�L�x���c3\u000bdc%\f�WtVƀxEke\f�G\u0006œ\u001c\u0010�o�Ʃ�\u001alf�l���M#Ese\fl\u001b)�+c`�H�\\Y\u000el\u001d雫qj�\u0006�Y �+a`U�`\"\u00053Q0S\u00053c\f�oΙ3�n�ԩ�\u001alf�l��A��L�`&\nf�`f�\u0001��9s��-'�Ss5��\u0002�\\\t�S���2\u0006�\u001aEse\fL5���r`���\u001a��j��\u0005��\u0012\u0006�+�N\u0019\u0003�\u0015���\u0001���r@�~\u0007�85W��,�͕0(^���\u0018\u0010O\u0018\u0010O\u0018\u0010�h�,\u0007���R�Ss5��\u0002�\\\t\u0013�\u001c�h��\u0001����G�`\u0013\u0006�+�+˩\u0013��\\\r6�\u0000\u001eAR4W��zR���2\u0006ēc�\u001dd���\u0006R���\u0012�V�Ss5����J\u0018\\�(�X\u0015�D�L\u0015̌1p�+6Z\u0019S��tj���7�\\\t�⛙H�L\u0014�T��\u0018\u0003�s愩[N\u0006N�5 �\r\u001e�S4W��Ĕ\u0015�\u001cx\u0002O�\\\t\u0003s\n                                <a�!\n                                    <Ese9u❚k@�/�\u001c�\u0018\u0010��se\f�W�2\u0006\u001e~T4W�\u0003�?m���/���a��3��G�g�\u001b~\u001e�������\u001c�r�j\u001a���H��\u0013Ax��\\w��ӡz���u���~�˾�\u0001/���\r]}��k\u000e8�>`Q=`���\u001b�\u0007~��\\�����9I������s�G�?����IV�!�\u0005���[T.�}�'{ܧ��'|~�N�e�\u001f^�6�ʲ���}��;)_��,O��T�R\u0019y�,/�8-�`����`\u0013�S{G�aw�뛡�}M�2]�\u000f\n�frx��NW����������k\"�w\u0011޿�s�?PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[\"��_�\u0006\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet3.xml��]s�8\u0018���Wx�ol�?3q:M�\u0014fvgvv�����1S�x�$�����G,��tt�\u0006xt����\t�������V�MY��Q|7�z�nQ-���<���4�zM�����\u0015��W�D�\u001f{x��\u001fͺ(ڞ\n�5�hݶ��~�Y��m��U�b����z��j�~�7��ȗݠ���\u0006�q����p_#\u0019�jU.��Z�n�]{\f��Mު�o��9�m\u0017H�6���?-��^E|/7e��\u000b�z��}������F���x�/���\u0002�ߖ��j�U{��N\u0007J�y֟�U��òTgph�W\u0017�y�%�ϒi�|�`�\u001d�uoY���M�W��\\�/�V]�Qԫ^�M�+~/ފ��4�\u0006���զ[�\u001d���WZ4\u000b��<\u001a�\u000e�XT�����-\u000fW]�m�����\\��y����צ���\u001eWħa�\u0001�4�]\u0006��9 9\r\u0018~\f\u00189\u0007�N\u0003F�\u001eƧ\u0001�\u0001S��i�\u0014=��i���R��nw\u0019Ӽ�\u001f\u001f��Ww�6���^��g�k3�c#��X\u001c�/\u0007�\u001b�64j�����vH?\u0011O��u�+%�N��Ht�Sb�\u0013�\u0012#���\u0018��3%&:�Qbz!���K�,�e֥��ԙ�2%b�B|�#�\u001f�~D�\u0011yD�k�xU\n                                        <�S2'�������X�\u0005�dA̺�H�G�\u001f\u0011~D&���)�\u0013��\u001e��=��ƻ�ɂ�u��ԏp?\"��\u001c����dND�{\u0014R���\u001a\u001f�O\u0016Ĭۏ�~��\u0011�G��_�?%s\"Z�㐺�4����dA̺�H�G�\u001f\u0011~D��u�S2'��=\t�{Bc�_�O\u0016Ĭۏ�~��\u0011�G�\u00051&\u001d���̂ܘ�LC��XsfbA̺�H�G�\u001f\u0011~DZ\u0010�nJF\u0011v��=\u000b�{Fc���\u0013EH�~$�#܏\b?\"g�\u000f\u0013J�D���A��\fh��T��\u0001&\u0005\u0018\u000e0\u0002`�q�\u000e�dnF/>L+cZ�9)�0�x?�\u0002\f\u0007\u0018\u00010�ĸ���dnF/>�4c�T̜\u001eZ\u0018Z<`�\u0000�\u0001F\u0000��\u0001�\u0004r27�\u0017\u001f$�1�+fN\u0014-\f-\u001e�N��\u0000#\u0000Fƀ{\u00029��ы\u000f�Ϙz\u00163��\u0016�\u0016\u000f\u0018(�p�\u0011\u0000#m�9�\u0001r2\u001bsc�\u0018\u0007�hL��M��\u0001\u0015\u0005�\u0014`8�\b��6�\u0014\u000f\b���[�� %��{��Y< �\u0000�\u0002\f\u0007\u0018\u000102\u0006�\u0014��܌^|�����K\u0016�\u0016\u000f�)�p�\u0011\u0000#O��x@R݌^|�����\u0012r�\u0002\u0010U�I\u0001�\u0003�\u0000\u0018yb��\u0003��f�⃄5�f���jah�\u0002\f\u0007\u0018\u000102\u0006�\u0015��܌~�(�\\\u00195��4W\u000bCo\u001a\u0001�\n0\u001c`\u0004�H\u0006�+���\u0019�� se��\u0012�\\-\f-\u001e0W��\u0000#\u0000F�\u0018sV\u0003�d6��-� se��\u0012�\\-\f-\u001e0W��\u0000#\u0000F�\u0018R\n                                        <`�\u0016��t�\u0005�+�f���jah�\u0002\f\u0007\u0018\u00010�\u0001�\n�dnF/>�\\\u00195��4W\u000bC�\u0007�\u0015`8�\b��\f�\n�dnF/>�\\\u00195��4W\u000bC�\u0007�\u0015`8�\b��\f��\n�dnF/>�\\\u00195��4W\u000bC�\u0007�\u0015`8�\b��\f0W 's3z�A�ʨ�%�\u0011$�\\\u0001&\u0005\u0018\u000e0\u0002`$\u0003�\u0015��܌^|��2jfC�\\-\f-\u001e0W��\u0000#\u0000F�\u00182�\u0001���ܚN\u0006�+�f64�����\u0001s\u0005\u0018\u000e0\u0002`��!�\u0003�janM'� sM��\r��w��\u0002L\n0\u001c`\u0004��\u00040W 's3z�A�P3\u001b���\u0016�\u0016\u000f�+�p�\u0011\u0000#\u0013��+���\u0019���y�q���\f����\u0019a��\u0018�\u0007^�7b7�w=}e���u��ǉdԭ�uf�=���dڸ�u����$h���\u001d�2�m��é�æ{�2��M�\u0003?�Ɯ��\u0018���qL������K�G^�����)V�.�\t�ǯ[t?�վ�I��{ժ\u0003>/��|Yԇ%�6XUU{^�\u001fs�.��}��Ku*ݗT�Ѿ��:/[5X���R\u001b6�T/H6\u001b��\u00136S�oEݖ\u000bˆF�,\u000e�ۨO�U�~�._=8.^�%�}\u0015��-���\u0001PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[y\u0014���\u0007\u0000\u0000.4\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet4.xml��Qs�H\u0014���WX�O�\u001bQI�LM@Ԫݪ����gF1�F�\u0002���_D��{\u000e��e&�ק�C������\u001f���%ɋ4;�\u001du3r\u0006�q�m������k�i�\f�2>n�}vL��Ϥp>��v���ߋ�$)\u0007����;Oey�\u001d\u000e��Sr����\u001c�OvY~���e�8,Ny\u0012o�F��P�F��!N��E�67��v�t������\u001cˋH���\u001a~񔞊7���D�\u0010�ߟO�6��TI|K�i��\u0016u\u0006�������}u�?�8޼i�/@��n��v�M%�\f\u0014��\u001f��J��n�VGpv}�'���Eݮݙ3����\u001e��`����}�W��J�ǧ�:G�3Ȟ�}zL~O^�}���\u0019��\u000b�}�^=����0)6�_s���]l�}Q�;8��^\u001dm����5ݖOsǭ�n��2;�{yC5�.\rt�@�7P��\u0006n�`����a\u0003�i���0i\u001aL~5�}�`�4��\u000e�o\u001a�=.\r/�֧1����.�^\u0007ymoq��׊��ɹ\u0019�h��\u0018�3��\f�M�\u000f��ݗ������\u0010\u000fH�6\u0011 ��D���&\u0016H��D���&�HL��\n�i�X#1{'����.k\u001b�u���T}�2\u0012Sqx\u0001A��\u0004\u0011\u0007�@d,T\"�2\u0013V#�DG+ґPY\u0013�\u0011w۵q�EY1!\u001f\u0010��3\u0012 2\u0016S2Dd&��\u0005A��\u0013\u0011D\fwyA�׈��Vd��n�K��c\u001b��(+\u0006���Lx\u0019\u0010D\\\u0000!A��]\u0010D�ˈ rv��n1;V�\u0002v\u0013_:��l��PVx���/�e�\b�nD`1!*r1A\u0004f�\u0007v��\u001aY����ė\u000e�'6vOPV��\u0007D|q�\u0001A�5\u0012\u0012D��\u0005A�X\"��3����r�F\u0015����a����)ʊ�?\u0010D��~$�G\u0016�Hԏ,\t\"��WY\u0013��0���=CYY�\u0010D�ݏ��Ȣ\u001f���%A���*kDt���m��QV�t\u000f����\u000b\u0010������ *r�FD���>�&j$Woҕ\\NXW�p5��7#�\\\u0016��Q#��\u0013h\"�3�B�t\u0018\u0004a�A�w.�ۂ �\u0012�O{�v�o\u0017/\u0015�/�C�@uH\u00185�I�\u0019$�=�`�3!Xh\u001a�徒3��\u0006�aw�o�:\u0015�+-KE�(��\u0002\u0002A��B0�\u0019\u0004s\u001f!o*���E\f�A��#��ʠ\nÖ�u#a��\f�ɈB2\u001bQH�#\n�|�0�*Y7��\u0012�o\u001eI�U&U\u0018���#\t\u0003��\u0001\u0013\u001a0\u000b\u0003&2`���y߯�fLG=��ҩ�\u0018����\u000f�Zc|?\u0013\u001a0\u000b\u0003&2`��\u0001��u�̟�\u0019o�S\u0015\u00062=��#�ߴ$�ip�\u0004DO:τ��\u0017�����Īd\u0015�bC���<�*�Ԫ0�i��\bCV{���g\f�O:���\u0011���)1ߓ�!��\u001f�ܶ�V\u0019VaXs�&\u00062�%F\u0018��0�=ɗ��'\"\u0010�5̇\u001bcl@�������U�U��\\�g\t��7B@ �\u001fc\f\u0014�����\u001e�\tԗ\u0018ka\u000b����V[�Z��͕��0J.K\u0001��z� y�-\b������2�\u0006�6\"�]����\u0012��\u001d�[�Z��͕��0P�\u00180�\u0001�0`\"\u0003f�\u0018��ׯ�fL�mT�D�1��2�\u0012\u0006��gB\u0003fa�D\u0006̒1`|�Κ0]ե���\u001a��+�,a�\\�\u0002\u0002�JO��V\u0002�p�a�\u0012�'aVN�\u0015�\r�\u001b�0��¬ư��0K\u0018%�P@ �p�\u0010��0\bj{:$y3�A0�\rn�2�.�\u0002�����@K\u0018%��@8�\u0010�opו0P^���z�\u001b�L��z�H�1��2�\u0012FI(`\u0010�8\u0004ϔd�\"�\u0014j\u001c\"\u0004�\u001bDZ��e�U��\u0018�\\xh�D:\t\u0005\f��{\u0006��ۖA��0\b��\u0005j�ݏ�\u0002QB��C��\n���:\u0019j\t�����Y\u0003fa�D\u0006̒10�\rn�2��Ĵʴ��:�i\t���3�\u0001�0`\"\u0003f�\u00180�_gM��\u0012ӵJ�.It��\u001eIt��\t\b\u0004w��\u0010,��7��\r�d��;�c�>3\u0000\u001e�3���U�uɍJ��\u0013F�\u0011\u0006\u0014���7��Ƅ\n                                        <9�)$�k\u001b���\u0000�O\u001aܨe�u�]�_���\u001e�\n                                            <s_?d�sN�o\r���tG�5��\u0015��%�΅�]�ꮮ&V]M���Y����<��U���ٓ9����:�v��v�E����雽5�5\u001cY�6Lˆ�\u001c���\u0019�S���\u0011��\u0018�]�guH��7\u001b��ev���:���Ո�^=%�6�ϯ��h�e�ۋ�E��|>\r�<�������9ey��iY5���/�>؇�����\u001f����+ݗ$/�\r����L�O�T��.-�f�_��|��I�{������\u000fPK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[�����\u0006\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet5.xml��]o�H\u0014���WX�76��G\u0014�j�ZڕV�]�5�q�j\u001b\u000bH���1��9�9s�\u0006x�\f<�Ѽ\u0019x��s�i��Y������u�V�[��d�2���6�4�Zy\u0011��&��#�W�{�\u001f{xO�\u001f�:���-��G޺(���v�X��(�K���\u001eY��6*�f����Y\u001c-�F�M�t:��6Jvޱ�}����V�\"\u001e���m�+�E�x\u0013\u0015���u���ն\u000bM�m��x�Z�۽-�=�$ů����.��/�4��o�e�����\\�܀��d��y�*�l�Ӊ�5\u000f�ö����L�\u0015\u001c���x5����`�\u001f\u001fJxZ��Yk\u0019���M�W��5N^օ�G��J_�M�����=4�:�}���W�����8�\u0017���\u000b�C\u0017�t�������۫�~���'�b=�\u0002�v�\u0017����\u000e������\u001a�K\u0003��l\u0010�\u001at?\u001a�7\u001b��\u0006���ީA���f����@{J�S�a����ny\u001b�Q\u0011=>d�{++�������\u000fɽ�ܙ�>\u0018�\u0003��\u0000�M���}{�<��\u000e�O�\u0013\u0012~�xF�T�1\u0012A�� ѭ\u0012S$�*1C�W%�\"ѯ\u0012s$\u0006\u0017�m\u0005_,\u001b\u0017˦�j��\u000e�e$�B�3A��1A��\tA��)A��\u0019\"�@�\"�\u0013�;'U:�v�b;���|B\u0004t\u0013D�&��M\u0010�� R7�\"�\u001b\u0011�M������bY��\t\u0011�M\u0010�� R7A�n�H�䊤nD@7�R�;t�\u001dbY��\u0013\"�� R7A�n�H�\u0004���\u0015I݈�nR�Fw�Ew\u000f�\n\u000bO��n�H�\u0004��\t\"u\u0013D�&W$u#\u0002�I�\u001a�}\u0017�},+.� b��܌���I32mFf\u0004�����\tR31\u0019��\u001e`Y93!��݌���I32mFf\u0004�����\u001115O��E�\u0010ˊ��\u0013\"0� �r4!e\u00042iF��'9�&�\u0014�\b\f'��\u001e7�w�\u0002N\u0007��� a@:c�t��1�1r\u0010g�\u001c�\t\u0003�\t\u0003�Y��_c�-Z�h^N\f\t��\t\u0003�\t\u0003�\t\u0003�\t\u0003�A�ȠyR�ּS��1X\u00199G$\f�WDNƀyE�d\f�W�N yR�ּS��1c\u00199]$\f�W�OƀyE�d\f�W$P yR�ּS\n�1n\u00199s$\f�e\u0014�X�L\u0014�T��\u0018\u0003���\u0019S3������������$��\u0019+����*�\u0019c@|s�9�S3������\u0011�\f�xE6e\f�5�t�\u0018\u0018k\u0014��0(^�PY�:�N\u0019��0fdj\"\f�'\f�'\f�'\f�'\f�WDU ��y�*�)��\u0018�\u0002X�@\u0006�\u0013\u0006�\u0013\u0006�\u0013\u0006�\u0013\u0006�+B+aP��d[\u0015�[}�g�\f��A�͙s�\u0018\u0010O\u0018\u0010O\u0018\u0010�\b��A�N�x�^\r��@�W��ڑ\"�2\u0006V�\u0014�1�~�H���\u0015$R�N�Sx5\u0018�\u0002\u0019^\t\u0003�\u001a\u00053V0\u0013\u00053U03ƀ��:s�ԭ�:eW��,�ٕ0(��\u0019+����*�\u0019c@|s�9aꦓ�)�\u001a�f������F\u0011]\u0019\u0003C�\"�2\u0006�\u001aEt%\f\u000e5��S�\\\r&�@&W x�\u0012*c@�b\u0011�1 ^�\\\t���\u000b��)�\u001aLf�L��A��Tƀx�r*c@�\"�\u0012\u0006��T�Sr5��\u0002�\\\t��\u0015ɕ1 ^�\\\u0019\u0003�\u0015ɕ0(^�\\�Sr5��\u0002x\u0013I�\\\u0019\u0003�\u0015ɕ1 ^�\\\t��\u0015ɕթ\u0013�\\\rI�2�\u0012\u0006g5��V\u00053Q0S\u00053c\f�W��2�n:�\\\rI�2�\u0012\u0006�73c\u00053Q0S\u00053c\f�o�3'L�t2pJ�\u0001I��\u0016�\"�2\u0006��S$W���x��J\u0018|\u0017O�\\Y�:�N�5 K�r�g\f�W,�2\u0006�+�]\u0019\u0003�\u0015ɕ0(�f������\u001f�uϯb\u001fߜ/_\u0015n�\u001f�s�K����z�j\u001a\u000b��%�\u001f'����\\�Uϩ��uW2�W��a͸\u001d��z�_�(�P�\u001f\u000ekz\u001cT{��7-]o�����t�\\�0W����W/���({Ivyk\u0013��.�\u0015e�\u000f/ʟ�t_�dk~O\u000b{��u\u001c-��e��*M��F�X��xݷ�,��R~�2��iVdQR��v��=�\u0019�\u0013�L�aw�뛡��\u0016gE� \u0007r�3>�uc\u0007�UR|K/\u001f!\u001c7/ߋ�\u001f%\\��y�\u001fPK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[\f5�>\u0003\u0000\u0000=\u000b\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet6.xml�Vێ�0\u0010}�WD~_r!\u0017@��.\u0001Z���v�>{�\u0003�&qd\u001b���w�\u0004�MJ�\u0005�9�sf|�>�\u0017��'\\PV��\u001d8�\"e�ִ������a�,!q��9+I�>�@��O�\u0003�obK����\u00141�JYMl[�[R`1`\u0015)��1^`\tC��E�\t^+P�۞�v�i�\u001a�\t���e\u0019MI��]AJِp�c\t�-�đ�Ho�+0�U\u000f)+*�x�9�\u001f�\u0014YE:��)\u0019ǯ9�~w}�\u001e������)g�er\u0000tm������\u0006��tMAA]u��,FO�d5B�l�b�*���Z�\f�r��\u001d>\u0013��JhQ�,��9-�W�'9�b��9˕M%:Y$D�P�\u0018\u0005A=E�r�~���M\u0007��]�\u001f�Znc䍑��d���ධ\u0006�\u0000�\u0004p���a\u000b\u0018�\u0001�U��\u0002�3`x\u0015\u0010���\f�\u0002�\u0016\u0010�\u0000�\u0019�M�TS\u0012,�l����Xu7<�:�\u0007�K��\u001d�N\u00168\u0003/���5�S\u001d\u001c#�68\u0004X�37t������y>�حan\u001a\u0012Ӱ0\rˎ�\u0006\u0001'\u0015�N����\u001d*\u0012�Ѳu�l{�<=h�\u0013\u0014�!I/�P\u000fZ�\u0006�zв7Șn�\u0013\u0014�B�������&\r�Z��n\u0016��\t̲h��(�߈p�1c�\u001a��\"[����&=�Gz�1\u001a�>\u0007M\u001a�v\u001d42�w����\u0016A#���\u0018��fVS�>�_{x����\u0018�\u001b:��b��D�BO�9\u0017�e�#s\u0013���^���=�Gz�I7O����\u001a(0���5�G��]�\bZF���ni��\u001e�#M�!�yԯ^\u0003\u0005�׽�v^�\u0013\u001a�G��GWU۝�� |C�$υ��]�.����pY6W�9|6���|�|CKa�$Su����TߒU�\u000b��+�p�\u001eG[x1\u0011^��T�\u0018�ǁ���$rWY�S��z�Ũb\\rL%�����#O*\n��7��a䍁\u0017^���=\u000e\u0001FR��p�gT���\u000b�\u0019���Z���;�\u000bPK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[����(\u0004\u0000\u0000�\u0011\u0000\u0000\u0014\u0000\u0000\u0000xl/sharedStrings.xml}W�n\u001b7\u0010��)\b�R4����J\u000bY�c�\b�\b\nb�wZ�z\u0017�%�%e�A� o�S�\u0002=\u0015}�}�\feGN4�\u0000����of>��_��6��t�v�t N��\u0019�qem�N\u0007�/��\u0001�A�R7Κ��_�\u000f^,~�{\u001f\u0018�Z:�B�\u0016���T����m�\u0005�o�ku�����o;�K_\u0019\u0013�f$9��Z]�\u0001۸�\r\u0010v<�0;[��3�G�\u001a,�^���B\u0007=\u001f��|\u0014�?�-m�t���t�o��YӺ��;�޸&$�\u000f�ǧ�\\�=����n*\b�YS:\u0006��\u001ag\u0013t�!���7ݽ�?��\u001b$�\\fC>\u001brq,\u0019��i5�ڤ\u0003����d��dI��X�+�QZ��x�K\u0004��K~,)]\u000b=�6�&%��D�\u0004�}�$a\u0014I\u0018E\u0012F��Q \u0018\u000f\u0012\u0004�A��@$1�I\fd\u0012\u0003��@&1�I\fd\u0012\u0003��@&1�I\f$O\u000b��/$u�\n\\*A��g����g������\u0015r��\"#�g���˫w�5�X�U���Xz�nXiXY\u0003u����|�Ԭ�,\u0017�X\u000e���\u001as\"�U�\u0019�<�غ.�E�p\u0013���=�f��\u001aH\u0011�A�g\u0014�@-�4C�p�f�\u001c\u0007��W\u0002���:\u0013P�\u001e\u001f��]���\b������[�w�\f69�\u0010���\u0006�����1\u0006ER��\u0014]9��)�Z͐kN�\bD#+�������!&���\u0006uZ)ED�\u0011\u0019S\u000e0o�QE�Ђc��<�7�\u000b��!D�!��\u0004\u0014�\n\u0000��9I\u0014SQ\t�\u0011�Ů%U�S\u0010�Ƹ(J3/0�\u0003X2\u0001\u0016n\n                                                <H\u0000�m��.0�D�\u0006J�\u0010Pp�e$�B��U\"�zVUj�b}\u001d�s�\u0002u�����t����\u001bǞ���9�@Sϙ\t���)���2t\b�M���Gp�FD�l�/..h\"�#'�>VDţ91�Y�$$Aʀ\u0000N\u0015�5t8�#G��`�9�aT�S\u001bU�>J�\u0002��0jR3C�r��\b.\u0000\u0007�9c��\u000b�\u0012��0 j�]�.�\u0015\u000fQ�q��kQT�5�]�9��\b�\u0017�\u001bE��J$���x\u0005<\\���9\u001a�E�Y|����F��\"��\u0011QUF=�Gk�~OڸѺt6����.���R@ʓ{�Y0�Q\u000e�S�`�����\u0001Ԓ\u0002�q�\u001c�77�ǲ˝����\u001f�\u001a�9,�\u0017�B�\u001aƍ��6~�-\u0000\u0000��/l\u0014T\u0003z�t�����\t\u0015{]��=[-W/�o\u0011\u0013�hk���\\���K���HQ�[��ڂǝ�~\u0010�t��\u001b�.wݾ:)�_���\r�1�5MM���\u000f�/PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000xl/theme/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[v�0�!\u0006\u0000\u0000\u0019\u001f\u0000\u0000\u0013\u0000\u0000\u0000xl/theme/theme1.xml�YMo�6\u0018��W\u0010���R'�SĎ�nm� q;�HK�Ć\u0012\u0005�N���\u001e\u0007\f\u0018�\r�\f�m�a[�\u0016إ�5�:l\u001dп�Wև)�j�&�P 98\"�<�\u0017��%i_�q\u001c2tH��<�X��5\u000b���\u001e���u8�Ҷ�T8�0�\u0011�XS\"�\u001b�\u001f]�\u001b* !A@��\u0006�X�R�mK\u0017����c\u0012��1\u0017!V0\u0014��\t|\u0004bCf7j�5;�4�P�C�zo<�.A�D���r�}\u0006\u001f���\u0019��}w�S�h�>�/���\u0004:Ĭc�.�\u001f\rɱ�\u0010�R���U��Y6��9��*�F\u001d��rjN�\u000e\u001a)U���[\u001f�֯mϵ42-\u0006h�����s�)\u0004�.�]_��\u0006�z�����g��^ͩ�\u0016(���2e���:�eJS���)��Zk�Q��4�c��뭕)�FY[�\f����\u0016(),`4:X&$�=_�9h��-3�\r�v�!\u001a��R0�\u0011�ʌ\f�#.\u0006�H�\u001e+\u001a!5��\u0018����p$(�i�\u001b\u0004k��9W.�%\n�t\u0005�U��$�P>s̛�?�y�\u001c�y����ǿ�\n                                                    <yr��\u0017\u0013�\u0016�|����/���3����_?��� u�\u001f?��o_U ��|�ͳ?_<{��\u0017��Ԅ�\u0012x��4$\u0012�%Gh����I\u0005\u0019�3R�\u0001�%\n\u000e\u0000jB�UPBޝbf\u0004vI9�\u000f\u0004�\u000b#���Q���@L\u00145!o\u0007a\t��9�ra��v�N�i\u0012�\u0015��D\u0007�a|hT�[X��$�ܦF����L�e���'\u0011Q(y�\u000f\b1�\u001eRZ��\u000eu\u0005�|��C����\u00033�#efݢ!,��h#�z)B;\u000fP�3��mrX�B�`f\u0014JX)�7�D��l5\u000e�\u000e��U`4t*�RूE�\t��\u0011)��{bZ2�6�6e΀\u001d6\r�P��\u0011z\u0007s�C��A/�al��F�\u000e�X\u001e@�b�˕�\u000e^��d\f\u000b���@�:c�ߧ~`N���D\u0018k��r�N�\u0018�(�\u0004ʽ<��[;;���/;�Bg߂��XQ���\u0012��v�m<�v\tT�e\u0013�l�M�m\u0015�>Z�֬m�ȞJ\n�\u000f�c�ؾ�2rG��^���\u0000f�ьW�\u001a�\u0000\u001es�e�/�l�\u0004W�R\u0015�\u00078\u0006]�T�/s��D1�pe��\u0015�Wc\n��&��2\u000bx�v���7K��BR:�eI]3\u0011����󫬧ؕu֝\n��i:m=�P[\b'_k��\u001a�\u0005�E�\u0011/Y�LH�X�{��5}�\u0002�\u0011Ӽ�k�����і��{�\u0010w�P{,Z\u0018�����4\u001c\u000b�8�Xc8��c\u0018�L�4(���c�*�u��]�~�\"��5�����XH��e�\u0012g�/z\"͑��J�rQ�\u0018�Ъ�4����\u0016{i��xL\\U5���|���\u000f�#4b\u0013����V�z\u001e��m4��oeYY.�\u0016�N�+\u000b�8�YA���H\t頰#\u001d�F�U>��O�\u000b�ɹ�)��]8\u00137�ٳ\u000b\u0007\u0005�Q��\u001d�\u000b\u0015ph]q@݁��E�\u0011�CP:�i�%_�'6�C�ݥR���\u0007j��HPh�*\u0010�������\u001b�]7\u0017�����2�\u001eF䐰aR�kI0,\u0014��'�J�\\ZH�X�#�\u0001\u001c�Z／�յζ����C�T��o�j����Q�~�y�N����p�A�\u0007�\u0000T�L;'\u000f�\u001ed\u0006*�\u0012\br�J;+�br\u0004��u?\u0013a����]�\t\u0017~z��߬���J�\u0013�\u0010~���ۆ����R:\\�q��\u001e�\u0005�p\t��lJ�0̞vE���{���ɴ�d�)6\b\u0016�1��q��\u000bQ�~��\u001f\u0019�2=I(\nns\u0015n��6���X�_p6�i���<�2��?ed\u00190o��ر��Q\\ɓ�(��|�(����\u0014Eu|j\u0014�����$�J�^��\u001e���%��PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[�Fp�U\u0003\u0000\u0000�\f\u0000\u0000\r\u0000\u0000\u0000xl/styles.xml�W]��:\u0010}��\u0002���#@�(�j� Uj�*�V�\u0003�X562�6iu��\u001d\u001b\bdw�&�h��s\n                                                        <s�x�\u0007g�~_1�Ȇ\n\u001e#��E\u0016��)/c��1���j\u0014�9f��\u0018\u001dH��/�Y4���Ö\u0010e\u0001\u0003ob�U��;N�mI��;Q\u0013\u000e3��\u0015V`��ijIp�蠊9��FN�)G-ü�.!������LT5VtC\u0019U\u0007Å�*�,��x�@��\u000bpf��H�}\u0006\u0003�HR�L�F\u0014�\u000eH\u001dQ\u00144#/�Μ����\th��䅎�\u000b_.\n�Uceb�U�\u0002`�\n�߹��S=\u0005[�y-\u0017�`BZ\nR\u0011\r;�㊲���Y�|\r\u0018!�\u0005*\n�0��\u0016�L\fǽ�=ft#�\u0006�6C��\u001ap$\t^�?NG�i�h��2v\\�;�\u0002�\u0005�\"��`X���P��8�i-����w)�����\u0003\u001a�h�U�������(M׮�34�п$\u0005��zzc�u�\u0004Ipk�i\u001a�\\i\u0012��3J�\u0003^���9���\u0015�Q\u000f-\u0017�\u0014\n�%-���D��I���-\u00179ť���\u0004}�8�2m*Fj\u000b���y\u000e\u0002�s�M�\u001c}-[7�Ed��\u0007\u001d�8�D\u001f�}a�]�V�c\u001e#h��P�CX~7liZC��Z�1��M�־8&�]�7D��ho��p]��nO\u0006n-�\u0019��\t�Ե:_d��mr^��J�?W��&����\\�E\\�\u0015���᭫9R\u001d�V���ڶ�\u0007FK^����޴�Bҟ�?l\u0019\u0000�|N�}q���L�3�}{�q9]\u000f\u001a5��6wD-}Èѿ���F��\u001de��WZ\u001cp�����Y�/q�Y�#'\u0005�1�x���0�Lr�����\u0017�$T�5�?�O@{M!{��Q�i�$�ѯ���,Y��=uWS;��О���\u000e��U��3�w��\u001b�&��.�]\u0000�d�0��b;�\u000f\u0003\u0016����7�\u0003�c�3?r?��k�\u0013׳�\bO�i4\t�4��$\nV�0\rG��7�^]��\u0006��\\ъ0�ɩ��1\n�\u0004�E8�N8�ϊ��PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000docProps/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[�Jel�\u0001\u0000\u0000�\u0003\u0000\u0000\u0010\u0000\u0000\u0000docProps/app.xml�SAn�0\u0010��\u0015\u0004�1��0\n�VP8\t�\"F��q�\u001bje\u0011�H��6�|��>$\u001f+eÊܸ��fw\u0007��h����\u0013\u001b�d�\u001f��A&\u0005z\u0013\n�Wc�����*\u00051�\u0002\\�8�;$y�ҳ\u0018\u001a�l�DR�4�\u0015s3R�L�5� �}��!��i�+\u0015��\u001a�\tf]�gu�eC�[F_`q�t��8����\u0016���h��5I/�ߚ�Y\u0003�>2�Z\u0013\u0003����֠Ӫ�Ih�f\u001d-��L����\u0006\u001cN�p^�#��}��\u0011��f`#�zã\r\u001a\u000eQ�}M�]I�\f�����@��Y\u001eh�a�]C\u001c�!�P�ȤU���>���|�'$pJT���O-.,;��r\u0006��8\u001e�\u001d�=Ȟ�[g_�\u0019�\u0012\u000f����\u000e-�#\u0011�\t`�O8˙&�>Q־��\b��ӿ\u0011w��P�W�����\u0012Y�Ξ��@Z�A\u0014 \u001e�\n|2����W�\u0010�1����\u0001�\u001a�:4\u0005\u000f+l�\u001dz�����E�\u0001�cEN�z^A�\"���P���)��Z��\u0002�����xh\u000b�<<��r8�>gپ�ǝV��3�\u0003PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[��@�i\u0001\u0000\u0000�\u0002\u0000\u0000\u0011\u0000\u0000\u0000docProps/core.xml��MO�0\f����*�6ͦ\u0001��\"\u0001�\u0004\u0012\u0012C n!1]X�D���ߓ~���N�l?o��v򫟦���yetAX��\b�0R� ����D\u001e���6\u001a\nҁ'W�Y.l&��Gg,8T�`�}&lA6�6�ԋ\r4�'A�\u0003�0��\u0018RWQ�ŖW@\u0017izN\u001b@.9r�\u001b�vv$��\u0014���r�` \u0005�\u001a\u001a��)K\u0018�k\u0011\\�O\u001e\u0018ȁ�Q�Y8)��Y���,l�6i��4���ׇ����X�~T\u0002H�K�\t\u0007\u001c�+���@#\tѣ�hrz\u0000{!*��\u001c�S\u0018\"���\t\u0002��X�\u0017NY\f\u000b\u001b�Q!�e\u000b]k��\u001ee��8Be\\7�}\u0016��{|\b{�P ���Yo�i�����i�c\u000f �0�l\u001c厼,on�w�\\��U�X��֌e��,eo�����\r��;�\f���>h�\u000bPK\u0003\u0004\n\u0000\u0000\u0000\b\u0000 _e[w\u000eH��\u0001\u0000\u0000�\u0003\u0000\u0000\u000f\u0000\u0000\u0000xl/workbook.xml��Kn�0\u0010\u0006�}OAp\u001fK�+�a9@�\u0004pчQ�ُ��50\u001f\u0002I9q��E\u000f��e$G.�\u0018F6�H�\u001fr8�y2Z��\u0007r6�� �\u0002�r\u0005�M.��]\\I\u0011\"�\u0002����=\u0006y��0t~�vn+x�\r��b�gI\u0012T�\u0006���h�K鼁�]�IB�\u0011�P!F��a�N\u0013\u0003d�A���\u0018�,I�g�\u001a�6\u001e\u0010�\u001a\"�\u000f\u0015ա׌z\u000fg�o��B9S3�&MqߡR\u00185[n��ּ�l�����6��\u000b��\u0003�^C��o�&Yv��b^�Ƈé\u000b���`�U�\u0014\u001aB�-(b�K^S�G�o�7�ǆ4w�G�H&�c%V^\u0014XB��=��u��t�f�\u0014�dD��\u0003���vn�.���{.����]�[M�a��\u0012_�@w\u0013\"\u000f�(\u0010�\u000b��\u0011������S���\u0000\u0016C\u0000�\t�o�;�LN0���\u0006�,+���E��0��(�%\u0005��\u0011�sY.O8����`ŊB ���(W'�i����\u0018'\n\u0010?�\u0006,�����?�B]�\\җM�V\\����v���.v�_��\u000bPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[l�J�m\u0001\u0000\u0000�\u0007\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[Content_Types].xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0001\u0000\u0000_rels/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[�I��\u0000\u0000\u0000K\u0002\u0000\u0000\u000b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0001\u0000\u0000_rels/.relsPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0002\u0000\u0000xl/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0002\u0000\u0000xl/_rels/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[̵*�\n\u0001\u0000\u0000z\u0005\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c\u0003\u0000\u0000xl/_rels/workbook.xml.relsPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000^\u0004\u0000\u0000xl/worksheets/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[\u0000t8��\u0006\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0004\u0000\u0000xl/worksheets/sheet1.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[s�~\u0003\b\u0007\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000o\u000b\u0000\u0000xl/worksheets/sheet2.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[\"��_�\u0006\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0012\u0000\u0000xl/worksheets/sheet3.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[y\u0014���\u0007\u0000\u0000.4\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000y\u0019\u0000\u0000xl/worksheets/sheet4.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[�����\u0006\u0000\u0000�3\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000Y!\u0000\u0000xl/worksheets/sheet5.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[\f5�>\u0003\u0000\u0000=\u000b\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�(\u0000\u0000xl/worksheets/sheet6.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[����(\u0004\u0000\u0000�\u0011\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�+\u0000\u0000xl/sharedStrings.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000O0\u0000\u0000xl/theme/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[v�0�!\u0006\u0000\u0000\u0019\u001f\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000v0\u0000\u0000xl/theme/theme1.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[�Fp�U\u0003\u0000\u0000�\f\u0000\u0000\r\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�6\u0000\u0000xl/styles.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000 _e[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000H:\u0000\u0000docProps/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[�Jel�\u0001\u0000\u0000�\u0003\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000o:\u0000\u0000docProps/app.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[��@�i\u0001\u0000\u0000�\u0002\u0000\u0000\u0011\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000l<\u0000\u0000docProps/core.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000 _e[w\u000eH��\u0001\u0000\u0000�\u0003\u0000\u0000\u000f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0004>\u0000\u0000xl/workbook.xmlPK\u0005\u0006\u0000\u0000\u0000\u0000\u0015\u0000\u0015\u0000$\u0005\u0000\u0000�?\u0000\u0000\u0000\u0000"
+        }
+      ]
+    },
+    {
+      "name": "Get Pendentes Aprovação",
+      "id": "5ed0f1cb-1c5c-41c8-8e54-f2339335b7fa",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/time-entry?organizationId=1",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "time-entry"
+          ],
+          "query": [
+            {
+              "key": "organizationId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetAll JustificationTypes",
+      "id": "46851be3-e447-4c82-8378-b1a2b06bb228",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/justification/types",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "justification",
+            "types"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjExLCJlbWFpbCI6ImplYW4ucGlzc2luZWxpQHB2dHNvZnR3YXJlLmNvbS5iciIsIm9yZ2FuaXphdGlvbklkIjoxLCJyb2xlIjoiTUVNQkVSIiwiaWF0IjoxNzYyMzQ5NjA2LCJleHAiOjE3NjIzNTA1MDZ9.jg86DUzi3hT0_GZxnA4jX-moQaEak7utpJ7YcIjmu3M",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "cf992625-9c0f-4ef2-ba85-be6e2b8b5cde",
+        "type": "text/javascript",
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "4dfde5c6-59bb-4433-9d65-128f3fa86ea5",
+        "type": "text/javascript",
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "685889c3-9f3c-4e1e-bbdf-21bf4dcfd879",
+      "key": "id",
+      "value": "1"
+    },
+    {
+      "id": "150f6ddf-b1df-410c-b0dc-81827efa51c3",
+      "key": "base_url",
+      "value": "http://localhost:3001/api"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "info": {
+    "_postman_id": "e50d6aea-81cb-4151-8e55-550cbe8985db",
+    "name": "N8N LP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Usuario Processo Seletivo",
+      "id": "cd4f5b72-e57f-427e-b27b-e4694e759535",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/rmsrestdataserver/rest/EduPSUsuarioData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "rmsrestdataserver",
+            "rest",
+            "EduPSUsuarioData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Usuario Processo Seletivo",
+      "id": "ac56ff09-0d9f-4d0a-814b-5551bd36fbad",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODFILIAL",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n        \"\"\r\n        \"NOME\": \"Pedro Medici\",\r\n        \"APELIDO\": \"Pedro\",\r\n        \"DTNASCIMENTO\": \"1999-01-02T00:00:00-03:00\",\r\n        \"CPF\": null,\r\n        \"NIT\": 0,\r\n        \"CONJUGEBRASIL\": 0,\r\n        \"NATURALIZADO\": 0,\r\n        \"EMAIL\": \"pedromedicimv@gmail.com\",\r\n        \"SENHA\": \"PVT@123\",\r\n        \"CANHOTO\": \"F\",\r\n        \"ISFUNCIONARIO\": \"F\"\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/rmsrestdataserver/rest/EduPSUsuarioData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "rmsrestdataserver",
+            "rest",
+            "EduPSUsuarioData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Inscriçao Processo Seletivo",
+      "id": "dc00a633-2aca-4c0f-8241-df8d14ddf5a1",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODFILIAL",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/rmsrestdataserver/rest/EduPSInscricaoAreaOfertadaData/1$_$1$_$1",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "rmsrestdataserver",
+            "rest",
+            "EduPSInscricaoAreaOfertadaData",
+            "1$_$1$_$1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Inscriçao Processo Seletivo",
+      "id": "2b728ce8-e136-47e5-92df-3d090d47d440",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "CODCOLIGADA",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "CODFILIAL",
+            "value": "1",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"IDPS\": 1,\r\n    \"IDFORMAINSCRICAO\": 1,\r\n    \"DATAINSCRICAO\": \"2025-07-21T11:44:45-03:00\",\r\n    \"VALORINSCRICAO\": 0.0000,\r\n    \"UTILIZANOTAENEM\": \"F\",\r\n    \"NUMEROINSCRICAO\": -1,\r\n    \"CODMUNICIPIO\": \"05200\",\r\n    \"CODETDMUNICIPIO\": \"ES\",\r\n    \"STATUS\": 1,\r\n    \"TREINEIRO\": \"F\",\r\n    \"DEFAUDITIVA\": \"F\",\r\n    \"DEFVISUAL\": \"F\",\r\n    \"DEFFISICA\": \"F\",\r\n    \"DEFMULTIPLA\": \"F\",\r\n    \"DEFOUTRAS\": \"F\",\r\n    \"CODCOLIGADAQS\": 0,\r\n    \"IDQS\": 0,\r\n    \"STATUSLAN\": \"10\",\r\n    \"IDCAMPUS\": 0,\r\n    \"COTAFEDERAL\": \"F\",\r\n    \"COTAFEDERALENSINOPUBLICO\": \"F\",\r\n    \"COTAFEDERALRENDA\": \"F\",\r\n    \"COTAFEDERALCORACA\": \"F\",\r\n    \"CODUSUARIOPS\": 3,\r\n    \"USANOVOPORTAL\": \"T\",\r\n    \"COTAFEDERALPCD\": \"F\",\r\n    \"DEFFALA\": \"F\",\r\n    \"DEFMENTAL\": \"F\",\r\n    \"DEFINTELECTUAL\": \"F\",\r\n    \"BRPDH\": \"F\",\r\n    \"CODFILIAL\": 1,\r\n    \"IDBOLETO\": \"\",\r\n    \"SPSOpcaoInscrito\": [\r\n        {\r\n            \"CODCOLIGADA\": 1,\r\n            \"IDPS\": 1,\r\n            \"NUMEROINSCRICAO\": -1,\r\n            \"IDAREAINTERESSE\": 2,\r\n            \"NUMEROOPCAO\": 1,\r\n            \"NOME\": \"N8N - Agentes de IA integrados ao RM\",\r\n            \"STATUS\": 0,\r\n            \"NUMEROVAGAS\": 100,\r\n            \"CODUSUARIOPS\": 3\r\n        }\r\n    ],\r\n    \"SPSIdiomaInscrito\": [],\r\n    \"SPSInscAreaOfertaCompl\": [\r\n        {\r\n            \"CODCOLIGADA\": 1,\r\n            \"IDPS\": 1,\r\n            \"NUMEROINSCRICAO\": -1\r\n        }\r\n    ],\r\n    \"SPSInscricaoAreaOfertadaSubDef\": [],\r\n    \"SPSInscricaoItinerario\": [],\r\n    \"SpsAtividadeAgendadaPS\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/rmsrestdataserver/rest/EduPSInscricaoAreaOfertadaData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "rmsrestdataserver",
+            "rest",
+            "EduPSInscricaoAreaOfertadaData"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "@Pedro2025",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "pedro.valladares",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "05f3e4d6-48fc-4a78-a2bf-d9e969709a66",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "77320d17-a80c-4126-854b-e73f2e982aa7",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "362837fe-0a5f-424c-87e0-fec34cc8f94b",
+      "key": "URL",
+      "value": "http://192.168.1.123:8051",
+      "type": "string"
+    }
+  ]
+}

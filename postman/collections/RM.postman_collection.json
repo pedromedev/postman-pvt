@@ -1,0 +1,593 @@
+{
+  "info": {
+    "_postman_id": "2ad39e69-8140-47fe-8efa-ed200013a1c2",
+    "name": "RM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "RM 2.0",
+      "item": [
+        {
+          "name": "Curso",
+          "id": "8b5797a3-294d-4e1a-81db-841ca56ad93b",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8051/api/educational/v1/academics/1/courses",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8051",
+              "path": [
+                "api",
+                "educational",
+                "v1",
+                "academics",
+                "1",
+                "courses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CRM",
+          "id": "f0201c00-4b4b-4360-835a-d0e4a48f1f15",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "walisson.assis",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "Inside9690!@#",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "CompanyId",
+                "value": "7",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"companyId\": 7,\n  \"companyItemCode\": 0,\n  \"attendantInChargeCode\": 20,\n  \"itemCode\": 0,\n  \"subItemCode\": \"string\",\n  \"locationId\": 4,\n  \"ticketId\": -1,\n  \"ticketCode\": \"string\",\n  \"startDate\": \"2025-12-05T12:46:59.969Z\",\n  \"closedDate\": \"2025-12-05T12:46:59.969Z\",\n  \"deadlineDate\": \"2025-12-05T12:46:59.969Z\",\n  \"agentCode\": \"string\",\n  \"attendantCode\": 20,\n  \"classificationCode\": \"string\",\n  \"contactType\": 0,\n  \"originContact\": 0,\n  \"originAttendant\": \"string\",\n  \"requester\": 0,\n  \"companyAgentCode\": 0,\n  \"rating\": 0,\n  \"status\": \"A\",\n  \"scheduleDate\": \"2025-12-05T12:46:59.969Z\",\n  \"ticketPriority\": 100,\n  \"companyAlarmCode\": 0,\n  \"attendantAlarmCode\": 0,\n  \"alarmDate\": \"2025-12-05T12:46:59.969Z\",\n  \"lastTicketTransferDate\": \"2025-12-05T12:46:59.969Z\",\n  \"faqCode\": 0,\n  \"customerSatisfaction\": 0,\n  \"insatisfactionReasonCode\": 0,\n  \"sessionCode\": \"string\",\n  \"customerfirstContactDate\": \"2025-12-05T12:46:59.969Z\",\n  \"scheduleCount\": 0,\n  \"generalCategoryCode\": 0,\n  \"topic\": \"Solicitação Compras\",\n  \"searchDate\": \"2025-12-05T12:46:59.969Z\",\n  \"waitingForOther\": 0,\n  \"companyAttendantInChargeConclusionCode\": 0,\n  \"attendantInChargeConclusionCode\": 0,\n  \"companyAttendantInChargeCode\": 7,\n  \"previousDeadlineDate\": \"2025-12-05T12:46:59.969Z\",\n  \"previousScheduleDate\": \"2025-12-05T12:46:59.969Z\",\n  \"contactAgentCode\": 0,\n  \"completionPercentage\": 0,\n  \"elapsedTime\": 0,\n  \"companyModuleCode\": 0,\n  \"moduleCode\": 0,\n  \"contactCode\": 0,\n  \"actualStartDate\": \"2025-12-05T12:46:59.969Z\",\n  \"expectedElapsedTime\": 0,\n  \"expectedFinishDate\": \"2025-12-05T12:46:59.969Z\",\n  \"actualFinishDate\": \"2025-12-05T12:46:59.969Z\",\n  \"actualElapsedTime\": 0,\n  \"difficultyLevel\": 0,\n  \"companyFaqCode\": 0,\n  \"nextAlarmDate\": \"2025-12-05T12:46:59.969Z\",\n  \"accessLevel\": 0,\n  \"ticketWorkFlowCode\": 15,\n  \"ticketWorkFlowName\": \"string\",\n  \"companyAttendantInChargeExecutionCode\": 0,\n  \"attendantInChargeExecutionCode\": 0,\n  \"ticketGroupCode\": 4,\n  \"taskCode\": 0,\n  \"previousTaskCode\": 0,\n  \"deliveryLocationCode\": 0,\n  \"createdUserId\": \"string\",\n  \"topic\": \"Teste de Solicitação de compras\",\n  \"responsableUserId\": \"string\",\n  \"createdUserName\": \"string\",\n  \"responsableUserName\": \"string\",\n  \"requesterCustomer\": \"string\",\n  \"requesterCustomerName\": \"string\",\n  \"quantityComplementaryFields\": 0,\n  \"quantityParameterFields\": 0,\n  \"dateSolution\": \"2025-12-05T12:46:59.969Z\",\n  \"hasSolution\": true,\n  \"taskName\": \"string\",\n  \"codPerson\": \"string\",\n  \"codCfo\": \"0011875\",\n  \"codProspect\": \"string\",\n  \"codStudent\": \"string\",\n  \"codProfessor\": \"string\",\n  \"requestId\": \"string\",\n  \"requestName\": \"string\",\n  \"totalAttachments\": 0,\n  \"hasAtachment\": 0,\n  \"firstDiscussionDate\": \"2025-12-05T12:46:59.969Z\",\n  \"quantityDiscussion\": 0,\n  \"quantityUsersInDiscussion\": 0,\n  \"request\": [\n    {\n      \"requestId\": \"string\",\n      \"name\": \"string\"\n    }\n  ],\n  \"customData\": {},\n  \"links\": [\n    {\n      \"relation\": \"string\",\n      \"apiMetaData\": \"string\",\n      \"apiData\": \"string\",\n      \"apiDataFilter\": \"string\",\n      \"apiMetaDataFilter\": \"string\",\n      \"type\": \"Detail\",\n      \"label\": \"string\",\n      \"mapper\": {}\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{URLALFA}}/api/construction-projects/v1/tickets?CompanyId=7",
+              "host": [
+                "{{URLALFA}}"
+              ],
+              "path": [
+                "api",
+                "construction-projects",
+                "v1",
+                "tickets"
+              ],
+              "query": [
+                {
+                  "key": "CompanyId",
+                  "value": "7"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CRM",
+          "id": "cc5666bb-af6b-4f8a-89dd-db4abd8c8878",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "@Pedro2025",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "pedro.valladares",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "CompanyId",
+                "value": "1",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{URLALFA}}/api/construction-projects/v1/ticketsServer?CompanyId=10",
+              "host": [
+                "{{URLALFA}}"
+              ],
+              "path": [
+                "api",
+                "construction-projects",
+                "v1",
+                "ticketsServer"
+              ],
+              "query": [
+                {
+                  "key": "CompanyId",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CRM user",
+          "id": "8ba72823-b13a-4660-b125-bbb6a4c18607",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{URLALFA}}/api/construction-projects/v1/ticketsServer/get-coligada-atendente-usuario/n8nusr?CompanyId=10",
+              "host": [
+                "{{URLALFA}}"
+              ],
+              "path": [
+                "api",
+                "construction-projects",
+                "v1",
+                "ticketsServer",
+                "get-coligada-atendente-usuario",
+                "n8nusr"
+              ],
+              "query": [
+                {
+                  "key": "CompanyId",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "105adab1-d7fa-42c0-baed-42ff0b67fc01"
+    },
+    {
+      "name": "getAllSchema",
+      "id": "4e333999-4ffe-4789-b4e9-60750fecfd35",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "mestre",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "totvs",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/rmsrestdataserver/service/globais/schema",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "rmsrestdataserver",
+            "service",
+            "globais",
+            "schema"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "2e34ec22-2a6c-462f-9819-58ea4b69468c",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"grant_type\": \"password\",\r\n    \"username\": \"mestre\",\r\n    \"password\": \"totvs\",\r\n    \"servicealias\":\"CorporeRM\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8051/api/connect/token",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "connect",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API002 - Projetos",
+      "id": "fd45c7b9-27b0-46df-a825-593f66faadbf",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API002/0/T?parameters=ID=1899",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "API002",
+            "0",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "ID=1899"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API060 - Portifolio",
+      "id": "2ccc15bb-40ba-484a-b2bf-99f01d242dac",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API002/0/T?parameters=ID=1899",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "API002",
+            "0",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "ID=1899"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API052",
+      "id": "c7ce13ae-e66b-4437-8735-82871e1fcb89",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "@Pedro2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "pedro.valladares",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API002/0/T?parameters=ID=1899",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "API002",
+            "0",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "ID=1899"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API041 - Atividades",
+      "id": "1b069e71-d8fc-4fc4-ac06-655c052a80bd",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API041/0/T?parameters=IDPRJ=2073",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "API041",
+            "0",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "IDPRJ=2073"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API024 - Apontamentos da Atividade",
+      "id": "41f6cb05-d108-4562-bda1-14eeea915047",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API024/0/T?parameters=IDTAREFA=24815;IDPRJ=2045",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "API024",
+            "0",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "IDTAREFA=24815;IDPRJ=2045"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API024 - Apontamentos da Atividade Copy",
+      "id": "1b24583e-8a4c-4c0c-8e2c-8e2ff201610b",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://192.168.1.123:8051/api/framework/v1/consultaSQLServer/RealizaConsulta/API024/0/T?parameters=IDTAREFA=24815;IDPRJ=2045",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "1",
+            "123"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "consultaSQLServer",
+            "RealizaConsulta",
+            "API024",
+            "0",
+            "T"
+          ],
+          "query": [
+            {
+              "key": "parameters",
+              "value": "IDTAREFA=24815;IDPRJ=2045"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "358947b2-1955-490f-8eef-cc262322e6a0",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "username",
+        "value": "pedro.valladares",
+        "type": "string"
+      },
+      {
+        "key": "password",
+        "value": "@Pedro2025",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "016cb700-3af0-4ffe-b95d-58206059c49c",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "f327ca58-b41f-471c-b33f-d445c13a31cd",
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "645ee981-5fa9-4dec-ae66-f37052174d29",
+      "key": "URL",
+      "value": "http://192.168.1.11:8051"
+    },
+    {
+      "id": "9ab1fe52-8bf0-42b2-a001-a4093a7a1852",
+      "key": "URLALFA",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}

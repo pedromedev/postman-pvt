@@ -1,0 +1,405 @@
+{
+  "info": {
+    "_postman_id": "8b40d6f2-469b-41e7-bb3b-7f9ba31c8c4f",
+    "name": "Educacional",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Curso",
+      "id": "e7673bbb-c2f9-4d96-8f5c-a40c85c1760e",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduCursoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduCursoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Deal",
+      "id": "b1aeab3c-38aa-47f0-ada0-03573418f8c7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/FinAcordoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "FinAcordoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DealGerar",
+      "id": "e4492cdf-3294-4ecb-924d-6fa35f107dc5",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"companyCode\": 1,\n  \"branchCode\": 1,\n  \"systemCode\": \"S\",\n  \"dealTemplateCode\": 1,\n  \"numberInstallments\": 1,\n  \"paymentMethodCode\": 1,\n  \"dealOrigen\": \"PORTAL_NEGOCIACAO\",\n  \"dealInstallments\": [\n    {\n      \"numberInstallments\": 1,\n      \"installmentsList\": [\n        {\n          \"installmentAmount\": 150.50\n        }\n      ]\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8051/api/financial/v1/negotiation/dealgeneration",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "financial",
+            "v1",
+            "negotiation",
+            "dealgeneration"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Curso",
+      "id": "e9095e90-0438-488e-ac29-fc9639553ce3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"CC2025-2\",\r\n    \"NOME\": \"Ciencia da Computação 2\",\r\n    \"CODTIPOCURSO\": 1,\r\n    \"ENVIARCENSO\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduCursoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduCursoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Habilitacao",
+      "id": "680f0cb1-19ad-4f4f-b794-dcf4e2f2b98c",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduHabilitacaoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduHabilitacaoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Habilitacao",
+      "id": "7d0b4be1-7eda-436c-85ba-0a58dbef58c0",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"NOME\": \"Bacharelado\",\r\n    \"CODCURSO\": \"1\",\r\n    \"NOMECURSO\": \"Zootecnia de Monstros\",\r\n    \"CURRICULODIGITAL\": \"S\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduHabilitacaoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduHabilitacaoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Matriz",
+      "id": "5eee1683-abfe-4227-a3c0-da6878404d28",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduGradeData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduGradeData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Matriz",
+      "id": "56d95a38-f99d-4dda-991c-c4448d523af3",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODGRADE\": \"1\",\r\n    \"DESCRICAO\": \"2025undefined\",\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"A00012\",\r\n    \"CURSO\": \"AEMPLO 1\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"HABILITACAO\": \"Bacharelado\",\r\n    \"DTINICIO\": \"2025-08-29T10:34:21.377-03:00\",\r\n    \"DTFIM\": \"2030-08-29T10:34:21.377-03:00\",\r\n    \"CARGAHORARIA\": 3600.0000,\r\n    \"CONTROLEVAGAS\": \"1\",\r\n    \"STATUS\": \"0\",\r\n    \"TIPOATIVIDADECURRICULAR\": \"H\",\r\n    \"TIPOELETIVA\": \"H\",\r\n    \"TIPOOPTATIVA\": \"H\",\r\n    \"REGIME\": \"S\",\r\n    \"MAXCREDPERIODO\": 40.0000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduGradeData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduGradeData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Periodos",
+      "id": "692f193a-4a42-4c32-a23b-e75361d12e3a",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPeriodoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Periodos",
+      "id": "e53d9048-bb51-40ce-bc97-ed48bf1612ba",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODCURSO\": \"1\",\r\n    \"CODHABILITACAO\": \"1\",\r\n    \"CODGRADE\": \"1\",\r\n    \"CODPERIODO\": 1,\r\n    \"DESCRICAO\": \"1º Período\",\r\n    \"ANOREF\": null,\r\n    \"VALORELETIVA\": null,\r\n    \"VALOROPTATIVA\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduPeriodoData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduPeriodoData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Disciplina",
+      "id": "34cd6e89-7224-4b11-8bd4-71303ad866f7",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduDisciplinaData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduDisciplinaData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Disciplina",
+      "id": "8289da28-9965-4479-a019-f4169bcc4f9f",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Basic bWVzdHJlOnRvdHZz"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CODCOLIGADA\": 1,\r\n    \"CODDISC\": \"A005\",\r\n    \"NOME\": \"Aenharia de Software\",\r\n    \"CH\": 60.0000,\r\n    \"CODGRUPOCOMPLEMENTO\": null,\r\n    \"ESTAGIO\": \"N\",\r\n    \"CODTIPOCURSO\": 1,\r\n    \"ITINERARIOFORMATIVO\": \"N\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/EduDisciplinaData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "EduDisciplinaData"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "totvs",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "mestre",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "f11ebe1a-7c2b-4933-b2d3-f0293ce0a5ec",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "1e8fd05d-dbcf-49bd-b2ba-b3854bd7a99c",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "fefaab2e-353e-405a-aaac-c60e7c38726c",
+      "key": "URL",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}

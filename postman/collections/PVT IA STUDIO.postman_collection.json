@@ -1,0 +1,618 @@
+{
+  "info": {
+    "_postman_id": "5ce9a328-ca66-4866-987b-9e55eaf7e7a4",
+    "name": "PVT IA STUDIO",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Colecoes",
+      "item": [
+        {
+          "name": "Listar Collections",
+          "id": "a5b2b427-d8e4-49d2-ac86-66f52694aa30",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8000/api/collections",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "collections"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Criar Colecao",
+          "id": "1eb79506-6003-41ed-bacd-14bb790bd459",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"ementas\"\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/collections",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "collections"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deletar Colecao",
+          "id": "6264b10f-79b6-4505-b69d-7ee99c6986ad",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8000/api/collections/minha_colecao",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "collections",
+                "minha_colecao"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "eed9732f-3c5f-44fd-98d2-7b8d850e3cc2"
+    },
+    {
+      "name": "Arquivos",
+      "item": [
+        {
+          "name": "Listar Todos os Arquivos",
+          "id": "739eb7d9-5eb4-4d26-b19c-1a380dab07e4",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8000/api/files",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "files"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Arquivos de uma Colecao",
+          "id": "8f8da9f6-08d5-4fbe-98aa-b9974b9c6c2b",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8000/api/files/programacao",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "files",
+                "programacao"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Upload pra uma colecao",
+          "id": "f563e2e2-0000-45d5-b5a7-1de9d78392c3",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": "/C:/Users/pedro.valladares/Documents/FDV/Horário de aula/2025.02/Horário de Aula - MATUTINO.pdf"
+                },
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": "/C:/Users/pedro.valladares/Documents/FDV/Horário de aula/2025.02/Horário de Aula - NOTURNO.pdf"
+                },
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": "/C:/Users/pedro.valladares/Documents/FDV/Horário de aula/2025.02/OFERTA ESPECIAL 2025 02 - Disciplinas.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/files/horarios-aula",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "files",
+                "horarios-aula"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deletar Arquivo",
+          "id": "7440238f-53bf-4893-932d-d686adbf6089",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8000/api/files/ementas/232584ef-84f9-4f76-b04f-780345904b22",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "files",
+                "ementas",
+                "232584ef-84f9-4f76-b04f-780345904b22"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "ff10d61f-df79-444b-be76-2f77cc82574f"
+    },
+    {
+      "name": "Agentes",
+      "item": [
+        {
+          "name": "Consultar SQL",
+          "id": "7c8f8374-54c8-4d55-9afd-2769aa8b07ef",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"question\": \"quais as materias o professor Xerxes da?\",\n    \"collections\": [\"horarios-aula\", \"plano-curso\", \"normas\"],\n    \"use_vector_store\": true\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/agents/rag",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "agents",
+                "rag"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "d62298d6-a6cf-48b8-80b3-6d624766c4ad",
+              "name": "Consultar RAG",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"question\": \"qual a relaçao de dependencia entre aluno matriz curricular materia e habilitacao\",\n    \"collection\": \"ementas\"\n  }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8000/api/agents/rag",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "agents",
+                    "rag"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "date",
+                  "value": "Thu, 28 Aug 2025 12:49:01 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "uvicorn"
+                },
+                {
+                  "key": "content-length",
+                  "value": "1570"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"answer\": \"A relação de dependência entre aluno, matriz curricular, matéria e habilitação é fundamental no contexto educacional. A matriz curricular é um conjunto de disciplinas que compõe o currículo acadêmico de um curso, e ela está sempre vinculada a um curso específico e a uma habilitação. Isso significa que um curso pode ter várias matrizes curriculares, mas cada matriz é associada a uma habilitação específica.\\n\\n1. **Matriz Curricular e Habilitação**: A matriz curricular é cadastrada de acordo com o curso e a habilitação. Por exemplo, um curso de Medicina terá uma matriz curricular específica para essa habilitação (chunk 76).\\n\\n2. **Dependência do Aluno**: Os alunos devem seguir a matriz curricular correspondente à sua habilitação, o que implica que as matérias que eles precisam cursar estão determinadas por essa matriz. Isso estabelece uma relação direta de dependência entre o aluno e a matriz curricular, pois o aluno deve completar as disciplinas listadas na matriz para obter a habilitação desejada.\\n\\n3. **Estrutura Curricular**: A estrutura curricular, que inclui a matriz, é essencial para a organização do ensino, permitindo que os alunos visualizem as disciplinas que precisam cursar conforme sua habilitação (chunk 100).\\n\\nPortanto, a relação de dependência é clara: a habilitação de um aluno determina a matriz curricular que ele deve seguir, e essa matriz, por sua vez, define as matérias que o aluno precisa cursar para completar seu curso.\",\n    \"context_ids\": [],\n    \"collection\": \"ementas\"\n}"
+            },
+            {
+              "id": "cc3501a3-a704-41b7-8bdd-adf757329315",
+              "name": "Consultar SQL",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"question\": \"quais as materias que o professor Anderson Pedra vai dar? me fale os dados formatados\",\n    \"collection\": \"horarios-aula\"\n  }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8000/api/agents/rag",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "agents",
+                    "rag"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "date",
+                  "value": "Wed, 03 Sep 2025 16:55:06 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "uvicorn"
+                },
+                {
+                  "key": "content-length",
+                  "value": "780"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"answer\": \"O professor Anderson Pedra leciona as seguintes matérias:\\n\\n### Horário de Aula - Matutino\\n- **Segunda-feira**\\n  - 07h40: Direito Administrativo II\\n- **Terça-feira**\\n  - 09h40: Direito Processual Penal II\\n- **Quarta-feira**\\n  - 09h40: Direito Penal IV\\n- **Quinta-feira**\\n  - 07h40: Direito das Coisas\\n- **Sexta-feira**\\n  - 07h40: Direito das Coisas\\n\\n### Horário de Aula - Noturno\\n- **Segunda-feira**\\n  - 19h: Direito Administrativo II\\n  - 21h: Direito Processual Penal II\\n- **Quarta-feira**\\n  - 19h: Direito Administrativo II\\n  - 21h: Direito Penal IV\\n\\nEssas informações foram extraídas dos documentos disponíveis sobre o horário de aulas.\",\n    \"context_ids\": [],\n    \"collection\": \"horarios-aula\",\n    \"session_id\": \"b1d03e67-da41-43e6-81e0-8ea15775ce19\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Consultar RAG Copy",
+          "id": "c9189290-7b70-4c1e-8127-1a50f2847acc",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"question\": \"me fala do Plano de Treinamento Poliedro\",\n    \"collection\": \"ementas\"\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/agents/rag",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "agents",
+                "rag"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "2a142dc4-fab6-40f6-ad06-9824b76a28f1",
+              "name": "Consultar RAG",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"question\": \"qual a relaçao de dependencia entre aluno matriz curricular materia e habilitacao\",\n    \"collection\": \"ementas\"\n  }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8000/api/agents/rag",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "agents",
+                    "rag"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "date",
+                  "value": "Thu, 28 Aug 2025 12:49:01 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "uvicorn"
+                },
+                {
+                  "key": "content-length",
+                  "value": "1570"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"answer\": \"A relação de dependência entre aluno, matriz curricular, matéria e habilitação é fundamental no contexto educacional. A matriz curricular é um conjunto de disciplinas que compõe o currículo acadêmico de um curso, e ela está sempre vinculada a um curso específico e a uma habilitação. Isso significa que um curso pode ter várias matrizes curriculares, mas cada matriz é associada a uma habilitação específica.\\n\\n1. **Matriz Curricular e Habilitação**: A matriz curricular é cadastrada de acordo com o curso e a habilitação. Por exemplo, um curso de Medicina terá uma matriz curricular específica para essa habilitação (chunk 76).\\n\\n2. **Dependência do Aluno**: Os alunos devem seguir a matriz curricular correspondente à sua habilitação, o que implica que as matérias que eles precisam cursar estão determinadas por essa matriz. Isso estabelece uma relação direta de dependência entre o aluno e a matriz curricular, pois o aluno deve completar as disciplinas listadas na matriz para obter a habilitação desejada.\\n\\n3. **Estrutura Curricular**: A estrutura curricular, que inclui a matriz, é essencial para a organização do ensino, permitindo que os alunos visualizem as disciplinas que precisam cursar conforme sua habilitação (chunk 100).\\n\\nPortanto, a relação de dependência é clara: a habilitação de um aluno determina a matriz curricular que ele deve seguir, e essa matriz, por sua vez, define as matérias que o aluno precisa cursar para completar seu curso.\",\n    \"context_ids\": [],\n    \"collection\": \"ementas\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Consultar RAG s/ Vector",
+          "id": "cdfdccb4-548f-4403-9d51-034676325113",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"question\": \"Explique sobre inteligência artificial\",\n    \"use_vector_store\": false\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/agents/rag",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "agents",
+                "rag"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "94f913ee-2427-4fdb-bb17-5318496aea2e"
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "c8eb1fb7-ddbe-4353-9c40-2cb0e33c0164",
+        "type": "text/javascript",
+        "exec": [
+          "var moment = require('moment');\r",
+          "pm.globals.set(\"CurrentDateTime\", moment().add(1,'y').utc());"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "89e000d7-a72c-4e40-9c47-41786f20486f",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "edc9a23b-52e6-407d-8f65-1afb48440e55",
+      "key": "auctionApi",
+      "value": "http://localhost:7001",
+      "type": "string"
+    },
+    {
+      "id": "1cf28a47-a353-48ff-b310-b87fa7847aab",
+      "key": "searchApi",
+      "value": "http://localhost:7002",
+      "type": "string"
+    },
+    {
+      "id": "34836a68-f957-4c10-a1a3-ed32f954bd86",
+      "key": "bidSvc",
+      "value": "http://localhost:7003",
+      "type": "string"
+    },
+    {
+      "id": "e5cc17bd-8ac3-498e-a389-21bb4957e8fd",
+      "key": "identitySvc",
+      "value": "http://localhost:5000",
+      "type": "string"
+    },
+    {
+      "id": "8ebd1e34-2ead-430f-8aff-db26f4cc1c9c",
+      "key": "gateway",
+      "value": "http://localhost:6001",
+      "type": "string"
+    },
+    {
+      "id": "277c979c-02a1-4b27-bb81-e00ccd369660",
+      "key": "BobToken",
+      "value": ""
+    },
+    {
+      "id": "f12fc062-a003-4264-b0cb-1c4cfef286f2",
+      "key": "AliceToken",
+      "value": ""
+    },
+    {
+      "id": "a7aa5377-09cc-425e-94a0-dd96f36dcdb0",
+      "key": "TomToken",
+      "value": ""
+    },
+    {
+      "id": "1f4967d9-5660-4c34-a85a-ad904cc88415",
+      "key": "createdItemId",
+      "value": ""
+    },
+    {
+      "id": "cdfa85f6-02e6-49a7-b5d4-0f69cfb226fa",
+      "key": "createdItemModel",
+      "value": ""
+    },
+    {
+      "id": "051791bf-eba2-46d9-a242-785c69df91b7",
+      "key": "createdItemMake",
+      "value": ""
+    },
+    {
+      "id": "2c489b0d-246e-4608-b64a-8500f82f059b",
+      "key": "createdItemMileage",
+      "value": ""
+    },
+    {
+      "id": "3d87f123-bf80-4fd2-b040-acb9ac9dfd9a",
+      "key": "dateString",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}

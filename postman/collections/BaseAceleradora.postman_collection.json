@@ -1,0 +1,261 @@
+{
+  "info": {
+    "_postman_id": "f81caa90-91e7-4862-b396-3af475d3da37",
+    "name": "BaseAceleradora",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "PATCH PERMISSOES USUARIO",
+      "id": "7c3dac9f-edbd-4d17-aa39-0bbafcff7183",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"groups\": [\n        {\n            \"id\": \"Geral_A\",\n            \"displayName\": \"Menus específicos do RM Chronus\"\n        },\n        {\n            \"id\": \"Comum_E\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"Geral_E\",\n            \"displayName\": \"Menus específicos do RM Classis - E\"\n        },\n        {\n            \"id\": \"Acesso_H\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"Acesso_U\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"Comum_U\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"Geral_U\",\n            \"displayName\": \"Menus específicos do RM Classis - U\"\n        },\n        {\n            \"id\": \"ParmGlb_U\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"Acesso_V\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"Comum_Y\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"Geral_Y\",\n            \"displayName\": \"Menus específicos do RM Acesso\"\n        },\n        {\n            \"id\": \"DBA_B\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_D\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_I\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"ParmGlb_W\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"DBA_Y\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_E\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_O\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_P\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"Geral_P\",\n            \"displayName\": \"Menus específicos do RM Labore\"\n        },\n        {\n            \"id\": \"Geral_V\",\n            \"displayName\": \"Menus específicos do RM Vitae\"\n        },\n        {\n            \"id\": \"Geral_W\",\n            \"displayName\": \"Menus específicos do RM Portal\"\n        },\n        {\n            \"id\": \"DBA_F\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_H\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"Geral_H\",\n            \"displayName\": \"Menus específicos do RM Agilis\"\n        },\n        {\n            \"id\": \"DBA_U\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"Acesso_W\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"Comum_W\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"Acesso_A\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"DBA_A\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"ParmGlb_A\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"ParmGlb_E\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"DBA_G\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"ParmGlb_H\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"DBA_M\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_S\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_V\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_W\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"DBA_L\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"ParmGlb_P\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"ParmGlb_V\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"ParmGlb_Y\",\n            \"displayName\": \"Parâmetros globais\"\n        },\n        {\n            \"id\": \"Acesso_E\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"Comum_H\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"Acesso_P\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        },\n        {\n            \"id\": \"DBA_T\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"Comum_V\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"DBA_0\",\n            \"displayName\": \"Administrador DB\"\n        },\n        {\n            \"id\": \"Comum_A\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"DBA_C\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"Comum_P\",\n            \"displayName\": \"Acesso aos menus \\\"livres\\\"\"\n        },\n        {\n            \"id\": \"DBA_X\",\n            \"displayName\": \"Administrador do banco de dados\"\n        },\n        {\n            \"id\": \"Acesso_Y\",\n            \"displayName\": \"Controle de usuários/perfis\"\n        }\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/users/{{usuario}}",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "users",
+            "{{usuario}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "roles",
+      "id": "c6d90b55-886a-4de8-adf1-df5c4baa4c89",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"roles\":  [\n    {\n      \"id\": \"DBA_0\",\n      \"name\": \"Administrador DB\",\n      \"application\": \"0\"\n    },\n    {\n      \"id\": \"_eq_1EquipeNet_A\",\n      \"name\": \"Menu de permissao .Net (Chronus)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"_me_1FeriasNet_A\",\n      \"name\": \"Menu de permissao .Net (Chronus)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"administrador_A\",\n      \"name\": \"administrador (rm chronus)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"consultor_A\",\n      \"name\": \"consultor (RM CHRONUS)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"DBA_A\",\n      \"name\": \"Administrador DB (RM CHRONUS)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"DP_A\",\n      \"name\": \"Departamento Pessoal (RM CHRONUS)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"LOCAL1_A\",\n      \"name\": \"Perfil1 WEB (RM Chronus)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"mestre_A\",\n      \"name\": \"Usuario mestre (RM CHRONUS)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"Perfil1_A\",\n      \"name\": \"Perfil mestre (RM CHRONUS)\",\n      \"application\": \"A\"\n    },\n    {\n      \"id\": \"DP_B\",\n      \"name\": \"Departamento Pessoal (RM TESTIS)\",\n      \"application\": \"B\"\n    },\n    {\n      \"id\": \"Perfil1_B\",\n      \"name\": \"Perfil mestre (RM TESTIS)\",\n      \"application\": \"B\"\n    },\n    {\n      \"id\": \"DBA_C\",\n      \"name\": \"Administrador DB (RM SALDUS)\",\n      \"application\": \"C\"\n    },\n    {\n      \"id\": \"DP_C\",\n      \"name\": \"Departamento Pessoal (RM SALDUS)\",\n      \"application\": \"C\"\n    },\n    {\n      \"id\": \"mestre_C\",\n      \"name\": \"Usuario mestre (RM SALDUS)\",\n      \"application\": \"C\"\n    },\n    {\n      \"id\": \"Perfil1_C\",\n      \"name\": \"Perfil mestre (RM SALDUS)\",\n      \"application\": \"C\"\n    },\n    {\n      \"id\": \"DBA_D\",\n      \"name\": \"Administrador DB (RM LIBER)\",\n      \"application\": \"D\"\n    },\n    {\n      \"id\": \"DP_D\",\n      \"name\": \"Departamento Pessoal (RM LIBER)\",\n      \"application\": \"D\"\n    },\n    {\n      \"id\": \"Perfil1_D\",\n      \"name\": \"Perfil mestre (RM LIBER)\",\n      \"application\": \"D\"\n    },\n    {\n      \"id\": \"RMLiber\",\n      \"name\": \"RMLiber(sem cadastro de projetos)\",\n      \"application\": \"D\"\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8051/api/framework/v1/users/pedro.valladares.pvt/roles",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8051",
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "users",
+            "pedro.valladares.pvt",
+            "roles"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cria Usuario",
+      "id": "1949401b-3e39-452f-8d97-a54c6ea8685c",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Basic cGVkcm8udmFsbGFkYXJlczpAUGVkcm8yMDI1"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": \"{{usuario}}\",\n    \"CODUSUARIO\": \"{{usuario}}\",\n    \"NOME\": \"Pedro Valladares\",\n    \"STATUS\": 1,\n    \"DATAINICIO\": \"{{$isoTimestamp}}\",\n    \"CONFIRMABTNOK\": 1,\n    \"SENHA\": \"{{senha}}\",\n    \"CODACESSO\": \"Default\",\n    \"OBRIGAALTERARSENHA\": \"F\",\n    \"EMAIL\": \"pedro.valladares@pvtsoftware.com.br\",\n    \"NOMESOCIAL\": \"Pedro Medici\",\n    \"GPERMIS\": []\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{URL}}/RMSRestDataServer/rest/GlbUsuarioData",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "RMSRestDataServer",
+            "rest",
+            "GlbUsuarioData"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Usuario",
+      "id": "2aed0392-f015-4e16-90a8-9b779b251480",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/users",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Usuario Copy",
+      "id": "78b92976-c634-4829-a57b-6541506ef67b",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{URL}}/api/framework/v1/users",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "framework",
+            "v1",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Curret User",
+      "id": "5d69b459-ac9a-4074-9d0b-32dda9306d76",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "TipoMovimento",
+      "id": "25fab712-43e3-4bcb-882e-a83ffc6364ff",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "password",
+        "value": "@Pedro2025",
+        "type": "string"
+      },
+      {
+        "key": "username",
+        "value": "pedro.valladares",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "eb155549-32c4-4979-a564-81280866f644",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "1c6ec6ab-e64c-477e-a5d5-c7ff5782a6bf",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "17a88dc6-258e-4223-b150-2505d59b766f",
+      "key": "URL",
+      "value": ""
+    },
+    {
+      "id": "3e66dbcb-912a-4d5a-bd05-977d940a9129",
+      "key": "usuario",
+      "value": ""
+    }
+  ]
+}
